@@ -1,0 +1,3322 @@
+[
+  {
+    "id": "t3q1",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "biciklistički prelaz",
+        "en": "bicycle crossing",
+        "ru": "велосипедный переезд"
+      },
+      {
+        "me": "staza za bicikliste",
+        "en": "cycle path",
+        "ru": "велосипедная дорожка"
+      },
+      {
+        "me": "biciklisti na putu",
+        "en": "cyclists on the road",
+        "ru": "велосипедисты на дороге"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q2",
+    "question": {
+      "me": "Na slici su prikazani saobraćajni znaci koji označavaju:",
+      "en": "The picture shows traffic signs that indicate:",
+      "ru": "На картинке показаны дорожные знаки, которые обозначают:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana zaustavljanja",
+        "en": "no stopping",
+        "ru": "остановка запрещена"
+      },
+      {
+        "me": "zabrana zaustavljanja i parkiranja",
+        "en": "no stopping and parking",
+        "ru": "остановка и стоянка запрещены"
+      },
+      {
+        "me": "zabrana parkiranja",
+        "en": "no parking",
+        "ru": "стоянка запрещена"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q3",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "obavezan smjer",
+        "en": "mandatory direction",
+        "ru": "обязательное направление"
+      },
+      {
+        "me": "put sa jednosmjernim saobraćajem",
+        "en": "one-way road",
+        "ru": "дорога с односторонним движением"
+      },
+      {
+        "me": "dozvoljeni smjer",
+        "en": "permitted direction",
+        "ru": "разрешённое направление"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q4",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana saobraćaja za vozila čija ukupna masa ne prelazi određenu masu na znaku",
+        "en": "no entry for vehicles whose total mass does not exceed the mass shown on the sign",
+        "ru": "запрет движения для ТС, чья полная масса не превышает массу, указанную на знаке"
+      },
+      {
+        "me": "zabrana soabraćaja za vozila čija nosivost prelazi određenu masu na znaku",
+        "en": "no entry for vehicles whose payload exceeds the mass shown on the sign",
+        "ru": "запрет движения для ТС, чья грузоподъёмность превышает массу, указанную на знаке"
+      },
+      {
+        "me": "zabrana saobraćaja za vozila čija ukupna masa prelazi određenu masu na znaku",
+        "en": "no entry for vehicles whose total mass exceeds the mass shown on the sign",
+        "ru": "запрет движения для ТС, чья полная масса превышает массу, указанную на знаке"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q5",
+    "question": {
+      "me": "Na slici su prikazani saobraćajni znaci koji označavaju:",
+      "en": "The picture shows traffic signs that indicate:",
+      "ru": "На картинке показаны дорожные знаки, которые обозначают:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "obavezan smjer u naznačenom vremenu",
+        "en": "mandatory direction at the specified time",
+        "ru": "обязательное направление в указанное время"
+      },
+      {
+        "me": "obavezno skretanje ulijevo u naznačenom vremenu",
+        "en": "mandatory left turn at the specified time",
+        "ru": "обязательный поворот налево в указанное время"
+      },
+      {
+        "me": "obavezno skretanje ulijevo u periodu od 8 časova pa do 18 časova",
+        "en": "mandatory left turn from 8:00 to 18:00",
+        "ru": "обязательный поворот налево с 8:00 до 18:00"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q6",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "biciklistička traka",
+        "en": "bicycle lane",
+        "ru": "велосипедная полоса"
+      },
+      {
+        "me": "biciklistička staza",
+        "en": "bicycle path",
+        "ru": "велосипедная дорожка"
+      },
+      {
+        "me": "traka za kretanje biciklista",
+        "en": "lane for cyclists",
+        "ru": "полоса для движения велосипедистов"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q7",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana zaustavljanja vozila",
+        "en": "no stopping of vehicles",
+        "ru": "запрет остановки транспортных средств"
+      },
+      {
+        "me": "zaustavljena vozila na putu",
+        "en": "stopped vehicles on the road",
+        "ru": "остановившиеся транспортные средства на дороге"
+      },
+      {
+        "me": "kolona zaustavljenih vozila",
+        "en": "queue of stopped vehicles",
+        "ru": "колонна остановившихся транспортных средств"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q8",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "Andrejin krst sa jednim i po kolosjekom",
+        "en": "St. Andrew’s cross with one and a half tracks",
+        "ru": "крест Андрея Первозванного с полутора путями"
+      },
+      {
+        "me": "Andrejin krst sa dva ili više kolosjeka",
+        "en": "St. Andrew’s cross with two or more tracks",
+        "ru": "крест Андрея Первозванного при двух или более путях"
+      },
+      {
+        "me": "Andrejin kolosjek sa jednim ili više kolosjeka",
+        "en": "St. Andrew’s cross with one or more tracks",
+        "ru": "крест Андрея Первозванного при одном или более путях"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q9",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "opasna dionica puta",
+        "en": "dangerous road section",
+        "ru": "опасный участок дороги"
+      },
+      {
+        "me": "opasnost na putu",
+        "en": "danger on the road",
+        "ru": "опасность на дороге"
+      },
+      {
+        "me": "opasnost od odrona u dužini od 300 m",
+        "en": "danger of rockfall for 300 m",
+        "ru": "опасность обвала на протяжении 300 м"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q10",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prvenstvo prolaza u odnosu na vozila iz suprotnog smjera",
+        "en": "priority over oncoming traffic",
+        "ru": "преимущество перед встречным движением"
+      },
+      {
+        "me": "vozila iz suprotnog smjera imaju prvenstvo prolaza",
+        "en": "oncoming traffic has priority",
+        "ru": "встречное движение имеет преимущество"
+      },
+      {
+        "me": "prvenstvo prolaza vozila koja se kreću niz nagib",
+        "en": "priority for vehicles traveling downhill",
+        "ru": "преимущество для движущихся под уклон"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q11",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nailazak na most na autoputu",
+        "en": "approach to a bridge on a motorway",
+        "ru": "приближение к мосту на автомагистрали"
+      },
+      { "me": "autoput", "en": "motorway", "ru": "автомагистраль" },
+      {
+        "me": "međunarodni put",
+        "en": "international road",
+        "ru": "международная дорога"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q12",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "avionska pista",
+        "en": "aircraft runway",
+        "ru": "взлётно-посадочная полоса"
+      },
+      {
+        "me": "blizina avionske piste",
+        "en": "vicinity of an aircraft runway",
+        "ru": "близость ВПП"
+      },
+      {
+        "me": "blizina aerodrome",
+        "en": "vicinity of an aerodrome",
+        "ru": "близость аэродрома"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q13",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "Predputokaz",
+        "en": "advance direction sign",
+        "ru": "предварительный указатель направления"
+      },
+      {
+        "me": "prestrojavanje vozila sa nazivima naseljenih mjesta",
+        "en": "lane allocation sign with settlement names",
+        "ru": "знак распределения по полосам с названиями населённых пунктов"
+      },
+      {
+        "me": "tabla za usmjeravanje",
+        "en": "direction board",
+        "ru": "направляющий щит (указатель)"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q14",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana saobraćaja u oba smjera",
+        "en": "no traffic in both directions",
+        "ru": "движение запрещено в обоих направлениях"
+      },
+      {
+        "me": "zabrana saobraćaja u jednom smjeru",
+        "en": "no entry (one direction)",
+        "ru": "въезд запрещён (в одном направлении)"
+      },
+      {
+        "me": "dozvoljen saobraćaj u oba smjera",
+        "en": "two-way traffic permitted",
+        "ru": "двустороннее движение разрешено"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q15",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana saobraćaja za bicikle",
+        "en": "no bicycles",
+        "ru": "движение велосипедов запрещено"
+      },
+      {
+        "me": "biciklistička staza",
+        "en": "cycle track",
+        "ru": "велосипедная дорожка"
+      },
+      {
+        "me": "biciklisti na putu",
+        "en": "cyclists on the road",
+        "ru": "велосипедисты на дороге"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q16",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pokretni most",
+        "en": "opening (draw) bridge",
+        "ru": "разводной мост"
+      },
+      {
+        "me": "oštećenje na kolovozu",
+        "en": "damaged road surface",
+        "ru": "повреждённое покрытие"
+      },
+      { "me": "opasan uspon", "en": "steep ascent", "ru": "крутой подъём" }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q17",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prelaz puta preko željezničke pruge sa branicima ili polubranicima",
+        "en": "level crossing with gates/barriers",
+        "ru": "железнодорожный переезд со шлагбаумом"
+      },
+      {
+        "me": "približavanje prelazu puta preko željezničke pruge bez branika ili polubranika",
+        "en": "approach to an ungated level crossing",
+        "ru": "приближение к переезду без шлагбаума"
+      },
+      {
+        "me": "približavanje tramvajskoj pruzi",
+        "en": "approach to a tramway",
+        "ru": "приближение к трамвайным путям"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q18",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak",
+      "en": "The picture shows a traffic sign",
+      "ru": "На картинке показан дорожный знак"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "najveća dozvoljena brzina",
+        "en": "maximum permitted speed",
+        "ru": "максимально разрешённая скорость"
+      },
+      {
+        "me": "obavezna brzina",
+        "en": "mandatory speed",
+        "ru": "обязательная скорость"
+      },
+      {
+        "me": "brzina koja se preporučuje",
+        "en": "recommended speed",
+        "ru": "рекомендуемая скорость"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q19",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak",
+      "en": "The picture shows a traffic sign",
+      "ru": "На картинке показан дорожный знак"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "obavezno zaustavljanje",
+        "en": "stop (mandatory stop)",
+        "ru": "обязательная остановка (STOP)"
+      },
+      {
+        "me": "ukrštanje sa putem sa prvenstvom prolaza",
+        "en": "junction with a priority road",
+        "ru": "перекрёсток с дорогой с приоритетом"
+      },
+      {
+        "me": "ukrštanje sa sporednim putem",
+        "en": "junction with a minor road",
+        "ru": "перекрёсток со второстепенной дорогой"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q20",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nailaženje na semafor",
+        "en": "traffic signals ahead",
+        "ru": "светофор впереди"
+      },
+      {
+        "me": "nailaženje na željezničku prugu",
+        "en": "railway ahead",
+        "ru": "железная дорога впереди"
+      },
+      {
+        "me": "nailaženje na radove na putu",
+        "en": "road works ahead",
+        "ru": "дорожные работы впереди"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q21",
+    "question": {
+      "me": "Na slici, strelice na kolovozu služe za:",
+      "en": "In the picture, the arrows on the carriageway are used for:",
+      "ru": "На изображении стрелки на проезжей части служат для:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "usmjeravanje vozila",
+        "en": "guiding vehicles",
+        "ru": "направления движения транспортных средств"
+      },
+      {
+        "me": "obilježavanje obaveznog smjera kretanja vozila",
+        "en": "marking the mandatory direction of vehicle movement",
+        "ru": "обозначения обязательного направления движения"
+      },
+      {
+        "me": "obilježavanje namjene saobraćajnih traka",
+        "en": "marking the purpose of traffic lanes",
+        "ru": "обозначения назначения полос движения"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q22",
+    "question": {
+      "me": "Udvojena puna linija označava:",
+      "en": "A double solid line indicates:",
+      "ru": "Двойная сплошная линия обозначает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ivicu kolovoza",
+        "en": "the edge of the carriageway",
+        "ru": "кромку проезжей части"
+      },
+      {
+        "me": "biciklističku stazu",
+        "en": "a bicycle path",
+        "ru": "велосипедную дорожку"
+      },
+      {
+        "me": "zabranu prelaska preko te linije ili kretanja po njima",
+        "en": "a ban on crossing that line or driving on it",
+        "ru": "запрет пересекать эту линию или двигаться по ней"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q23",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana preticanja svih motornih vozila osim motocikla bez prikolice i mopeda",
+        "en": "no overtaking for all motor vehicles except motorcycles without sidecar and mopeds",
+        "ru": "запрет обгона для всех механических ТС, кроме мотоциклов без коляски и мопедов"
+      },
+      {
+        "me": "zabrana preticanja svih motornih vozila",
+        "en": "no overtaking for all motor vehicles",
+        "ru": "запрет обгона для всех механических ТС"
+      },
+      {
+        "me": "zabrana preticanja svih motornih vozila, osim mopeda",
+        "en": "no overtaking for all motor vehicles, except mopeds",
+        "ru": "запрет обгона для всех механических ТС, кроме мопедов"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q24",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prelaz puta preko željezničke pruge bez branika",
+        "en": "level crossing without gates",
+        "ru": "переезд через ж/д без шлагбаума"
+      },
+      {
+        "me": "prelaz puta preko željezničke pruge sa branicima ili polubranicima",
+        "en": "level crossing with gates or half-barriers",
+        "ru": "переезд через ж/д со шлагбаумом или полушлагбаумами"
+      },
+      {
+        "me": "prelaz puta preko željezničke pruge bez branika ili polubranika",
+        "en": "level crossing without gates or half-barriers",
+        "ru": "переезд через ж/д без шлагбаума или полушлагбаумов"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q25",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prelaz za životinje na putu",
+        "en": "animal crossing on the road",
+        "ru": "переход животных через дорогу"
+      },
+      {
+        "me": "životinje na putu",
+        "en": "animals on the road",
+        "ru": "животные на дороге"
+      },
+      {
+        "me": "divljač na putu",
+        "en": "wild animals on the road",
+        "ru": "дикие животные на дороге"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q26",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana saobraćaja za vozila koja ne prekoračuju određeno osovinsko opterećenje",
+        "en": "no entry for vehicles that do not exceed the specified axle load",
+        "ru": "запрещено движение ТС, которые не превышают указанную осевую нагрузку"
+      },
+      {
+        "me": "zabrana saobraćaja za vozila koja prekoračuju određeno osovinsko opterećenje",
+        "en": "no entry for vehicles that exceed the specified axle load",
+        "ru": "запрещено движение ТС, превышающих указанную осевую нагрузку"
+      },
+      {
+        "me": "zabrana saobraćaja za vozila koja ne prekoračuju nosivost označenu na znaku",
+        "en": "no entry for vehicles that do not exceed the load capacity indicated on the sign",
+        "ru": "запрещено движение ТС, которые не превышают грузоподъёмность, указанную на знаке"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q27",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "put sa jednosmjernim saobraćajem za teretna i priključna vozila",
+        "en": "one-way road for trucks and trailers",
+        "ru": "дорога с односторонним движением для грузовых и прицепных ТС"
+      },
+      {
+        "me": "obavezan smjer za vrste vozila koje su data na znaku",
+        "en": "mandatory direction for the types of vehicles shown on the sign",
+        "ru": "обязательное направление для видов ТС, указанных на знаке"
+      },
+      {
+        "me": "obilaznica za određene vrste vozila",
+        "en": "bypass for certain types of vehicles",
+        "ru": "объезд для определённых видов ТС"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q28",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "kružni tok saobraćaja",
+        "en": "roundabout (circular traffic)",
+        "ru": "круговое движение"
+      },
+      {
+        "me": "raskrsnica sa kružnim tokom saobraćaja",
+        "en": "junction with a roundabout",
+        "ru": "перекрёсток с круговым движением"
+      },
+      {
+        "me": "kružna raskrsnica",
+        "en": "roundabout junction",
+        "ru": "круговой перекрёсток"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q29",
+    "question": {
+      "me": "Na slici su prikazani saobraćajni znaci koji označavaju:",
+      "en": "The picture shows traffic signs indicating:",
+      "ru": "На картинке показаны знаки, обозначающие:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "blizinu dionice puta na kojem je snijeg",
+        "en": "a road section with snow ahead",
+        "ru": "участок дороги со снегом впереди"
+      },
+      {
+        "me": "blizinu dionice puta na kome se snijeg čisti mašinski",
+        "en": "a road section ahead where snow is cleared mechanically",
+        "ru": "участок впереди, где снег убирается спецтехникой"
+      },
+      {
+        "me": "blizinu dionice puta na kojem je poledica i led",
+        "en": "a road section with ice/black ice ahead",
+        "ru": "участок дороги с гололёдом и льдом впереди"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q30",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prvenstvo prolaza u odnosu na vozila iz suprotnog smjera",
+        "en": "priority over oncoming traffic",
+        "ru": "преимущество перед встречным движением"
+      },
+      {
+        "me": "prvenstvo prolaza za vozila iz suprotnog smjera",
+        "en": "priority for oncoming traffic",
+        "ru": "преимущество у встречного движения"
+      },
+      {
+        "me": "saobraćaj u oba smjera",
+        "en": "two-way traffic",
+        "ru": "двустороннее движение"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q31",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prestanak najmanje dozvoljene brzine",
+        "en": "end of minimum allowed speed",
+        "ru": "конец минимально разрешённой скорости"
+      },
+      {
+        "me": "prestanak ograničenja brzine",
+        "en": "end of speed limit",
+        "ru": "конец ограничения скорости"
+      },
+      {
+        "me": "prestanak brzine koja se preporučuje",
+        "en": "end of recommended speed",
+        "ru": "конец рекомендуемой скорости"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q32",
+    "question": {
+      "me": "Na slici su prikazani saobraćajni znaci koji označavaju:",
+      "en": "The picture shows traffic signs indicating:",
+      "ru": "На картинке показаны дорожные знаки, обозначающие:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana saobraćaja za motorna vozila čija širina prelazi širinu označenu na znaku",
+        "en": "no entry for motor vehicles whose width exceeds the width shown on the sign",
+        "ru": "запрещено движение механических ТС, ширина которых превышает указанную на знаке"
+      },
+      {
+        "me": "zabrana saobraćaja za teretna vozila čija dužina prelazi dužinu označenu na znaku",
+        "en": "no entry for trucks whose length exceeds the length shown on the sign",
+        "ru": "запрещено движение грузовых ТС, длина которых превышает указанную на знаке"
+      },
+      {
+        "me": "zabrana saobraćaja za teretna vozila čija širina prelazi širinu označenu na znaku",
+        "en": "no entry for trucks whose width exceeds the width shown on the sign",
+        "ru": "запрещено движение грузовых ТС, ширина которых превышает указанную на знаке"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q33",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "Na slici je prikazan saobraćajni znak:",
+        "en": "The picture shows a traffic sign:",
+        "ru": "На картинке показан дорожный знак:"
+      },
+      {
+        "me": "zabrana saobraćaja za pješake",
+        "en": "no entry for pedestrians",
+        "ru": "запрещено движение пешеходов"
+      },
+      {
+        "me": "zabrana kretanja za pješake po kolovozu van naselja",
+        "en": "no walking on the carriageway for pedestrians outside settlements",
+        "ru": "запрет движения пешеходов по проезжей части вне населённых пунктов"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q34",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "tabla za usmjeravanje",
+        "en": "direction sign",
+        "ru": "направляющий знак"
+      },
+      {
+        "me": "predznak za obilazak",
+        "en": "advance sign for detour",
+        "ru": "предварительный знак объезда"
+      },
+      {
+        "me": "putokaz za obilazak",
+        "en": "detour sign",
+        "ru": "указатель объезда"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q35",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "putokaz za izlazak sa auto-puta",
+        "en": "exit sign from the motorway",
+        "ru": "указатель выезда с автомагистрали"
+      },
+      {
+        "me": "naziv naseljenog mjesta",
+        "en": "name of the settlement",
+        "ru": "название населённого пункта"
+      },
+      {
+        "me": "naziv petlje",
+        "en": "name of the interchange",
+        "ru": "название транспортной развязки"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q36",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "putokaz za naseljeno mjesto",
+        "en": "signpost for a settlement",
+        "ru": "указатель населённого пункта"
+      },
+      {
+        "me": "strelasti putokaz",
+        "en": "arrow signpost",
+        "ru": "стрелочный указатель"
+      },
+      {
+        "me": "usmjeravajuća tabla za naseljeno mjesto",
+        "en": "direction board for a settlement",
+        "ru": "направляющая табличка для населённого пункта"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q37",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prelazak sa dvije saobraćajne trake na jednu u istom smjeru kretanja",
+        "en": "transition from two lanes to one in the same direction",
+        "ru": "переход с двух полос на одну в том же направлении движения"
+      },
+      {
+        "me": "površina na kolovozu na kojoj se dvije saobraćajne trake spajaju u jednu",
+        "en": "area on the carriageway where two lanes merge into one",
+        "ru": "участок на проезжей части, где две полосы сливаются в одну"
+      },
+      {
+        "me": "naizmjenično propuštanje vozila",
+        "en": "alternating vehicle passage",
+        "ru": "поочерёдное пропускание транспортных средств"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q38",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "približavanje prelazu puta preko željezničke pruge sa branicima ili polubranicima",
+        "en": "approaching a level crossing with gates or half-barriers",
+        "ru": "приближение к ж/д переезду со шлагбаумом или полушлагбаумами"
+      },
+      {
+        "me": "približavanje prelazu puta preko željezničke pruge",
+        "en": "approaching a level crossing",
+        "ru": "приближение к ж/д переезду"
+      },
+      {
+        "me": "približavanje prelazu preko željezničke pruge bez branika ili polubranika",
+        "en": "approaching a level crossing without gates or half-barriers",
+        "ru": "приближение к ж/д переезду без шлагбаума или полушлагбаумов"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q39",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prevrtanje ili iskliznuće vozila",
+        "en": "vehicle overturning or skidding",
+        "ru": "опрокидывание или занос транспортного средства"
+      },
+      {
+        "me": "klizav kolovoz",
+        "en": "slippery road",
+        "ru": "скользкая дорога"
+      },
+      {
+        "me": "led i poledica na putu",
+        "en": "ice and black ice on the road",
+        "ru": "лёд и гололёд на дороге"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q40",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ograničenje brzine kretanja",
+        "en": "speed limit",
+        "ru": "ограничение скорости движения"
+      },
+      {
+        "me": "brzina koja se preporučuje",
+        "en": "recommended speed",
+        "ru": "рекомендуемая скорость"
+      },
+      {
+        "me": "najmanja dozvoljena brzina",
+        "en": "minimum allowed speed",
+        "ru": "минимально разрешённая скорость"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q41",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "odronjavanje kamena",
+        "en": "falling rocks",
+        "ru": "падение камней"
+      },
+      {
+        "me": "prštanje kamena na putu",
+        "en": "loose gravel on the road",
+        "ru": "сыпучий гравий на дороге"
+      },
+      {
+        "me": "klizište na putu",
+        "en": "landslide on the road",
+        "ru": "оползень на дороге"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q42",
+    "question": {
+      "me": "Na slici su prikazani saobraćajni znaci koji označavaju:",
+      "en": "The picture shows traffic signs indicating:",
+      "ru": "На картинке показаны дорожные знаки, обозначающие:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pokretne stepenice na udaljenosti 10 metara",
+        "en": "escalator at a distance of 10 meters",
+        "ru": "эскалатор на расстоянии 10 метров"
+      },
+      {
+        "me": "podzemni ili nadzemni pješački prelaz na udaljenosti 10 metara",
+        "en": "underground or overhead pedestrian crossing at a distance of 10 meters",
+        "ru": "подземный или надземный пешеходный переход на расстоянии 10 метров"
+      },
+      {
+        "me": "ulazak u garažu na udaljenosti do 10 metara",
+        "en": "entrance to a garage within 10 meters",
+        "ru": "въезд в гараж на расстоянии до 10 метров"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q43",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak",
+      "en": "The picture shows a traffic sign",
+      "ru": "На картинке показан дорожный знак"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "obavezna upotreba lanaca za snijeg",
+        "en": "mandatory use of snow chains",
+        "ru": "обязательное использование цепей противоскольжения"
+      },
+      {
+        "me": "opasnost od snijega",
+        "en": "danger of snow",
+        "ru": "опасность снега"
+      },
+      {
+        "me": "opasnost od poledice",
+        "en": "danger of icy conditions",
+        "ru": "опасность гололёда"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q44",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana saobraćaja za sva motorna vozila osim za motocikle",
+        "en": "no entry for all motor vehicles except motorcycles",
+        "ru": "запрещено движение для всех механических ТС, кроме мотоциклов"
+      },
+      {
+        "me": "zabrana saobraćaja za motocikle",
+        "en": "no entry for motorcycles",
+        "ru": "запрещено движение мотоциклов"
+      },
+      {
+        "me": "zabrana saobraćaja za bicikle sa motorom",
+        "en": "no entry for motorized bicycles",
+        "ru": "запрещено движение мопедов"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q45",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "najmanje odstojanje između parkiranih vozila",
+        "en": "minimum distance between parked vehicles",
+        "ru": "минимальное расстояние между припаркованными ТС"
+      },
+      {
+        "me": "najmanje odstojanje između vozila",
+        "en": "minimum distance between vehicles",
+        "ru": "минимальное расстояние между ТС"
+      },
+      {
+        "me": "potrebno rastojanje da bi se vozila mimoišla",
+        "en": "required distance for vehicles to pass each other",
+        "ru": "необходимое расстояние для разъезда ТС"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q46",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "predznak za obilazak sa desne strane",
+        "en": "advance sign for detour on the right",
+        "ru": "предварительный знак объезда справа"
+      },
+      {
+        "me": "pretputokaz za izlaz do određenog mjesta",
+        "en": "advance signpost for exit to a specific place",
+        "ru": "предварительный указатель выезда к определённому месту"
+      },
+      {
+        "me": "putokaz za prestrojavanje za kretanje do određenog mjesta",
+        "en": "signpost for lane change to reach a specific place",
+        "ru": "указатель для перестроения в полосу для движения к определённому месту"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q47",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "predznak za neposredno regulisanje saobraćaja na mjestu na kome se izvode radovi",
+        "en": "advance sign for direct traffic control at roadworks",
+        "ru": "предварительный знак непосредственного регулирования движения на месте проведения работ"
+      },
+      {
+        "me": "regulisanje saobraćaja u raskrsnici pomoću zastavice",
+        "en": "traffic control at an intersection using a flag",
+        "ru": "регулирование движения на перекрёстке с помощью флажка"
+      },
+      {
+        "me": "završetak puta zbog izvođenja radova",
+        "en": "end of road due to roadworks",
+        "ru": "окончание дороги из-за проведения работ"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q48",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana zaustavljanja",
+        "en": "no stopping",
+        "ru": "остановка запрещена"
+      },
+      {
+        "me": "zabrana saobraćaja u jednom smjeru",
+        "en": "no entry in one direction",
+        "ru": "движение в одном направлении запрещено"
+      },
+      {
+        "me": "zabrana parkiranja",
+        "en": "no parking",
+        "ru": "парковка запрещена"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q49",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "dvostruka opasna krivina ili više uzastopnih krivina od kojih je prva na desno",
+        "en": "double dangerous curve or several consecutive curves, first to the right",
+        "ru": "двойной опасный поворот или несколько подряд, первый направо"
+      },
+      {
+        "me": "dvostruka krivina ili više uzastopnih krivina od kojih je prva na desno",
+        "en": "double curve or several consecutive curves, first to the right",
+        "ru": "двойной поворот или несколько подряд, первый направо"
+      },
+      {
+        "me": "dvostruka opasna krivina ili više uzastopnih krivina od kojih je prva na lijevo",
+        "en": "double dangerous curve or several consecutive curves, first to the left",
+        "ru": "двойной опасный поворот или несколько подряд, первый налево"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q50",
+    "question": {
+      "me": "Na slici su prikazani saobraćajni znaci koji označavaju:",
+      "en": "The picture shows traffic signs indicating:",
+      "ru": "На картинке показаны дорожные знаки, обозначающие:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "najmanje dozvoljenu brzina u dužini puta od 2000 metara",
+        "en": "minimum allowed speed over a distance of 2000 meters",
+        "ru": "минимально разрешённая скорость на протяжении 2000 метров"
+      },
+      {
+        "me": "brzinu koja se preporučuje u dužini puta od 2000 metara",
+        "en": "recommended speed over a distance of 2000 meters",
+        "ru": "рекомендуемая скорость на протяжении 2000 метров"
+      },
+      {
+        "me": "najmanje dozvoljenu brzinu nakon pređenih 2000 metara",
+        "en": "minimum allowed speed after 2000 meters",
+        "ru": "минимально разрешённая скорость после 2000 метров"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q51",
+    "question": {
+      "me": "Na slici su prikazani saobraćajni znaci koji označavaju zabranu saobraćaja za motorna vozila koja vuku:",
+      "en": "The picture shows traffic signs indicating a ban on motor vehicles towing:",
+      "ru": "На картинке показаны дорожные знаки, запрещающие движение механических ТС, буксирующих:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "laku prikolicu u naznačenom vremenu",
+        "en": "a light trailer at the specified time",
+        "ru": "лёгкий прицеп в указанное время"
+      },
+      {
+        "me": "poluprikolicu u naznačenom vremenu",
+        "en": "a semi-trailer at the specified time",
+        "ru": "полуприцеп в указанное время"
+      },
+      {
+        "me": "priključno vozilo u naznačenom vremenu",
+        "en": "a towed vehicle at the specified time",
+        "ru": "прицепное транспортное средство в указанное время"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q52",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "početak saobraćajne trake za spora vozila",
+        "en": "start of a slow vehicle lane",
+        "ru": "начало полосы для медленных ТС"
+      },
+      {
+        "me": "završetak saobraćajne trake za spora vozila",
+        "en": "end of a slow vehicle lane",
+        "ru": "конец полосы для медленных ТС"
+      },
+      {
+        "me": "završetak saobraćajne trake za prinudno zaustavljanje",
+        "en": "end of the emergency stopping lane",
+        "ru": "конец полосы для вынужденной остановки"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q53",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak",
+      "en": "The picture shows a traffic sign",
+      "ru": "На картинке показан дорожный знак"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana saobraćaja za vozila sa ceradom",
+        "en": "no entry for tarpaulin-covered vehicles",
+        "ru": "запрещено движение ТС с тентом"
+      },
+      {
+        "me": "nailazak na neravan kolovoz",
+        "en": "uneven road ahead",
+        "ru": "неровная дорога"
+      },
+      {
+        "me": "zabrana saobraćaja za cistijerne",
+        "en": "no entry for tankers",
+        "ru": "запрещено движение автоцистерн"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q54",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "najmanja dozvoljena brzina",
+        "en": "minimum allowed speed",
+        "ru": "минимально разрешённая скорость"
+      },
+      {
+        "me": "ograničenje brzine",
+        "en": "speed limit",
+        "ru": "ограничение скорости"
+      },
+      {
+        "me": "brzina koja se preporučuje",
+        "en": "recommended speed",
+        "ru": "рекомендуемая скорость"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q55",
+    "question": {
+      "me": "Na slici su prikazani saobraćajni znaci koji označavaju zabranu saobraćaja za motorna vozila koja vuku:",
+      "en": "The picture shows traffic signs indicating a ban on motor vehicles towing:",
+      "ru": "На картинке показаны дорожные знаки, запрещающие движение механических ТС, буксирующих:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "laku prikolicu u naznačenom vremenu",
+        "en": "a light trailer at the specified time",
+        "ru": "лёгкий прицеп в указанное время"
+      },
+      {
+        "me": "poluprikolicu u naznačenom vremenu",
+        "en": "a semi-trailer at the specified time",
+        "ru": "полуприцеп в указанное время"
+      },
+      {
+        "me": "priključno vozilo u naznačenom vremenu",
+        "en": "a towed vehicle at the specified time",
+        "ru": "прицепное транспортное средство в указанное время"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q56",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "djeca na putu",
+        "en": "children on the road",
+        "ru": "дети на дороге"
+      },
+      { "me": "zona škole", "en": "school zone", "ru": "школьная зона" },
+      {
+        "me": "staza za pješake",
+        "en": "pedestrian path",
+        "ru": "пешеходная дорожка"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q57",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      { "me": "kamenje pršti", "en": "loose gravel", "ru": "сыпучий гравий" },
+      {
+        "me": "neučvršćena bankina",
+        "en": "soft shoulder",
+        "ru": "неукреплённая обочина"
+      },
+      {
+        "me": "oštećen kolovoz",
+        "en": "damaged road surface",
+        "ru": "повреждённое дорожное покрытие"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q58",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana saobraćaja za vozila označena simbolom",
+        "en": "no entry for vehicles indicated by the symbol",
+        "ru": "запрещено движение ТС, указанных на символе"
+      },
+      {
+        "me": "zabrana saobraćaja za teretna vozila",
+        "en": "no entry for trucks",
+        "ru": "запрещено движение грузовиков"
+      },
+      {
+        "me": "dozvoljen saobraćaj za vozila označena simbolom",
+        "en": "entry allowed for vehicles indicated by the symbol",
+        "ru": "разрешено движение ТС, указанных на символе"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q59",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ukrštanje puteva sa prvenstvom prolaza",
+        "en": "intersection with priority roads",
+        "ru": "пересечение дорог с преимуществом проезда"
+      },
+      {
+        "me": "nailazak na put sa prvenstvom prolaza",
+        "en": "approaching a priority road",
+        "ru": "приближение к дороге с преимуществом проезда"
+      },
+      {
+        "me": "pružanje puta sa prvenstvom prolaza",
+        "en": "priority road continues",
+        "ru": "дорога с преимуществом продолжается"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q60",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "raskrsnica sa kružnim tokom saobraćaja",
+        "en": "intersection with a roundabout",
+        "ru": "перекрёсток с круговым движением"
+      },
+      {
+        "me": "kružni tok saobraćaja",
+        "en": "roundabout",
+        "ru": "круговое движение"
+      },
+      {
+        "me": "obavezno polukružno okretanje",
+        "en": "mandatory U-turn",
+        "ru": "обязательный разворот"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q61",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak",
+      "en": "The picture shows a traffic sign",
+      "ru": "На картинке показан дорожный знак"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ukrštanje puteva iste važnosti",
+        "en": "intersection of roads of equal importance",
+        "ru": "пересечение дорог равного значения"
+      },
+      {
+        "me": "obavezno zaustavljanje",
+        "en": "stop",
+        "ru": "обязательная остановка"
+      },
+      {
+        "me": "ukrštanje sa putem prvenstva prolaza",
+        "en": "intersection with a priority road",
+        "ru": "пересечение с дорогой с преимуществом проезда"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q62",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zona usporenog saobraćaja",
+        "en": "slow traffic zone",
+        "ru": "зона замедленного движения"
+      },
+      {
+        "me": "djeca na putu",
+        "en": "children on the road",
+        "ru": "дети на дороге"
+      },
+      {
+        "me": "dječje igralište",
+        "en": "children's playground",
+        "ru": "детская площадка"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q63",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "kružna raskrsnica",
+        "en": "circular intersection",
+        "ru": "круговой перекрёсток"
+      },
+      {
+        "me": "raskrsnica sa kružnim tokom saobraćaja",
+        "en": "intersection with a roundabout",
+        "ru": "перекрёсток с круговым движением"
+      },
+      {
+        "me": "kružni tok saobraćaja",
+        "en": "roundabout",
+        "ru": "круговое движение"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q64",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      { "me": "radovi na putu", "en": "road works", "ru": "дорожные работы" },
+      {
+        "me": "otklanjanje odrona na putu",
+        "en": "removal of landslides from the road",
+        "ru": "удаление оползней с дороги"
+      },
+      {
+        "me": "radovi na uklanjanju kamena na putu",
+        "en": "works to remove stones from the road",
+        "ru": "работы по удалению камней с дороги"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q65",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak koji označava:",
+      "en": "The picture shows a traffic sign indicating:",
+      "ru": "На картинке показан дорожный знак, который обозначает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "parkiranje na trotoaru poprečno osi kolovoza",
+        "en": "parking on the sidewalk perpendicular to the carriageway axis",
+        "ru": "парковка на тротуаре перпендикулярно оси проезжей части"
+      },
+      {
+        "me": "parkiranje na trotoaru upravno na podužnu osu kolovoza",
+        "en": "parking on the sidewalk at right angles to the longitudinal axis of the carriageway",
+        "ru": "парковка на тротуаре под прямым углом к продольной оси проезжей части"
+      },
+      {
+        "me": "parkiranje na trotoaru paralelno sa podužnom osom kolovoza",
+        "en": "parking on the sidewalk parallel to the longitudinal axis of the carriageway",
+        "ru": "парковка на тротуаре параллельно продольной оси проезжей части"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q66",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "broj međunarodnog puta",
+        "en": "international road number",
+        "ru": "номер международной дороги"
+      },
+      {
+        "me": "broj regionalnog puta",
+        "en": "regional road number",
+        "ru": "номер региональной дороги"
+      },
+      {
+        "me": "broj magistralnog puta",
+        "en": "main road number",
+        "ru": "номер магистральной дороги"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q67",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "putokaz za naseljena mjesta",
+        "en": "signpost to populated areas",
+        "ru": "указатель к населенным пунктам"
+      },
+      {
+        "me": "pretputokaz za izlaz",
+        "en": "advance direction sign for exit",
+        "ru": "предварительный указатель для выезда"
+      },
+      {
+        "me": "tabla za usmjeravanje",
+        "en": "directional sign",
+        "ru": "направляющий знак"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q68",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zajednička staza za bicikliste i pješake",
+        "en": "shared path for cyclists and pedestrians",
+        "ru": "общая дорожка для велосипедистов и пешеходов"
+      },
+      {
+        "me": "razdvojene staze za bicikliste i pješake",
+        "en": "separate paths for cyclists and pedestrians",
+        "ru": "раздельные дорожки для велосипедистов и пешеходов"
+      },
+      {
+        "me": "zabrana saobraćaja za bicikliste i pješake",
+        "en": "no entry for cyclists and pedestrians",
+        "ru": "запрещено движение велосипедистов и пешеходов"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q69",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana prolaza bez zaustavljanja",
+        "en": "no passing without stopping",
+        "ru": "проезд запрещён без остановки"
+      },
+      {
+        "me": "zabrana prolaza bez zaustavljanja na carinskom prelazu",
+        "en": "no passing without stopping at customs",
+        "ru": "проезд запрещён без остановки на таможне"
+      },
+      {
+        "me": "zabrana prolaza zbog naplate putarine",
+        "en": "no passing due to toll collection",
+        "ru": "проезд запрещён из-за взимания платы"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q70",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ukrštanje sa putem sa prvenstvom prolaza",
+        "en": "intersection with a priority road",
+        "ru": "пересечение с дорогой с преимуществом проезда"
+      },
+      {
+        "me": "ukrštanje sa sporednim putem",
+        "en": "intersection with a side road",
+        "ru": "пересечение с второстепенной дорогой"
+      },
+      {
+        "me": "obavezno zaustavljanje",
+        "en": "stop",
+        "ru": "обязательная остановка"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q71",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prelaz puta preko željezničke pruge sa branicima ili polubranicima",
+        "en": "level crossing with gates or half-barriers",
+        "ru": "переезд через ж/д пути с шлагбаумом или полу-шлагбаумом"
+      },
+      {
+        "me": "prelaz puta preko željezničke pruge bez branika ili polubranika",
+        "en": "level crossing without gates or half-barriers",
+        "ru": "переезд через ж/д пути без шлагбаума"
+      },
+      {
+        "me": "približavanje prelazu puta preko željezničke pruge",
+        "en": "approaching a railway level crossing",
+        "ru": "приближение к переезду через ж/д пути"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q72",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "predputokazna tabla za lijevo skretanje",
+        "en": "advance direction sign for left turn",
+        "ru": "предварительный указатель для левого поворота"
+      },
+      {
+        "me": "tabla za usmjeravanje",
+        "en": "direction sign",
+        "ru": "направляющий знак"
+      },
+      {
+        "me": "putokazna table",
+        "en": "direction signpost",
+        "ru": "указатель направления"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q73",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana preticanja za teretna vozila",
+        "en": "no overtaking for trucks",
+        "ru": "запрещено обгонять грузовым ТС"
+      },
+      {
+        "me": "zabrana preticanja za sva motorna vozila",
+        "en": "no overtaking for all motor vehicles",
+        "ru": "запрещено обгонять всем механическим ТС"
+      },
+      {
+        "me": "zabrana preticanja teretnih vozila",
+        "en": "no overtaking of trucks",
+        "ru": "запрещено обгонять грузовики"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q74",
+    "question": {
+      "me": "Na slici su prikazani saobraćajni znaci koji označavaju:",
+      "en": "The picture shows traffic signs indicating:",
+      "ru": "На картинке показаны дорожные знаки, которые обозначают:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "dozvoljeno skretanje ulijevo u naznačenom vremenu",
+        "en": "left turn allowed at the specified time",
+        "ru": "разрешён поворот налево в указанное время"
+      },
+      {
+        "me": "zabrana polukružnog okretanja u naznačenom vremenu",
+        "en": "U-turn prohibited at the specified time",
+        "ru": "разворот запрещён в указанное время"
+      },
+      {
+        "me": "zabrana skretanja ulijevo u naznačenom vremenu",
+        "en": "left turn prohibited at the specified time",
+        "ru": "поворот налево запрещён в указанное время"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q75",
+    "question": {
+      "me": "Na slici su prikazani saobraćajni znaci koji označavaju:",
+      "en": "The picture shows traffic signs indicating:",
+      "ru": "На картинке показаны дорожные знаки, которые обозначают:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "obavezan smjer prvo udesno, pa ulijevo i izlazak iz raskrsnice",
+        "en": "mandatory direction first to the right, then to the left, and exit from the intersection",
+        "ru": "обязательное направление сначала направо, потом налево и выезд с перекрёстка"
+      },
+      {
+        "me": "put sa jednosmjernim saobraćajem uz obavezno skretanje udesno pa ulijevo",
+        "en": "one-way road with mandatory turn right then left",
+        "ru": "дорога с односторонним движением с обязательным поворотом направо, затем налево"
+      },
+      {
+        "me": "smjer kretanja vozila koje namjerava da skrene ulijevo na raskrsnici na kojoj je skretanje ulijevo zabranjeno",
+        "en": "direction of movement for a vehicle intending to turn left at an intersection where left turns are prohibited",
+        "ru": "направление движения для ТС, намеревающегося повернуть налево на перекрёстке, где поворот налево запрещён"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q76",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "put sa prvenstvom prolaza",
+        "en": "priority road",
+        "ru": "дорога с преимуществом проезда"
+      },
+      {
+        "me": "završetak puta sa prvenstvom prolaza",
+        "en": "end of priority road",
+        "ru": "конец дороги с преимуществом проезда"
+      },
+      {
+        "me": "pružanje puta sa prvenstvom prolaza",
+        "en": "continuation of a priority road",
+        "ru": "продолжение дороги с преимуществом проезда"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q77",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "trolejbuska pruga",
+        "en": "trolleybus line",
+        "ru": "троллейбусная линия"
+      },
+      { "me": "tramvajska pruga", "en": "tramway", "ru": "трамвайные пути" },
+      {
+        "me": "šinsko vozilo na putu",
+        "en": "rail vehicle on the road",
+        "ru": "рельсовое транспортное средство на дороге"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q78",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "suženje puta sa desne strane",
+        "en": "road narrowing on the right",
+        "ru": "сужение дороги справа"
+      },
+      {
+        "me": "suženje puta sa lijeve strane",
+        "en": "road narrowing on the left",
+        "ru": "сужение дороги слева"
+      },
+      {
+        "me": "desna kolovozna traka nije u pravcu",
+        "en": "right lane misaligned",
+        "ru": "правая полоса смещена"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q79",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana saobraćaja za vozila koja ne prekoračuju određenu dužinu",
+        "en": "no entry for vehicles not exceeding a certain length",
+        "ru": "запрещено движение для ТС, не превышающих определённую длину"
+      },
+      {
+        "me": "zabrana saobraćaja za vozila koja prekoračuju određenu dužinu",
+        "en": "no entry for vehicles exceeding a certain length",
+        "ru": "запрещено движение для ТС, превышающих определённую длину"
+      },
+      {
+        "me": "zabrana saobraćaja za teretna motorna vozila čija je dužina do 10 metara",
+        "en": "no entry for trucks up to 10 meters in length",
+        "ru": "запрещено движение для грузовиков длиной до 10 метров"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q80",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      { "me": "gradsko područje", "en": "urban area", "ru": "городская зона" },
+      {
+        "me": "industrijska zona",
+        "en": "industrial zone",
+        "ru": "промышленная зона"
+      },
+      {
+        "me": "naseljeno mjesto",
+        "en": "built-up area",
+        "ru": "населённый пункт"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q81",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "traka za kretanje teretnih vozila",
+        "en": "lane for trucks",
+        "ru": "полоса для грузовых ТС"
+      },
+      {
+        "me": "način korišćenja saobraćajne trake",
+        "en": "lane usage",
+        "ru": "порядок использования полосы движения"
+      },
+      {
+        "me": "obavezno kretanje teretnih vozila",
+        "en": "mandatory movement of trucks",
+        "ru": "обязательное движение грузовых ТС"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q82",
+    "question": {
+      "me": "Svijetla na semaforu kao na slici imaju značenje:",
+      "en": "Traffic lights as shown in the picture mean:",
+      "ru": "Сигналы светофора, как показано на картинке, означают:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "skori prestanak dozvoljeng kretanja vozila u pravcu strelica",
+        "en": "imminent end of permitted movement of vehicles in the direction of the arrows",
+        "ru": "скоро окончание разрешённого движения ТС в направлении стрелок"
+      },
+      {
+        "me": "skori prestanak zabrane kretanja vozaču i priprema za slobodno kretanje vozilom u pravcu strelica",
+        "en": "imminent end of movement ban and preparation for free movement of vehicles in the direction of the arrows",
+        "ru": "скоро окончание запрета движения и подготовка к свободному движению ТС в направлении стрелок"
+      },
+      {
+        "me": "dozvoljeno kretanje vozaču u pravcu strelica",
+        "en": "movement permitted in the direction of the arrows",
+        "ru": "разрешено движение в направлении стрелок"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q83",
+    "question": {
+      "me": "Strelice koje označavaju dozvoljeni smjer kretanja su:",
+      "en": "Arrows indicating the permitted direction of movement are:",
+      "ru": "Стрелки, обозначающие разрешённое направление движения:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "crne na zelenoj podlozi",
+        "en": "black on green background",
+        "ru": "чёрные на зелёном фоне"
+      },
+      {
+        "me": "zelene boje na crnoj podlozi",
+        "en": "green on black background",
+        "ru": "зелёные на чёрном фоне"
+      },
+      {
+        "me": "crvene boje na zelenoj podlozi",
+        "en": "red on green background",
+        "ru": "красные на зелёном фоне"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q84",
+    "question": {
+      "me": "Horizontalno predručena ruka, kao na slici obavezuje:",
+      "en": "A horizontally extended arm, as shown in the picture, obliges:",
+      "ru": "Горизонтально вытянутая рука, как показано на картинке, обязывает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "vozača u čijem se smjeru daje znak da zaustavi vozilo",
+        "en": "the driver in whose direction the signal is given to stop the vehicle",
+        "ru": "водителя, в направлении которого подан сигнал, остановить транспортное средство"
+      },
+      {
+        "me": "sve učesnike u saobraćaju da ubrzaju kretanje",
+        "en": "all road users to speed up",
+        "ru": "всех участников дорожного движения ускорить движение"
+      },
+      {
+        "me": "vozača u čijem smjeru se daje ovaj znak da ubrza kretanje vozila",
+        "en": "the driver in whose direction this signal is given to speed up the vehicle",
+        "ru": "водителя, в направлении которого подан этот сигнал, ускорить движение ТС"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q85",
+    "question": {
+      "me": "Znak koji daje policijski službenik na slici:",
+      "en": "The signal given by the police officer in the picture:",
+      "ru": "Сигнал, который подаёт полицейский на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "može se davati samo na raskrsnici",
+        "en": "can be given only at an intersection",
+        "ru": "может подаваться только на перекрёстке"
+      },
+      {
+        "me": "može se davati na raskrsnici i na otvorenom putu",
+        "en": "can be given at an intersection and on an open road",
+        "ru": "может подаваться на перекрёстке и на открытой дороге"
+      },
+      {
+        "me": "može se davati samo na otvorenom putu",
+        "en": "can be given only on an open road",
+        "ru": "может подаваться только на открытой дороге"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q86",
+    "question": {
+      "me": "Na slici je prikazan graničnik koji označava dio kolovoza na kojem je:",
+      "en": "The picture shows a road marker indicating the part of the road where:",
+      "ru": "На картинке показан ограничитель, обозначающий участок дороги, на котором:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabranjen saobraćaj zbog prepreke na putu",
+        "en": "traffic is prohibited due to an obstacle on the road",
+        "ru": "движение запрещено из-за препятствия на дороге"
+      },
+      {
+        "me": "zabranjen saobraćaj zbog ulivanja sa prilaznog puta",
+        "en": "traffic is prohibited due to merging from an access road",
+        "ru": "движение запрещено из-за примыкания с подъездной дороги"
+      },
+      {
+        "me": "zabranjen saobraćaj zbog završetka saobraćajne trake",
+        "en": "traffic is prohibited due to the end of a traffic lane",
+        "ru": "движение запрещено из-за окончания полосы движения"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q87",
+    "question": {
+      "me": "Na slici je prikazan:",
+      "en": "The picture shows:",
+      "ru": "На картинке показан:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "semafor za regulisanje obilaženja sa desne strane",
+        "en": "traffic light for regulating overtaking on the right side",
+        "ru": "светофор для регулирования обгона справа"
+      },
+      {
+        "me": "semafor za regulisanje prolaska šinskih vozila",
+        "en": "traffic light for regulating the passage of rail vehicles",
+        "ru": "светофор для регулирования проезда рельсового транспорта"
+      },
+      {
+        "me": "semafor za regulisanje promjene saobraćajne trake",
+        "en": "traffic light for regulating lane changes",
+        "ru": "светофор для регулирования смены полосы движения"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q88",
+    "question": {
+      "me": "Ako policijski službenik kao na slici lagano maše rukom, to znači da vozač u čijem se smjeru daje taj znak:",
+      "en": "If the police officer in the picture waves his hand slowly, it means that the driver in whose direction the signal is given:",
+      "ru": "Если полицейский, как на картинке, медленно машет рукой, это означает, что водитель, в направлении которого подан сигнал:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "treba da smanji brzinu kretanja",
+        "en": "should reduce speed",
+        "ru": "должен снизить скорость движения"
+      },
+      {
+        "me": "treba da se zaustavi",
+        "en": "should stop",
+        "ru": "должен остановиться"
+      },
+      {
+        "me": "treba da ubrza kretanje",
+        "en": "should speed up",
+        "ru": "должен ускорить движение"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q89",
+    "question": {
+      "me": "Znak koji daje policijski službenik na slici je obavezujući:",
+      "en": "The signal given by the police officer in the picture is binding:",
+      "ru": "Сигнал, который подаёт полицейский на картинке, обязателен:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "samo van naselja vozaču u čujem smjeru se daje taj znak",
+        "en": "only outside built-up areas for the driver in whose direction the signal is given",
+        "ru": "только вне населённых пунктов для водителя, в направлении которого подан сигнал"
+      },
+      {
+        "me": "za vozača u čijem smjeru se daje taj znak",
+        "en": "for the driver in whose direction the signal is given",
+        "ru": "для водителя, в направлении которого подан сигнал"
+      },
+      {
+        "me": "samo u naselju vozaču u čijem smjeru se daje taj znak",
+        "en": "only in built-up areas for the driver in whose direction the signal is given",
+        "ru": "только в населённых пунктах для водителя, в направлении которого подан сигнал"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q90",
+    "question": {
+      "me": "Svjetlosna strelica zelene boje označava:",
+      "en": "A green light arrow means:",
+      "ru": "Световая стрелка зелёного цвета означает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da vozač treba da obrati pažnju na visinu vozila",
+        "en": "that the driver should pay attention to the vehicle's height",
+        "ru": "что водитель должен обратить внимание на высоту ТС"
+      },
+      {
+        "me": "da vozač zaustavi vozilo",
+        "en": "that the driver must stop the vehicle",
+        "ru": "что водитель должен остановить транспортное средство"
+      },
+      {
+        "me": "da je vozaču dozvoljeno kretanje",
+        "en": "that the driver is allowed to proceed",
+        "ru": "что водителю разрешено движение"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q91",
+    "question": {
+      "me": "Svjetlosni znaci kao na slici se koriste za regulisanje:",
+      "en": "The light signals shown in the picture are used to regulate:",
+      "ru": "Световые сигналы, как показано на картинке, используются для регулирования:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "saobraćaja na naplatnim rampama",
+        "en": "traffic at toll booths",
+        "ru": "движения на пунктах оплаты"
+      },
+      {
+        "me": "saobraćaja na trakama sa promjenljivim smjerom kretanja",
+        "en": "traffic on lanes with reversible direction",
+        "ru": "движения на полосах с изменяемым направлением"
+      },
+      {
+        "me": "prolaska kroz tunel",
+        "en": "passage through a tunnel",
+        "ru": "проезда через туннель"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q92",
+    "question": {
+      "me": "Verikalno podignuta ruka sa položajem šake policijskog službenika kao na slici znači:",
+      "en": "A vertically raised hand with the palm position of a police officer as shown in the picture means:",
+      "ru": "Вертикально поднятая рука полицейского с положением ладони, как показано на картинке, означает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "slobodan prolaz za sva vozila",
+        "en": "free passage for all vehicles",
+        "ru": "свободный проезд для всех ТС"
+      },
+      {
+        "me": "slobodan prolaz za vozila koja dolaze sa boka",
+        "en": "free passage for vehicles coming from the side",
+        "ru": "свободный проезд для ТС, подъезжающих сбоку"
+      },
+      {
+        "me": "obavezno zaustvljanje za sve učesnike",
+        "en": "mandatory stop for all road users",
+        "ru": "обязательная остановка для всех участников движения"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q93",
+    "question": {
+      "me": "Znak koji daje policijski službenik na slici:",
+      "en": "The signal given by the police officer in the picture:",
+      "ru": "Сигнал, который подаёт полицейский на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "može se davati iz vozila",
+        "en": "can be given from a vehicle",
+        "ru": "может подаваться из транспортного средства"
+      },
+      {
+        "me": "može se davati iz vozila, ali samo sa tablicom STOP",
+        "en": "can be given from a vehicle, but only with a STOP sign",
+        "ru": "может подаваться из ТС, но только с табличкой STOP"
+      },
+      {
+        "me": "ne može se davati iz vozila",
+        "en": "cannot be given from a vehicle",
+        "ru": "не может подаваться из транспортного средства"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q94",
+    "question": {
+      "me": "Svjetlosni saobraćajni znak koji je dat na slici, kada se naizmjenično uključuju dva okrugla crvena svijetla znači:",
+      "en": "The traffic light shown in the picture, when two round red lights flash alternately, means:",
+      "ru": "Светофор, показанный на картинке, когда два круглых красных огня мигают попеременно, означает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabranu kretanja vozaču na mjestu prelaza puta preko pruge",
+        "en": "prohibition of movement at a railway crossing",
+        "ru": "запрет движения на месте пересечения дороги с железной дорогой"
+      },
+      {
+        "me": "zabranu kretanju šinskog vozila",
+        "en": "prohibition of movement for rail vehicles",
+        "ru": "запрет движения для рельсового транспорта"
+      },
+      {
+        "me": "zabranu kretanja svih učesnika u saobraćaju",
+        "en": "prohibition of movement for all road users",
+        "ru": "запрет движения для всех участников дорожного движения"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q95",
+    "question": {
+      "me": "Na slici je prikazan semafor za regulisanje kretanja:",
+      "en": "The picture shows a traffic light for regulating the movement of:",
+      "ru": "На картинке показан светофор для регулирования движения:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "bicikala samo po biciklističkim trakama",
+        "en": "bicycles only on bicycle lanes",
+        "ru": "велосипедов только по велосипедным полосам"
+      },
+      {
+        "me": "bicikala i mopeda samo po biciklističkim stazama",
+        "en": "bicycles and mopeds only on bicycle paths",
+        "ru": "велосипедов и мопедов только по велосипедным дорожкам"
+      },
+      {
+        "me": "bicikala i mopeda po biciklističkim trakama",
+        "en": "bicycles and mopeds on bicycle lanes",
+        "ru": "велосипедов и мопедов по велосипедным полосам"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q96",
+    "question": {
+      "me": "Znak koji daje policijski službenik, kao na slici može se davati:",
+      "en": "The signal given by the police officer, as in the picture, can be given:",
+      "ru": "Сигнал, который подаёт полицейский, как на картинке, может подаваться:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na raskrsnici, ali samo sa stop tablicom",
+        "en": "at an intersection, but only with a STOP sign",
+        "ru": "на перекрёстке, но только с табличкой STOP"
+      },
+      {
+        "me": "na rasksnici i na otvorenom putu",
+        "en": "at an intersection and on an open road",
+        "ru": "на перекрёстке и на открытой дороге"
+      },
+      {
+        "me": "na otvorenom putu, ali samo sa stop tablicom",
+        "en": "on an open road, but only with a STOP sign",
+        "ru": "на открытой дороге, но только с табличкой STOP"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q97",
+    "question": {
+      "me": "Znak koji daje policijski službenik na slici znači da vozači vozila:",
+      "en": "The signal given by the police officer in the picture means that drivers of vehicles:",
+      "ru": "Сигнал, который подаёт полицейский на картинке, означает, что водители транспортных средств:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "koja dolaze sa njegovih bočnih strana imaju pravo prvenstva",
+        "en": "coming from his side directions have the right of way",
+        "ru": "подъезжающие с его боковых направлений имеют право преимущества"
+      },
+      {
+        "me": "kojima su okrenuta leđa imaju pravo prvenstva",
+        "en": "to whom his back is turned have the right of way",
+        "ru": "к которым он повернут спиной, имеют право преимущества"
+      },
+      {
+        "me": "nastave kretanje u skladu sa značenjem svijetala na semaforu",
+        "en": "should proceed according to the meaning of the traffic light",
+        "ru": "должны продолжать движение в соответствии с сигналом светофора"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q98",
+    "question": {
+      "me": "Na slici je prikazan kosnik koji:",
+      "en": "The picture shows a delineator that:",
+      "ru": "На картинке показан разделительный элемент, который:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "označava traku za spora vozila",
+        "en": "marks a lane for slow vehicles",
+        "ru": "обозначает полосу для медленных транспортных средств"
+      },
+      {
+        "me": "označava mjesto otvaranja trake",
+        "en": "marks the opening point of a lane",
+        "ru": "обозначает место открытия полосы"
+      },
+      {
+        "me": "označava mjesto zatvaranja trake",
+        "en": "marks the closing point of a lane",
+        "ru": "обозначает место закрытия полосы"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q99",
+    "question": {
+      "me": "Na slici je prikazan:",
+      "en": "The picture shows:",
+      "ru": "На картинке показан:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "uređaj za regulisanje kretanja tramvaja",
+        "en": "device for regulating tram movement",
+        "ru": "устройство для регулирования движения трамваев"
+      },
+      {
+        "me": "uređaj za regulisanje kretanja pješaka",
+        "en": "device for regulating pedestrian movement",
+        "ru": "устройство для регулирования движения пешеходов"
+      },
+      {
+        "me": "uređaj za označavanje usmjerenosti kolosijeka",
+        "en": "device for indicating track direction",
+        "ru": "устройство для обозначения направления рельсового пути"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q100",
+    "question": {
+      "me": "Hrizontalno odručena ruka policijskog službenika, kao na slici znači da:",
+      "en": "A horizontally extended arm of a police officer, as shown in the picture, means that:",
+      "ru": "Горизонтально вытянутая рука полицейского, как на картинке, означает, что:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "vozač tog vozila smanji brzinu kretanja",
+        "en": "the driver of that vehicle should reduce speed",
+        "ru": "водитель этого транспортного средства должен снизить скорость"
+      },
+      {
+        "me": "vozač tog vozila uspori vozilo i nastavi kretanje ulijevo",
+        "en": "the driver of that vehicle should slow down and turn left",
+        "ru": "водитель этого транспортного средства должен снизить скорость и повернуть налево"
+      },
+      {
+        "me": "je vozač tog vozila obavezan da zaustavi vozilo",
+        "en": "the driver of that vehicle must stop the vehicle",
+        "ru": "водитель этого транспортного средства обязан остановить автомобиль"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q101",
+    "question": {
+      "me": "Znak koji daje policijski službenik na slici:",
+      "en": "The signal given by the police officer in the picture:",
+      "ru": "Сигнал, который подаёт полицейский на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "može se davati i na raskrsnici i na otvorenom putu",
+        "en": "can be given both at an intersection and on an open road",
+        "ru": "может подаваться как на перекрёстке, так и на открытой дороге"
+      },
+      {
+        "me": "može se davati samo u naseljenom mjestu",
+        "en": "can be given only in built-up areas",
+        "ru": "может подаваться только в населённых пунктах"
+      },
+      {
+        "me": "može se davati samo na otvorenom putu",
+        "en": "can be given only on an open road",
+        "ru": "может подаваться только на открытой дороге"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q102",
+    "question": {
+      "me": "Privremena saobraćajna signalizacija data na slici označava:",
+      "en": "The temporary traffic sign shown in the picture indicates:",
+      "ru": "Временный дорожный знак, показанный на картинке, обозначает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zapreku na putu",
+        "en": "an obstacle on the road",
+        "ru": "препятствие на дороге"
+      },
+      {
+        "me": "vertikalnu zapreku",
+        "en": "a vertical obstacle",
+        "ru": "вертикальное препятствие"
+      },
+      {
+        "me": "usmjeravajući branik",
+        "en": "a guiding barrier",
+        "ru": "направляющий барьер"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q103",
+    "question": {
+      "me": "Prikazana svjetlosna signalizacija treba da je uključena:",
+      "en": "The shown light signal should be turned on:",
+      "ru": "Показанная световая сигнализация должна быть включена:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "noću i u uslovima smanjene vidljivosti",
+        "en": "at night and in conditions of reduced visibility",
+        "ru": "ночью и в условиях ограниченной видимости"
+      },
+      {
+        "me": "ako je veliki protok saobraćaja",
+        "en": "when there is heavy traffic flow",
+        "ru": "при большом потоке движения"
+      },
+      {
+        "me": "samo na lokalnim putevima",
+        "en": "only on local roads",
+        "ru": "только на местных дорогах"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q104",
+    "question": {
+      "me": "Položaj tijela policijskog službenika sa rukama horizontalno odručenim, znači da vozila:",
+      "en": "The body position of the police officer with arms extended horizontally means that vehicles:",
+      "ru": "Положение тела полицейского с горизонтально вытянутыми руками означает, что транспортные средства:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "kojima su okrenuta leđa imaju pravo prolaska",
+        "en": "to which his back is turned have the right of way",
+        "ru": "к которым он повернут спиной, имеют право проезда"
+      },
+      {
+        "me": "koja dolaze sa njegove bočne strana imaju pravo prolaska",
+        "en": "coming from his sides have the right of way",
+        "ru": "подъезжающие сбоку имеют право проезда"
+      },
+      {
+        "me": "da su svi vozači obavezni da zaustave vozilo",
+        "en": "all drivers must stop their vehicles",
+        "ru": "все водители обязаны остановить транспортное средство"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q105",
+    "question": {
+      "me": "Znak koji daje policijski službenik na slici:",
+      "en": "The signal given by the police officer in the picture:",
+      "ru": "Сигнал, который подаёт полицейский на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "može se davati samo na raskrsnici",
+        "en": "can be given only at an intersection",
+        "ru": "может подаваться только на перекрёстке"
+      },
+      {
+        "me": "može se davati i na raskrsnici i na otvorenom putu",
+        "en": "can be given both at an intersection and on an open road",
+        "ru": "может подаваться как на перекрёстке, так и на открытой дороге"
+      },
+      {
+        "me": "može se davati samo na otvorenom putu",
+        "en": "can be given only on an open road",
+        "ru": "может подаваться только на открытой дороге"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q106",
+    "question": {
+      "me": "Poprečne oznake na kolovozu predstavljaju:",
+      "en": "Transverse markings on the roadway represent:",
+      "ru": "Поперечная разметка на проезжей части обозначает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "poprečnu ivicu kolovoza",
+        "en": "the transverse edge of the roadway",
+        "ru": "поперечную границу проезжей части"
+      },
+      {
+        "me": "graničnu liniju kolovoza",
+        "en": "the boundary line of the roadway",
+        "ru": "граничную линию проезжей части"
+      },
+      {
+        "me": "liniju zaustavljanja",
+        "en": "the stop line",
+        "ru": "линию стоп"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q107",
+    "question": {
+      "me": "Ako vozila javnog gradskog prevoza koriste istu saobraćajnu traku kojom se kreću i šinska vozila, uređaj koji je prikazan na slici koristi se za regulisanje kretanja:",
+      "en": "If public transport vehicles use the same traffic lane as rail vehicles, the device shown in the picture is used to regulate the movement of:",
+      "ru": "Если транспорт общественного пользования использует ту же полосу, что и рельсовые транспортные средства, устройство на картинке используется для регулирования движения:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "tramvaja i autobusa",
+        "en": "trams and buses",
+        "ru": "трамваев и автобусов"
+      },
+      {
+        "me": "samo autobusa",
+        "en": "buses only",
+        "ru": "только автобусов"
+      },
+      {
+        "me": "samo tramvaja",
+        "en": "trams only",
+        "ru": "только трамваев"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q108",
+    "question": {
+      "me": "Kombinovani znak podizanje ruke i upotreba pištaljke, kao na slici, predstavlja:",
+      "en": "The combined signal of raising the hand and using a whistle, as shown in the picture, means:",
+      "ru": "Комбинированный сигнал поднятия руки и использования свистка, как на картинке, означает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabranu prolaza za sve vozače",
+        "en": "prohibition of passage for all drivers",
+        "ru": "запрет проезда для всех водителей"
+      },
+      {
+        "me": "slobodan prolaz za vozila koja dolaze samo sa bočne strane",
+        "en": "free passage for vehicles coming only from the side",
+        "ru": "свободный проезд для транспорта, приближающегося только сбоку"
+      },
+      {
+        "me": "zabranu prolaza za vozila koja dolaze samo sa bočne strane",
+        "en": "prohibition of passage for vehicles coming only from the side",
+        "ru": "запрет проезда для транспорта, приближающегося только сбоку"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q109",
+    "question": {
+      "me": "Znak koji daje policijski službenik na slici:",
+      "en": "The signal given by the police officer in the picture:",
+      "ru": "Сигнал, который подаёт полицейский на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ne može se davati sa pištaljkom u raskrsnici",
+        "en": "cannot be given with a whistle at an intersection",
+        "ru": "не может подаваться со свистком на перекрёстке"
+      },
+      {
+        "me": "može se davati sa pištaljkom u raskrsnici",
+        "en": "can be given with a whistle at an intersection",
+        "ru": "может подаваться со свистком на перекрёстке"
+      },
+      {
+        "me": "ne može se davati sa STOP tablicom",
+        "en": "cannot be given with a STOP sign",
+        "ru": "не может подаваться с табличкой STOP"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q110",
+    "question": {
+      "me": "Na slici su prikazana svjetla na semaforu, a redoslijed uključenja svjetala je:",
+      "en": "The picture shows traffic lights, and the sequence of lights is:",
+      "ru": "На картинке показаны сигналы светофора, и последовательность их включения следующая:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "1-2-3-4",
+        "en": "1-2-3-4",
+        "ru": "1-2-3-4"
+      },
+      {
+        "me": "1-4-3-2",
+        "en": "1-4-3-2",
+        "ru": "1-4-3-2"
+      },
+      {
+        "me": "1-3-2-4",
+        "en": "1-3-2-4",
+        "ru": "1-3-2-4"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q111",
+    "question": {
+      "me": "Na semaforima sa trobojnim svijetlima:",
+      "en": "On traffic lights with three-color signals:",
+      "ru": "На светофорах с трёхцветными сигналами:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zeleno svijetlo može biti trepćuće",
+        "en": "the green light may be flashing",
+        "ru": "зелёный сигнал может мигать"
+      },
+      {
+        "me": "zeleno svijetlo ne može biti trepćuće",
+        "en": "the green light cannot be flashing",
+        "ru": "зелёный сигнал не может мигать"
+      },
+      {
+        "me": "zeleno svijetlo može biti uključeno sa crvenim svijetlom",
+        "en": "the green light may be on together with the red light",
+        "ru": "зелёный сигнал может быть включён вместе с красным"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q112",
+    "question": {
+      "me": "Položaj tijela policijskog službenika kao na slici, znači da vozila:",
+      "en": "The position of the police officer's body as shown in the picture means that vehicles:",
+      "ru": "Положение тела полицейского, как на картинке, означает, что транспортные средства:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "koja dolaze sa njegove bočne strane nemaju pravo prolaska",
+        "en": "coming from his side do not have the right of way",
+        "ru": "подъезжающие сбоку не имеют права проезда"
+      },
+      {
+        "me": "da su svi vozači obavezni da zaustave vozilo",
+        "en": "all drivers must stop their vehicles",
+        "ru": "все водители обязаны остановить транспортное средство"
+      },
+      {
+        "me": "koja dolaze sa njegove bočne strane imaju pravo prolaska",
+        "en": "coming from his side have the right of way",
+        "ru": "подъезжающие сбоку имеют право проезда"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q113",
+    "question": {
+      "me": "Znak koji daje policijski službenik na slici:",
+      "en": "The signal given by the police officer in the picture:",
+      "ru": "Сигнал, который подаёт полицейский на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "može se davati samo na raskrsnici",
+        "en": "can be given only at an intersection",
+        "ru": "может подаваться только на перекрёстке"
+      },
+      {
+        "me": "može se davati samo na otvorenom putu",
+        "en": "can be given only on an open road",
+        "ru": "может подаваться только на открытой дороге"
+      },
+      {
+        "me": "može se davati i na raskrsnici i na otvorenom putu",
+        "en": "can be given both at an intersection and on an open road",
+        "ru": "может подаваться как на перекрёстке, так и на открытой дороге"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q114",
+    "question": {
+      "me": "Na slici je prikazan:",
+      "en": "The picture shows:",
+      "ru": "На картинке показан:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "usmjeravajući branik",
+        "en": "a guiding barrier",
+        "ru": "направляющий барьер"
+      },
+      {
+        "me": "čeoni branik",
+        "en": "a front barrier",
+        "ru": "лобовой барьер"
+      },
+      {
+        "me": "zapreka na putu",
+        "en": "an obstacle on the road",
+        "ru": "препятствие на дороге"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q115",
+    "question": {
+      "me": "Na slici je prikazan:",
+      "en": "The picture shows:",
+      "ru": "На картинке показан:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "semafor za regulisanje kretanja svih učesnika",
+        "en": "a traffic light for regulating the movement of all participants",
+        "ru": "светофор для регулирования движения всех участников"
+      },
+      {
+        "me": "semafor za regulisanje kretanja biciklista",
+        "en": "a traffic light for regulating the movement of cyclists",
+        "ru": "светофор для регулирования движения велосипедистов"
+      },
+      {
+        "me": "semafor za regulisanje kretanja pješaka",
+        "en": "a traffic light for regulating the movement of pedestrians",
+        "ru": "светофор для регулирования движения пешеходов"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q116",
+    "question": {
+      "me": "Vetikalno podignuta ruka, kao na slici znači:",
+      "en": "A vertically raised hand, as in the picture, means:",
+      "ru": "Вертикально поднятая рука, как на картинке, означает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prestanak važenja naredbi koje daje policijski službenik",
+        "en": "termination of the orders given by the police officer",
+        "ru": "прекращение действия указаний, поданных полицейским"
+      },
+      {
+        "me": "zabranu prolaza za sve vozače u saobraćaju",
+        "en": "prohibition of passage for all drivers in traffic",
+        "ru": "запрет проезда для всех водителей"
+      },
+      {
+        "me": "da vozila koja dolaze sa boka imaju slobodan prolaz",
+        "en": "that vehicles coming from the side have free passage",
+        "ru": "что транспорт, приближающийся сбоку, имеет свободный проезд"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q117",
+    "question": {
+      "me": "Znak koji daje policijski službenik na slici:",
+      "en": "The signal given by the police officer in the picture:",
+      "ru": "Сигнал, который подаёт полицейский на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "može se davati samo na raskrsnici",
+        "en": "can be given only at an intersection",
+        "ru": "может подаваться только на перекрёстке"
+      },
+      {
+        "me": "može se davati samo na otvorenom putu",
+        "en": "can be given only on an open road",
+        "ru": "может подаваться только на открытой дороге"
+      },
+      {
+        "me": "ne može se davati na raskrsnici",
+        "en": "cannot be given at an intersection",
+        "ru": "не может подаваться на перекрёстке"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q118",
+    "question": {
+      "me": "Na obilježenom stajalištu, kao na slici, smije da se zaustavi vozač:",
+      "en": "At a marked stop, as in the picture, the driver may stop:",
+      "ru": "На обозначенной остановке, как на картинке, водитель может остановиться:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "putničkog vozila radi ulaska ili izlaska putnika",
+        "en": "a passenger vehicle for boarding or alighting passengers",
+        "ru": "легкового автомобиля для посадки или высадки пассажиров"
+      },
+      {
+        "me": "teretnog vozila samo radi utovara ili istovara",
+        "en": "a truck only for loading or unloading",
+        "ru": "грузовика только для загрузки или разгрузки"
+      },
+      {
+        "me": "vozila za javni prevoz putnika",
+        "en": "a vehicle for public passenger transport",
+        "ru": "транспортного средства для общественных перевозок пассажиров"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q119",
+    "question": {
+      "me": "Uključena svijetla na semaforu, kao na slici, znače:",
+      "en": "The lights on the traffic light, as in the picture, mean:",
+      "ru": "Включённые сигналы светофора, как на картинке, означают:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da vozač može da se kreće u pravcu strelice pri čemu ne ometa druge učesnike u saobraćaju",
+        "en": "the driver may move in the direction of the arrow without obstructing other road users",
+        "ru": "водитель может двигаться в направлении стрелки, не мешая другим участникам движения"
+      },
+      {
+        "me": "da vozač može da se kreće u pravcu strelice ne obraćajući pažnju na druge učesnike u saobraćaju",
+        "en": "the driver may move in the direction of the arrow without paying attention to other road users",
+        "ru": "водитель может двигаться в направлении стрелки, не обращая внимания на других участников движения"
+      },
+      {
+        "me": "zabranjeno kretanje u smjeru označenom dopunskom zelenom strelicom",
+        "en": "movement in the direction indicated by the additional green arrow is prohibited",
+        "ru": "движение в направлении, указанном дополнительной зелёной стрелкой, запрещено"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q120",
+    "question": {
+      "me": "Policijski službenik daje znak iz vozila, kao na slici:",
+      "en": "The police officer gives a signal from the vehicle, as in the picture:",
+      "ru": "Полицейский подаёт сигнал из автомобиля, как на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "u skladu sa propisima",
+        "en": "in accordance with regulations",
+        "ru": "в соответствии с правилами"
+      },
+      {
+        "me": "suprotno propisima",
+        "en": "contrary to regulations",
+        "ru": "в нарушение правил"
+      },
+      {
+        "me": "u skladu sa propisima samo u naseljenom mjestu",
+        "en": "in accordance with regulations only in a populated area",
+        "ru": "в соответствии с правилами только в населённом пункте"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t3q121",
+    "question": {
+      "me": "U situaciji prikazanoj na slici, znak koji daje policijski službenik vozaču znači:",
+      "en": "In the situation shown in the picture, the signal given by the police officer to the driver means:",
+      "ru": "В ситуации, показанной на картинке, сигнал полицейского для водителя означает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da ubrza kretanje vozila",
+        "en": "to speed up the vehicle",
+        "ru": "ускорить движение автомобиля"
+      },
+      {
+        "me": "da izvrši preticanje sa desne strane",
+        "en": "to overtake on the right side",
+        "ru": "выполнить обгон справа"
+      },
+      {
+        "me": "da zaustavi vozilo",
+        "en": "to stop the vehicle",
+        "ru": "остановить транспортное средство"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q122",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "obavezan izlaz u slučaju opasnosti",
+        "en": "mandatory exit in case of danger",
+        "ru": "обязательный выход в случае опасности"
+      },
+      {
+        "me": "udaljenost izlaza u slučaju opasnosti",
+        "en": "distance to exit in case of danger",
+        "ru": "расстояние до выхода в случае опасности"
+      },
+      {
+        "me": "putokaz za pješake",
+        "en": "pedestrian direction sign",
+        "ru": "указатель направления для пешеходов"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t3q123",
+    "question": {
+      "me": "Na slici je prikazan zaobracajni znak:#",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabrana skretanja ulijevo",
+        "en": "no left turn",
+        "ru": "поворот налево запрещён"
+      },
+      {
+        "me": "zabrana okretanja vozila na putu",
+        "en": "no turning the vehicle on the road",
+        "ru": "разворот на дороге запрещён"
+      },
+      {
+        "me": "zabrana polukružnog okretanja",
+        "en": "no U-turn",
+        "ru": "запрещён разворот (полукруг)"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t3q124",
+    "question": {
+      "me": "Na slici je prikazan saobraćajni znak:",
+      "en": "The picture shows a traffic sign:",
+      "ru": "На картинке показан дорожный знак:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zastavica za upozorenje na opasnost sa desne strane",
+        "en": "flag warning of danger from the right side",
+        "ru": "флажок для предупреждения об опасности справа"
+      },
+      {
+        "me": "bočni vjetar sa desne strane",
+        "en": "side wind from the right",
+        "ru": "боковой ветер справа"
+      },
+      {
+        "me": "bočni vjetar sa lijeve strane",
+        "en": "side wind from the left",
+        "ru": "боковой ветер слева"
+      }
+    ],
+    "correctIndex": 2
+  }
+]

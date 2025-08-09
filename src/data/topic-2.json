@@ -1,0 +1,4162 @@
+[
+  {
+    "id": "t2q1",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/1-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "zaustaviću se ispred raskrsnice",
+        "en": "I will stop in front of the intersection",
+        "ru": "Я остановлюсь перед перекрёстком"
+      },
+      {
+        "me": "propustiću vozilo koje skreće lijevo i nastaviti kretanje",
+        "en": "I will let the vehicle turning left pass and continue driving",
+        "ru": "Я пропущу транспортное средство, поворачивающее налево, и продолжу движение"
+      },
+      {
+        "me": "nastaviću kretanje pravo",
+        "en": "I will continue driving straight",
+        "ru": "Я продолжу движение прямо"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q2",
+    "question": {
+      "me": "U situaciji prikazanoj na slici dužni ste da postupate:",
+      "en": "In the situation shown in the picture, you must act according to:",
+      "ru": "В ситуации, показанной на картинке, вы обязаны действовать согласно:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "po uključenom svijetlu na semaforu",
+        "en": "the light on the traffic signal",
+        "ru": "сигналу светофора"
+      },
+      {
+        "me": "po vertikalnoj saobraćajnoj signalizaciji",
+        "en": "the vertical traffic signs",
+        "ru": "вертикальной дорожной разметке/знакам"
+      },
+      {
+        "me": "po znaku koji daje ovlašćeni policijski službenik",
+        "en": "the signal given by the authorized police officer",
+        "ru": "сигналу, подаваемому уполномоченным сотрудником полиции"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q3",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/3-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo ne propuštajući vozilo 1",
+        "en": "I will continue straight without letting vehicle 1 pass",
+        "ru": "Я продолжу движение прямо, не пропуская транспортное средство 1"
+      },
+      {
+        "me": "propustiću vozilo 1 i nastaviti kretanje",
+        "en": "I will let vehicle 1 pass and then continue driving",
+        "ru": "Я пропущу транспортное средство 1 и продолжу движение"
+      },
+      {
+        "me": "ubrzaću kretanje i prije vozila 1 proći kroz raskrsnicu",
+        "en": "I will speed up and pass through the intersection before vehicle 1",
+        "ru": "Я ускорюсь и проеду перекрёсток перед транспортным средством 1"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q4",
+    "question": {
+      "me": "Znak izričite naredbe u situaciji kao na slici ima značenje:",
+      "en": "The mandatory sign in a situation like the one shown means:",
+      "ru": "Знак предписания в ситуации, как на картинке, означает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ukrštanje sa putem sa prvenstvom prolaza",
+        "en": "intersection with a priority road",
+        "ru": "пересечение с дорогой с преимуществом проезда"
+      },
+      {
+        "me": "prvenstvo u odnosu na vozila iz suprotnog smjera",
+        "en": "priority over oncoming vehicles",
+        "ru": "преимущество по отношению к транспортным средствам встречного направления"
+      },
+      {
+        "me": "obavezno zaustavljanje",
+        "en": "mandatory stop",
+        "ru": "обязательная остановка"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q5",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici, ako sa vozilom 2 zadržavate pravac kretanja:",
+      "en": "How will you proceed in the situation shown in the picture, if you maintain direction with vehicle 2:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке, если с транспортным средством 2 сохраняете направление движения:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/5-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje bez propuštanja vozila",
+        "en": "I will continue driving without letting any vehicle pass",
+        "ru": "Я продолжу движение, не пропуская транспортные средства"
+      },
+      {
+        "me": "nastaviću kretanje uz propuštanje samo vozila 1",
+        "en": "I will continue driving, letting only vehicle 1 pass",
+        "ru": "Я продолжу движение, пропустив только транспортное средство 1"
+      },
+      {
+        "me": "nastaviću kretanje uz propuštanje vozila 3 i 4",
+        "en": "I will continue driving, letting vehicles 3 and 4 pass",
+        "ru": "Я продолжу движение, пропустив транспортные средства 3 и 4"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q6",
+    "question": {
+      "me": "U situaciji prikazanoj na slici redoslijed prolaska vozila je:",
+      "en": "In the situation shown in the picture, the order of vehicles passing is:",
+      "ru": "В ситуации, показанной на картинке, порядок проезда транспортных средств:"
+    },
+    "image": "",
+    "options": [],
+    "correctIndex": null
+  },
+  {
+    "id": "t2q7",
+    "question": {
+      "me": "Ako je biciklista ušao u raskrsnicu na crveno svijetlo na semaforu u smjeru svog kretanja, kao na slici:",
+      "en": "If a cyclist entered the intersection on a red light in the direction of travel, as shown in the picture:",
+      "ru": "Если велосипедист въехал на перекрёсток на красный сигнал светофора в направлении своего движения, как на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/7-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propisno vrši radnju prolaska kroz raskrsnicu",
+        "en": "is correctly performing the action of passing through the intersection",
+        "ru": "действует правильно при проезде перекрёстка"
+      },
+      {
+        "me": "nepropisno jer treba da gura biciklo pored sebe",
+        "en": "incorrectly, because they should push the bicycle beside them",
+        "ru": "неправильно, так как он должен вести велосипед рядом с собой"
+      },
+      {
+        "me": "nepropisno vrši radnju prolaska kroz raskrsnicu",
+        "en": "is incorrectly performing the action of passing through the intersection",
+        "ru": "неправильно выполняет проезд перекрёстка"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q8",
+    "question": {
+      "me": "U situaciji prikazanoj na slici biciklista prelazi kolovoz na:",
+      "en": "In the situation shown in the picture, the cyclist is crossing the carriageway on:",
+      "ru": "В ситуации, показанной на картинке, велосипедист пересекает проезжую часть по:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "obilježenoj biciklističkoj stazi",
+        "en": "a marked bicycle path",
+        "ru": "обозначенной велосипедной дорожке"
+      },
+      {
+        "me": "obilježenoj biciklističkoj traci",
+        "en": "a marked bicycle lane",
+        "ru": "обозначенной велосипедной полосе"
+      },
+      {
+        "me": "obilježenoj razdjelnoj liniji pješačkog prelaza",
+        "en": "a marked dividing line of a pedestrian crossing",
+        "ru": "обозначенной разделительной линии пешеходного перехода"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q9",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/9-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propustiću putničko vozilo 3 i nastaviti kretanje",
+        "en": "I will let passenger vehicle 3 pass and continue driving",
+        "ru": "Я пропущу легковой автомобиль 3 и продолжу движение"
+      },
+      {
+        "me": "propustiću tramvaj 2 i nastaviti kretanje",
+        "en": "I will let tram 2 pass and continue driving",
+        "ru": "Я пропущу трамвай 2 и продолжу движение"
+      },
+      {
+        "me": "propustiću tramvaj 2 i putničko vozilo 3, pa nastaviti kretanje",
+        "en": "I will let tram 2 and passenger vehicle 3 pass, then continue driving",
+        "ru": "Я пропущу трамвай 2 и легковой автомобиль 3, затем продолжу движение"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q10",
+    "question": {
+      "me": "Redoslijed prolaska vozila kroz raskrsnicu je:",
+      "en": "The order of vehicles passing through the intersection is:",
+      "ru": "Порядок проезда транспортных средств через перекрёсток:"
+    },
+    "image": "",
+    "options": [],
+    "correctIndex": null
+  },
+  {
+    "id": "t2q11",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/11-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo",
+        "en": "I will continue driving straight",
+        "ru": "Я продолжу движение прямо"
+      },
+      {
+        "me": "nastaviću kretanje pravo uz propuštanje vozila 4 i 5",
+        "en": "I will continue straight, letting vehicles 4 and 5 pass",
+        "ru": "Я продолжу движение прямо, пропустив транспортные средства 4 и 5"
+      },
+      {
+        "me": "zaustaviću vozilo",
+        "en": "I will stop the vehicle",
+        "ru": "Я остановлю транспортное средство"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q12",
+    "question": {
+      "me": "U prikazanoj situaciji vozilo 2 će:",
+      "en": "In the shown situation, vehicle 2 will:",
+      "ru": "В показанной ситуации транспортное средство 2:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "se zaustaviti i propustiti vozilo",
+        "en": "stop and let the vehicle pass",
+        "ru": "остановится и пропустит транспортное средство"
+      },
+      {
+        "me": "nastaviti kretanje ulijevo bez propuštanja vozila 1",
+        "en": "continue turning left without letting vehicle 1 pass",
+        "ru": "продолжит поворот налево, не пропуская транспортное средство 1"
+      },
+      {
+        "me": "se zaustaviti zbog znaka koji daje ovlašćeno lice",
+        "en": "stop due to the signal given by the authorized person",
+        "ru": "остановится из-за сигнала, поданного уполномоченным лицом"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q13",
+    "question": {
+      "me": "U situaciji prikazanoj na slici prvenstvo prolaza ima:",
+      "en": "In the situation shown in the picture, the right of way has:",
+      "ru": "В ситуации, показанной на картинке, преимущество проезда имеет:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/13-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "vozilo 1 u odnosu na vozilo 2",
+        "en": "vehicle 1 over vehicle 2",
+        "ru": "транспортное средство 1 по отношению к транспортному средству 2"
+      },
+      {
+        "me": "vozilo 2 u odnosu na vozilo 1",
+        "en": "vehicle 2 over vehicle 1",
+        "ru": "транспортное средство 2 по отношению к транспортному средству 1"
+      },
+      {
+        "me": "vozilo 1 zbog pravila desne strane",
+        "en": "vehicle 1 due to the right-hand rule",
+        "ru": "транспортное средство 1 из-за правила правой руки"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q14",
+    "question": {
+      "me": "U situaciji prikazanoj na slici redoslijed prolaska vozila regulisan je:",
+      "en": "In the situation shown in the picture, the order of vehicles passing is regulated by:",
+      "ru": "В ситуации, показанной на картинке, порядок проезда транспортных средств регулируется:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pravilom propuštanja vozila sa desne strane",
+        "en": "the rule of yielding to vehicles from the right",
+        "ru": "правилом пропуска транспортных средств справа"
+      },
+      {
+        "me": "pravilom propuštanja vozila sa lijeve strane",
+        "en": "the rule of yielding to vehicles from the left",
+        "ru": "правилом пропуска транспортных средств слева"
+      },
+      {
+        "me": "vertikalnim saobraćajnim znakom",
+        "en": "a vertical traffic sign",
+        "ru": "вертикальным дорожным знаком"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q15",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/15-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propustiću vozilo koje skreće ulijevo",
+        "en": "I will let the vehicle turning left pass",
+        "ru": "Я пропущу транспортное средство, поворачивающее налево"
+      },
+      {
+        "me": "nastaviću kretanje pravo jer imam prvenstvo prolaza",
+        "en": "I will continue straight because I have the right of way",
+        "ru": "Я продолжу движение прямо, так как имею преимущество проезда"
+      },
+      {
+        "me": "zaustaviću se ispred raskrsnice zbog znaka STOP",
+        "en": "I will stop in front of the intersection due to the STOP sign",
+        "ru": "Я остановлюсь перед перекрёстком из-за знака STOP"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q16",
+    "question": {
+      "me": "U situaciji prikazanoj na slici postupićete po:",
+      "en": "In the situation shown in the picture, you will act according to:",
+      "ru": "В ситуации, показанной на картинке, вы будете действовать по:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "saobraćajnom znaku STOP",
+        "en": "the STOP traffic sign",
+        "ru": "дорожному знаку STOP"
+      },
+      {
+        "me": "značenju svjetlosnih znakova na semaforu",
+        "en": "the meaning of the traffic lights",
+        "ru": "значению сигналов светофора"
+      },
+      {
+        "me": "saobraćajnom pravilu ulaska u neregulisanu raskrsnicu",
+        "en": "the traffic rule for entering an uncontrolled intersection",
+        "ru": "правилу въезда на нерегулируемый перекрёсток"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q17",
+    "question": {
+      "me": "U situaciji prikazanoj na slici redoslijed prolaska vozila je:",
+      "en": "In the situation shown in the picture, the order of vehicles passing is:",
+      "ru": "В ситуации, показанной на картинке, порядок проезда транспортных средств:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/17-pravila-saobracaja.jpg",
+    "options": [],
+    "correctIndex": null
+  },
+  {
+    "id": "t2q18",
+    "question": {
+      "me": "U situaciji prikazanoj na slici redoslijed prolaska kroz raskrsnicu je regulisan:",
+      "en": "In the situation shown in the picture, the order of passing through the intersection is regulated by:",
+      "ru": "В ситуации, показанной на картинке, порядок проезда через перекрёсток регулируется:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "saobraćajnim znakom",
+        "en": "a traffic sign",
+        "ru": "дорожным знаком"
+      },
+      {
+        "me": "pravilom propuštanja vozila sa desne strane",
+        "en": "the rule of yielding to vehicles from the right",
+        "ru": "правилом пропуска транспортных средств справа"
+      },
+      {
+        "me": "horizontalnim oznakama",
+        "en": "horizontal markings",
+        "ru": "горизонтальной разметкой"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q19",
+    "question": {
+      "me": "U situaciji prikazanoj na slici prilikom skretanja ulijevo treba da:",
+      "en": "In the situation shown in the picture, when turning left you should:",
+      "ru": "В ситуации, показанной на картинке, при повороте налево вы должны:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/19-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastavim kretanje bez propuštanja vozila 2, 3 i 4",
+        "en": "continue driving without letting vehicles 2, 3, and 4 pass",
+        "ru": "продолжить движение, не пропуская транспортные средства 2, 3 и 4"
+      },
+      {
+        "me": "propustim vozila 3 i 4",
+        "en": "let vehicles 3 and 4 pass",
+        "ru": "пропустить транспортные средства 3 и 4"
+      },
+      {
+        "me": "propustim vozila 2, 3 i -.",
+        "en": "let vehicles 2, 3, and - pass",
+        "ru": "пропустить транспортные средства 2, 3 и -"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q20",
+    "question": {
+      "me": "U situaciji prikazanoj na slici strelice na kolovozu (bijele boje) obilježavaju:",
+      "en": "In the situation shown in the picture, the arrows on the roadway (white) indicate:",
+      "ru": "В ситуации, показанной на картинке, стрелки на проезжей части (белого цвета) обозначают:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "liniju usmjeravanja",
+        "en": "a guiding line",
+        "ru": "линию направления"
+      },
+      {
+        "me": "obavezan smjer samo za putnička vozila",
+        "en": "a mandatory direction only for passenger vehicles",
+        "ru": "обязательное направление только для легковых автомобилей"
+      },
+      {
+        "me": "obavezan smjer kretanja",
+        "en": "a mandatory direction of travel",
+        "ru": "обязательное направление движения"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q21",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/21-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo bez propuštanja tramvaja",
+        "en": "I will continue straight without letting the tram pass",
+        "ru": "Я продолжу движение прямо, не пропуская трамвай"
+      },
+      {
+        "me": "nastaviću kretanje pravo nakon propuštanja tramvaja",
+        "en": "I will continue straight after letting the tram pass",
+        "ru": "Я продолжу движение прямо после того, как пропущу трамвай"
+      },
+      {
+        "me": "uz povećanu opreznost nastaviću kretanje pravo",
+        "en": "I will continue straight with increased caution",
+        "ru": "Я продолжу движение прямо с повышенной осторожностью"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q22",
+    "question": {
+      "me": "U situaciji prikazanoj na slici redoslijed prolaska kroz raskrsnicu je regulisan:",
+      "en": "In the situation shown in the picture, the order of passing through the intersection is regulated by:",
+      "ru": "В ситуации, показанной на картинке, порядок проезда через перекрёсток регулируется:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "vertikalnom signalizacijom",
+        "en": "vertical signaling",
+        "ru": "вертикальной сигнализацией"
+      },
+      {
+        "me": "primjenom pravila desne strane",
+        "en": "the application of the right-hand rule",
+        "ru": "применением правила правой стороны"
+      },
+      {
+        "me": "primjenom pravila prvenstva prolaza",
+        "en": "the application of the right of way rule",
+        "ru": "применением правила приоритета проезда"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q23",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/23-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "zaustaviću se ispred raskrsnice i propustiti vozilo",
+        "en": "I will stop before the intersection and let the vehicle pass",
+        "ru": "Я остановлюсь перед перекрёстком и пропущу транспортное средство"
+      },
+      {
+        "me": "nastaviću kretanje pravo uz povećanu pažnju",
+        "en": "I will continue straight with increased attention",
+        "ru": "Я продолжу движение прямо с повышенным вниманием"
+      },
+      {
+        "me": "nastaviću kretanje pravo bez propuštanja vozila 2",
+        "en": "I will continue straight without letting vehicle 2 pass",
+        "ru": "Я продолжу движение прямо, не пропуская транспортное средство 2"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q24",
+    "question": {
+      "me": "U situaciji prikazanoj na slici dopunska tabla označava:",
+      "en": "In the situation shown in the picture, the supplementary plate indicates:",
+      "ru": "В ситуации, показанной на картинке, дополнительная табличка обозначает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nailazak na obilaznicu",
+        "en": "approaching a bypass road",
+        "ru": "приближение к объездной дороге"
+      },
+      {
+        "me": "da se krećem po putu sa prvenstvom prolaza",
+        "en": "that I am driving on a priority road",
+        "ru": "что я двигаюсь по дороге с приоритетом проезда"
+      },
+      {
+        "me": "spajanje sa putem sa prvenstvom prolaza",
+        "en": "merging with a priority road",
+        "ru": "слияние с дорогой с приоритетом проезда"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q25",
+    "question": {
+      "me": "U situaciji kao na slici, kada prolazite pored vozila 2 koje se kreće iz suprotnog smjera je radnja:",
+      "en": "In the situation as in the picture, when you pass by vehicle 2 coming from the opposite direction, the action is:",
+      "ru": "В ситуации, как на картинке, когда вы проезжаете мимо транспортного средства 2, движущегося во встречном направлении, это действие:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/25-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "Obilaženja",
+        "en": "Passing",
+        "ru": "Объезд"
+      },
+      {
+        "me": "Mimoilaženja",
+        "en": "Meeting",
+        "ru": "Разъезд"
+      },
+      {
+        "me": "Preticanja",
+        "en": "Overtaking",
+        "ru": "Обгон"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q26",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo ne propuštajući pješaka",
+        "en": "I will continue straight without letting the pedestrian pass",
+        "ru": "Я продолжу движение прямо, не пропуская пешехода"
+      },
+      {
+        "me": "ubrzaću kretanje vozila i proći ispred pješaka",
+        "en": "I will accelerate and pass in front of the pedestrian",
+        "ru": "Я ускорюсь и проеду перед пешеходом"
+      },
+      {
+        "me": "zaustaviću se i propustiti pješaka",
+        "en": "I will stop and let the pedestrian pass",
+        "ru": "Я остановлюсь и пропущу пешехода"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q27",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/27-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "smijem preticati",
+        "en": "I am allowed to overtake",
+        "ru": "Мне разрешено обгонять"
+      },
+      {
+        "me": "ne smijem preticati",
+        "en": "I am not allowed to overtake",
+        "ru": "Мне не разрешено обгонять"
+      },
+      {
+        "me": "smijem preticati zbog oznaka na kolovozu",
+        "en": "I am allowed to overtake because of the road markings",
+        "ru": "Мне разрешено обгонять из-за разметки на дороге"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q28",
+    "question": {
+      "me": "U situaciji prikazanoj na slici neisprekidana uzdužna linija uz desnu ivicu kolovoza označava:",
+      "en": "In the situation shown in the picture, the solid longitudinal line along the right edge of the road indicates:",
+      "ru": "В ситуации, показанной на картинке, сплошная продольная линия вдоль правого края проезжей части обозначает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ivicu kolovoza",
+        "en": "the edge of the roadway",
+        "ru": "край проезжей части"
+      },
+      {
+        "me": "ivičnu liniju",
+        "en": "the edge line",
+        "ru": "краевая линия"
+      },
+      {
+        "me": "razdjelnu liniju",
+        "en": "the dividing line",
+        "ru": "разделительная линия"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q29",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/29-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "zaustaviću se ispred raskrsnice",
+        "en": "I will stop before the intersection",
+        "ru": "Я остановлюсь перед перекрёстком"
+      },
+      {
+        "me": "propustiću vozila iz suprotnog smjera pa nastaviti kretanje",
+        "en": "I will let the vehicles from the opposite direction pass and then continue",
+        "ru": "Я пропущу транспортные средства со встречного направления и продолжу движение"
+      },
+      {
+        "me": "nastaviću kretanje ne propuštajući vozila iz suprotnog smjera",
+        "en": "I will continue without letting vehicles from the opposite direction pass",
+        "ru": "Я продолжу движение, не пропуская транспортные средства со встречного направления"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q30",
+    "question": {
+      "me": "U situaciji prikazanoj na slici biciklisti se kreću:",
+      "en": "In the situation shown in the picture, the cyclists are riding:",
+      "ru": "В ситуации, показанной на картинке, велосипедисты движутся:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nepropisno, jer su napravili kolonu",
+        "en": "improperly, because they formed a column",
+        "ru": "неправильно, потому что они сформировали колонну"
+      },
+      {
+        "me": "nepropisno, jer ne nose prsluk sa reflektujućim osobinama",
+        "en": "improperly, because they are not wearing a reflective vest",
+        "ru": "неправильно, потому что они не носят жилет со светоотражающими элементами"
+      },
+      {
+        "me": "propisno",
+        "en": "properly",
+        "ru": "правильно"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q31",
+    "question": {
+      "me": "U situaciji kao na slici:",
+      "en": "In the situation as shown in the picture:",
+      "ru": "В ситуации, как показано на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/31-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje desno",
+        "en": "I will continue driving to the right",
+        "ru": "Я продолжу движение направо"
+      },
+      {
+        "me": "zaustaviću se ispred raskrsnice",
+        "en": "I will stop before the intersection",
+        "ru": "Я остановлюсь перед перекрёстком"
+      },
+      {
+        "me": "nastaviću kretanje pravo",
+        "en": "I will continue driving straight",
+        "ru": "Я продолжу движение прямо"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q32",
+    "question": {
+      "me": "U situaciji prikazanoj na slici postupićete po:",
+      "en": "In the situation shown in the picture, you will act according to:",
+      "ru": "В ситуации, показанной на картинке, вы будете действовать согласно:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "svjetlosnom saobraćajnom znaku",
+        "en": "the traffic light signal",
+        "ru": "светофору"
+      },
+      {
+        "me": "vertikalnom saobraćajnom znaku",
+        "en": "the vertical traffic sign",
+        "ru": "вертикальному дорожному знаку"
+      },
+      {
+        "me": "horizontalnim oznakama",
+        "en": "the horizontal road markings",
+        "ru": "горизонтальной разметке"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q33",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/33-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo",
+        "en": "I will continue driving straight",
+        "ru": "Я продолжу движение прямо"
+      },
+      {
+        "me": "zaustaviću vozilo",
+        "en": "I will stop the vehicle",
+        "ru": "Я остановлю транспортное средство"
+      },
+      {
+        "me": "nastaviću kretanje lijevo nakon prouštanja vozila 2 i 3",
+        "en": "I will turn left after letting vehicles 2 and 3 pass",
+        "ru": "Я поверну налево после того, как пропущу транспортные средства 2 и 3"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q34",
+    "question": {
+      "me": "U situaciji prikazanoj na slici policijsko vozilo:",
+      "en": "In the situation shown in the picture, the police vehicle:",
+      "ru": "В ситуации, показанной на картинке, полицейский автомобиль:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "može da nastavi kretanje pravo",
+        "en": "can continue driving straight",
+        "ru": "может продолжить движение прямо"
+      },
+      {
+        "me": "mora da se zaustavi",
+        "en": "must stop",
+        "ru": "должен остановиться"
+      },
+      {
+        "me": "može da nastavi kretanje u bilo kojem pravcu",
+        "en": "can continue driving in any direction",
+        "ru": "может продолжить движение в любом направлении"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q35",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozač:",
+      "en": "In the situation shown in the picture, the driver:",
+      "ru": "В ситуации, показанной на картинке, водитель:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/35-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "vozilo 1 treba da propusti vozilo 2",
+        "en": "vehicle 1 must let vehicle 2 pass",
+        "ru": "транспортное средство 1 должно пропустить транспортное средство 2"
+      },
+      {
+        "me": "vozilo 2 treba da ubrza kretanje i prođe ispred vozila 1",
+        "en": "vehicle 2 should accelerate and pass in front of vehicle 1",
+        "ru": "транспортное средство 2 должно ускориться и проехать перед транспортным средством 1"
+      },
+      {
+        "me": "vozilo 2 treba da propusti vozilo",
+        "en": "vehicle 2 must let the vehicle pass",
+        "ru": "транспортное средство 2 должно пропустить транспортное средство"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q36",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozilo 1:",
+      "en": "In the situation shown in the picture, vehicle 1:",
+      "ru": "В ситуации, показанной на картинке, транспортное средство 1:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ne smije da se zaustavi ili parkira",
+        "en": "is not allowed to stop or park",
+        "ru": "не имеет права останавливаться или парковаться"
+      },
+      {
+        "me": "smije da se zaustavi",
+        "en": "is allowed to stop",
+        "ru": "может останавливаться"
+      },
+      {
+        "me": "smije da se zaustavi ili parkira",
+        "en": "is allowed to stop or park",
+        "ru": "может останавливаться или парковаться"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q37",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/37-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "putničko vozilo 1 ima dozvoljen prolaz",
+        "en": "passenger vehicle 1 is allowed to pass",
+        "ru": "легковому автомобилю 1 разрешено проехать"
+      },
+      {
+        "me": "vozila 2, 3 i 4 imaju dozvoljen prolaz",
+        "en": "vehicles 2, 3, and 4 are allowed to pass",
+        "ru": "транспортным средствам 2, 3 и 4 разрешено проехать"
+      },
+      {
+        "me": "samo policijsko vozilo 4 ima dozvoljen prolaz",
+        "en": "only police vehicle 4 is allowed to pass",
+        "ru": "только полицейскому автомобилю 4 разрешено проехать"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q38",
+    "question": {
+      "me": "U situaciji prikazanoj na slici policijsko vozilo 4:",
+      "en": "In the situation shown in the picture, police vehicle 4:",
+      "ru": "В ситуации, показанной на картинке, полицейский автомобиль 4:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "može da nastavi kretanje pravo",
+        "en": "can continue driving straight",
+        "ru": "может продолжить движение прямо"
+      },
+      {
+        "me": "mora da se zaustavi",
+        "en": "must stop",
+        "ru": "должен остановиться"
+      },
+      {
+        "me": "može da nastavi kretanje pravo nakon prolaska vozila 1",
+        "en": "can continue driving straight after vehicle 1 passes",
+        "ru": "может продолжить движение прямо после проезда транспортного средства 1"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q39",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici, ako upravljate vozilom 1:",
+      "en": "How will you proceed in the situation shown in the picture, if you are driving vehicle 1:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке, если вы управляете транспортным средством 1:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/39-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nakon propuštanja vozila 2 moram skrenuti udesno",
+        "en": "after letting vehicle 2 pass, I must turn right",
+        "ru": "после того как я пропущу транспортное средство 2, я должен повернуть направо"
+      },
+      {
+        "me": "imam prvenstvo prolaza u odnosu na vozilo 2",
+        "en": "I have the right of way over vehicle 2",
+        "ru": "я имею преимущество в движении перед транспортным средством 2"
+      },
+      {
+        "me": "zaustaviću se ispred raskrsnice i propustiti sva vozila",
+        "en": "I will stop before the intersection and let all vehicles pass",
+        "ru": "я остановлюсь перед перекрёстком и пропущу все транспортные средства"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q40",
+    "question": {
+      "me": "Obavezan smjer u desno, u situaciji na slici, odnosi se:",
+      "en": "Mandatory right turn, in the situation shown in the picture, applies to:",
+      "ru": "Обязательный поворот направо, в ситуации, показанной на картинке, относится к:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na teretna i priključna vozila",
+        "en": "freight and trailer vehicles",
+        "ru": "грузовым и прицепным транспортным средствам"
+      },
+      {
+        "me": "na sva vozila osim teretna",
+        "en": "all vehicles except freight vehicles",
+        "ru": "всем транспортным средствам, кроме грузовых"
+      },
+      {
+        "me": "na teretna vozila",
+        "en": "freight vehicles",
+        "ru": "грузовым транспортным средствам"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q41",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/41-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo kroz raskrsnicu",
+        "en": "I will continue straight through the intersection",
+        "ru": "Я продолжу движение прямо через перекрёсток"
+      },
+      {
+        "me": "zaustaviću se ispred raskrnice i propustiti vozilo 2",
+        "en": "I will stop before the intersection and let vehicle 2 pass",
+        "ru": "Я остановлюсь перед перекрёстком и пропущу транспортное средство 2"
+      },
+      {
+        "me": "zaustaviću se ispred raskrsnice i propustiti vozilo",
+        "en": "I will stop before the intersection and let the vehicle pass",
+        "ru": "Я остановлюсь перед перекрёстком и пропущу транспортное средство"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q42",
+    "question": {
+      "me": "U situaciji prikazanoj na slici redoslijed prolaska vozila kroz raskrsnicu je:",
+      "en": "In the situation shown in the picture, the order of vehicle passage through the intersection is:",
+      "ru": "В ситуации, показанной на картинке, порядок проезда транспортных средств через перекрёсток следующий:"
+    },
+    "image": "",
+    "options": [],
+    "correctIndex": null
+  },
+  {
+    "id": "t2q43",
+    "question": {
+      "me": "Kako ćete postupiti u sitaciji prikazanoj na slici, ako vozila zadržavaju pravac kretanja, a upravljate sa vozilom 2:",
+      "en": "How will you proceed in the situation shown in the picture, if vehicles keep their direction of travel and you are driving vehicle 2:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке, если транспортные средства сохраняют направление движения, а вы управляете транспортным средством 2:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/43-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje bez propuštanja vozila",
+        "en": "I will continue driving without letting other vehicles pass",
+        "ru": "Я продолжу движение, не пропуская транспортные средства"
+      },
+      {
+        "me": "nastaviću kretanje nakon propuštanja samo vozila 3 i 4",
+        "en": "I will continue driving after letting only vehicles 3 and 4 pass",
+        "ru": "Я продолжу движение после того, как пропущу только транспортные средства 3 и 4"
+      },
+      {
+        "me": "nastaviću kretanje uz propuštanje vozila 1",
+        "en": "I will continue driving after letting vehicle 1 pass",
+        "ru": "Я продолжу движение, пропустив транспортное средство 1"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q44",
+    "question": {
+      "me": "U situaciji na slici kada vozila zadržavaju pravac kretanja redoslijed prolaska vozila je:",
+      "en": "In the situation shown in the picture, when vehicles maintain their direction, the order of vehicle passage is:",
+      "ru": "В ситуации, показанной на картинке, когда транспортные средства сохраняют направление движения, порядок проезда следующий:"
+    },
+    "image": "",
+    "options": [],
+    "correctIndex": null
+  },
+  {
+    "id": "t2q45",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/45-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje ulijevo bez zaustavljanja kroz raskrsnicu",
+        "en": "I will turn left without stopping through the intersection",
+        "ru": "Я поверну налево без остановки через перекрёсток"
+      },
+      {
+        "me": "zaustaviću se ispred raskrsnice",
+        "en": "I will stop before the intersection",
+        "ru": "Я остановлюсь перед перекрёстком"
+      },
+      {
+        "me": "nastaviću kretanje pravo kroz raskrsnicu",
+        "en": "I will continue straight through the intersection",
+        "ru": "Я продолжу движение прямо через перекрёсток"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q46",
+    "question": {
+      "me": "U situaciji prikazanoj na slici upaljeno žuto svijetlo na semaforu znači:",
+      "en": "In the situation shown in the picture, the yellow traffic light means:",
+      "ru": "В ситуации, показанной на картинке, жёлтый сигнал светофора означает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabranu prolaza samo pravo",
+        "en": "prohibition of going straight only",
+        "ru": "запрет движения только прямо"
+      },
+      {
+        "me": "slobodan prolaz samo pravo",
+        "en": "free passage only straight",
+        "ru": "разрешение движения только прямо"
+      },
+      {
+        "me": "zabranu prolaza kroz raskrsnicu",
+        "en": "prohibition of passing through the intersection",
+        "ru": "запрет движения через перекрёсток"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q47",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici, kada policijski službenik bočno ispruženih ruku i tijelom okrenutim prema vozilima 2 i 3 reguliše saobraćaj:",
+      "en": "How will you proceed in the situation shown in the picture, when a police officer with arms extended sideways and body facing vehicles 2 and 3 is directing traffic:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке, когда полицейский с вытянутыми в стороны руками и телом, обращённым к транспортным средствам 2 и 3, регулирует движение:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/47-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propustiću samo vozila 2 i 3",
+        "en": "I will let only vehicles 2 and 3 pass",
+        "ru": "Я пропущу только транспортные средства 2 и 3"
+      },
+      {
+        "me": "propustiću samo vozilo 4 i nastvaiti kretanja",
+        "en": "I will let only vehicle 4 pass and then continue driving",
+        "ru": "Я пропущу только транспортное средство 4 и продолжу движение"
+      },
+      {
+        "me": "nastaviću kretanje bez propuštanja vozila 2, 3 i 4",
+        "en": "I will continue driving without letting vehicles 2, 3, and 4 pass",
+        "ru": "Я продолжу движение, не пропуская транспортные средства 2, 3 и 4"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q48",
+    "question": {
+      "me": "U situaciji prikazanoj na slici redoslijed prolaska vozila kojima je dozvoljen prolazak je:",
+      "en": "In the situation shown in the picture, the order of passage for vehicles allowed to pass is:",
+      "ru": "В ситуации, показанной на картинке, порядок проезда для транспортных средств, которым разрешено проехать, следующий:"
+    },
+    "image": "",
+    "options": [],
+    "correctIndex": null
+  },
+  {
+    "id": "t2q49",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/49-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje bez propuštanja vozila",
+        "en": "I will continue driving without letting vehicles pass",
+        "ru": "Я продолжу движение, не пропуская транспортные средства"
+      },
+      {
+        "me": "neću propustiti vozilo 3",
+        "en": "I will not let vehicle 3 pass",
+        "ru": "Я не пропущу транспортное средство 3"
+      },
+      {
+        "me": "propustiću vozila 2 i 3",
+        "en": "I will let vehicles 2 and 3 pass",
+        "ru": "Я пропущу транспортные средства 2 и 3"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q50",
+    "question": {
+      "me": "U situaciji prikazanoj na slici sa vozilom 4 se:",
+      "en": "In the situation shown in the picture, with vehicle 4 you will:",
+      "ru": "В ситуации, показанной на картинке, с транспортным средством 4 вы:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "mimoilazim sa desne strane",
+        "en": "pass each other on the right",
+        "ru": "разъезжусь справа"
+      },
+      {
+        "me": "mimoilazim sa lijeve strane",
+        "en": "pass each other on the left",
+        "ru": "разъезжусь слева"
+      },
+      {
+        "me": "obilazim sa desne strane",
+        "en": "overtake on the right",
+        "ru": "обгоняю справа"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q51",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "",
+      "ru": ""
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/51-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "zaustaviću se ispred raskrsnice zbog znaka STOP",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "nastaviću kretanje, jer zadržavam pravac",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "zaustaviću se ispred raskrsnice zbog svijetla na semaforu",
+        "en": "",
+        "ru": ""
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q52",
+    "question": {
+      "me": "U situaciji prikazanoj na slici prolazak kroz raskrsnicu regulisan je:",
+      "en": "",
+      "ru": ""
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "svjetlosnim saobraćajnim znakom",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "pravilom desne strane",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "saobraćajnim znakom",
+        "en": "",
+        "ru": ""
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q53",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "",
+      "ru": ""
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/53-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo jer zadržavam pravac kretanja",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "nastaviću kretanje pravo jer ne radi semafor",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "zaustaviću se ispred raskrsnice",
+        "en": "",
+        "ru": ""
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q54",
+    "question": {
+      "me": "U situaciji prikazanoj na slici dužni ste da postupate:",
+      "en": "",
+      "ru": ""
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "po saobraćajnim znacima",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "po semaforu",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "po pravilu propuštanja vozila samo sa desne strane",
+        "en": "",
+        "ru": ""
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q55",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "",
+      "ru": ""
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/55-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propustiću samo vozila koja dolaze sa desne strane",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "propustiću samo vozila sa lijeve strane",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "zaustaviću vozilo",
+        "en": "",
+        "ru": ""
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q56",
+    "question": {
+      "me": "U situaciji prikazanoj na slici redoslijed prolaska vozila kojima je dozvoljen prolazak je:",
+      "en": "",
+      "ru": ""
+    },
+    "image": "",
+    "options": [],
+    "correctIndex": null
+  },
+  {
+    "id": "t2q57",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozač vozila 1 treba da:",
+      "en": "",
+      "ru": ""
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/57-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastavi kretanje bez propuštanja vozila 2",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "se zaustavi i nakon propuštanja vozila 2 nastavi kretanje",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "se zaustavi i prestroji u desnu saobraćajnu traku",
+        "en": "",
+        "ru": ""
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q58",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozač vozila 1 postupiće po:",
+      "en": "",
+      "ru": ""
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pravilu mimoilaženja vozila različitih kategorija",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "pravilu propuštanja vozila sa desne strane",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "vertikalnoj i horizontalnoj saobraćajnoj signalizaciji",
+        "en": "",
+        "ru": ""
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q59",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "",
+      "ru": ""
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/59-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "treba da nastavim kretanje ulijevo",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "mogu izvršti prestrojavanje u desnu traku",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "bez prestrojavanja nastaviću kretanje pravo",
+        "en": "",
+        "ru": ""
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q60",
+    "question": {
+      "me": "U prikazanoj situaciji strelice na kolovozu obelježavaju:",
+      "en": "",
+      "ru": ""
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "obavezan smjer kretanja ulijevo",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "namjenu saobraćajnih traka",
+        "en": "",
+        "ru": ""
+      },
+      {
+        "me": "obavezan smjer kretanja udesno",
+        "en": "",
+        "ru": ""
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q61",
+    "question": {
+      "me": "U raskrsnici kao na slici:",
+      "en": "At an intersection like the one in the picture:",
+      "ru": "На перекрёстке, как на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/61-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nijesam dužan da propustim vozila u kružnom toku",
+        "en": "I am not obliged to yield to vehicles in the roundabout",
+        "ru": "Я не обязан пропускать транспортные средства на круговом движении"
+      },
+      {
+        "me": "dužan sam da propustim samo vozila koja mi dolaze sa desne strane",
+        "en": "I am obliged to yield only to vehicles coming from my right side",
+        "ru": "Я обязан пропускать только транспортные средства, приближающиеся справа"
+      },
+      {
+        "me": "dužan sam da propustim sva vozila koja se kreću u kružnom toku",
+        "en": "I am obliged to yield to all vehicles moving in the roundabout",
+        "ru": "Я обязан пропускать все транспортные средства, движущиеся по кругу"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q62",
+    "question": {
+      "me": "U situaciji prikazanoj na slici teretno vozilo 2:",
+      "en": "In the situation shown in the picture, the truck 2:",
+      "ru": "В ситуации, показанной на картинке, грузовик 2:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "propisno skreće udesno putanjom a",
+        "en": "correctly turns right following path A",
+        "ru": "правильно поворачивает направо по траектории A"
+      },
+      {
+        "me": "nepropisno skreće udesno",
+        "en": "incorrectly turns right",
+        "ru": "неправильно поворачивает направо"
+      },
+      {
+        "me": "propisno skreće udesno putanjom b",
+        "en": "correctly turns right following path B",
+        "ru": "правильно поворачивает направо по траектории B"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q63",
+    "question": {
+      "me": "Kako ćete postupiti u sitaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/63-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "zaustaviću se ispred raskrsnice i propustiti vozila 4 i 2",
+        "en": "I will stop before the intersection and let vehicles 4 and 2 pass",
+        "ru": "Я остановлюсь перед перекрёстком и пропущу транспортные средства 4 и 2"
+      },
+      {
+        "me": "zaustaviću se ispred raskrsnice i propustiti sva vozila",
+        "en": "I will stop before the intersection and let all vehicles pass",
+        "ru": "Я остановлюсь перед перекрёстком и пропущу все транспортные средства"
+      },
+      {
+        "me": "propustiću samo vozilo 3",
+        "en": "I will let only vehicle 3 pass",
+        "ru": "Я пропущу только транспортное средство 3"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q64",
+    "question": {
+      "me": "U situaciji prikazanoj na slici redoslijed prolaska vozila kroz raskrsnicu je:",
+      "en": "In the situation shown in the picture, the order of vehicles passing through the intersection is:",
+      "ru": "В ситуации, показанной на картинке, порядок проезда транспортных средств через перекрёсток:"
+    },
+    "image": "",
+    "options": [],
+    "correctIndex": null
+  },
+  {
+    "id": "t2q65",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/65-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propustiću vozilo 2 i nastaviti kretanje ulijevo",
+        "en": "I will let vehicle 2 pass and then continue turning left",
+        "ru": "Я пропущу транспортное средство 2 и продолжу поворот налево"
+      },
+      {
+        "me": "nastaviću kretanje ulijevo ne propuštajući vozilo 2",
+        "en": "I will turn left without letting vehicle 2 pass",
+        "ru": "Я поверну налево, не пропуская транспортное средство 2"
+      },
+      {
+        "me": "ubrzaću kretanje vozila i proći ispred vozila",
+        "en": "I will speed up and pass in front of the vehicle",
+        "ru": "Я ускорю движение и проеду перед транспортным средством"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q66",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozilo 2 se kreće:",
+      "en": "In the situation shown in the picture, vehicle 2 is moving:",
+      "ru": "В ситуации, показанной на картинке, транспортное средство 2 движется:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "propisno putanjom a",
+        "en": "correctly along path A",
+        "ru": "правильно по траектории A"
+      },
+      {
+        "me": "propisno putanjom b",
+        "en": "correctly along path B",
+        "ru": "правильно по траектории B"
+      },
+      {
+        "me": "propisno bliže desnoj ivici kolovoza",
+        "en": "correctly closer to the right edge of the road",
+        "ru": "правильно ближе к правому краю проезжей части"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q67",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/67-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo kroz raskrsnicu",
+        "en": "I will continue straight through the intersection",
+        "ru": "Я продолжу движение прямо через перекрёсток"
+      },
+      {
+        "me": "zaustaviću se ispred raskrsnice pa nastaviti kretanje pravo",
+        "en": "I will stop before the intersection and then continue straight",
+        "ru": "Я остановлюсь перед перекрёстком, затем продолжу движение прямо"
+      },
+      {
+        "me": "nastaviću kretanje u lijevo kroz raskrsnicu",
+        "en": "I will turn left through the intersection",
+        "ru": "Я поверну налево через перекрёсток"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q68",
+    "question": {
+      "me": "U situaciji prikazanoj na slici strelice na kolovozu označavaju:",
+      "en": "In the situation shown in the picture, the arrows on the road indicate:",
+      "ru": "В ситуации, показанной на картинке, стрелки на проезжей части обозначают:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "obavezan smjer",
+        "en": "mandatory direction",
+        "ru": "обязательное направление"
+      },
+      {
+        "me": "namjenu saobraćajnih traka",
+        "en": "purpose of traffic lanes",
+        "ru": "назначение полос движения"
+      },
+      {
+        "me": "putokaz",
+        "en": "direction sign",
+        "ru": "указатель направления"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q69",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you proceed in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/69-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje ulijevo nakon propuštanja vozila 3",
+        "en": "I will turn left after letting vehicle 3 pass",
+        "ru": "Я поверну налево после того, как пропущу транспортное средство 3"
+      },
+      {
+        "me": "nastaviću kretanje ulijevo bez propuštanja vozila 2 i 3",
+        "en": "I will turn left without letting vehicles 2 and 3 pass",
+        "ru": "Я поверну налево, не пропуская транспортные средства 2 и 3"
+      },
+      {
+        "me": "zaustaviću se i propustiti vozila 2 i 3",
+        "en": "I will stop and let vehicles 2 and 3 pass",
+        "ru": "Я остановлюсь и пропущу транспортные средства 2 и 3"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q70",
+    "question": {
+      "me": "U situaciji prikazanoj na slici redoslijed prolaska vozila je:",
+      "en": "In the situation shown in the picture, the order of vehicles passing is:",
+      "ru": "В ситуации, показанной на картинке, порядок проезда транспортных средств:"
+    },
+    "image": "",
+    "options": [],
+    "correctIndex": null
+  },
+  {
+    "id": "t2q71",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozilo:",
+      "en": "In the situation shown in the picture, the vehicle:",
+      "ru": "В ситуации, показанной на картинке, транспортное средство:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/71-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "1 treba da nastavi kretanje bez propuštanja vozila 2",
+        "en": "1 should continue driving without yielding to vehicle 2",
+        "ru": "1 должен продолжить движение, не пропуская транспортное средство 2"
+      },
+      {
+        "me": "2 treba da propusti vozilo 1 i nastavi kretanje",
+        "en": "2 should yield to vehicle 1 and then continue driving",
+        "ru": "2 должен пропустить транспортное средство 1 и продолжить движение"
+      },
+      {
+        "me": "1 treba da propusti vozilo 2 pa da nastavi kretanje",
+        "en": "1 should yield to vehicle 2 and then continue driving",
+        "ru": "1 должен пропустить транспортное средство 2 и затем продолжить движение"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q72",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozač vozila 1 postupiće po:",
+      "en": "In the situation shown in the picture, the driver of vehicle 1 will act according to:",
+      "ru": "В ситуации, показанной на картинке, водитель транспортного средства 1 будет действовать согласно:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pravilu propuštanja vozila samo sa desne strane",
+        "en": "the rule of yielding only to vehicles from the right",
+        "ru": "правилу уступа только транспортным средствам справа"
+      },
+      {
+        "me": "pravilu prolaska kroz neregulisanu raskrsnicu",
+        "en": "the rule for passing through an uncontrolled intersection",
+        "ru": "правилу проезда нерегулируемого перекрёстка"
+      },
+      {
+        "me": "saobraćajnom znakom",
+        "en": "the traffic sign",
+        "ru": "дорожному знаку"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q73",
+    "question": {
+      "me": "Kako ćete postupiti u sledećoj situaciji:",
+      "en": "How will you act in the following situation:",
+      "ru": "Как вы поступите в следующей ситуации:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/73-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo bez propuštanja tramvaja",
+        "en": "I will continue straight without yielding to the tram",
+        "ru": "Я продолжу движение прямо, не уступая трамваю"
+      },
+      {
+        "me": "nastaviću kretanje pravo nakon propuštanja tramvaja",
+        "en": "I will continue straight after yielding to the tram",
+        "ru": "Я продолжу движение прямо после того, как уступлю трамваю"
+      },
+      {
+        "me": "zaustaviću se i propustiti tramvaj",
+        "en": "I will stop and yield to the tram",
+        "ru": "Я остановлюсь и уступлю трамваю"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q74",
+    "question": {
+      "me": "U situaciji prikazanoj na slici prolazak vozila kroz raskrsnicu je regulisan:",
+      "en": "In the situation shown in the picture, the passage of vehicles through the intersection is regulated by:",
+      "ru": "В ситуации, показанной на картинке, проезд транспортных средств через перекрёсток регулируется:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "vertikalnom saobraćajnom signalizacijom",
+        "en": "vertical traffic signs",
+        "ru": "вертикальной дорожной сигнализацией"
+      },
+      {
+        "me": "prednošću prolaska šinskog vozila",
+        "en": "priority of passage for the rail vehicle",
+        "ru": "преимуществом проезда рельсового транспортного средства"
+      },
+      {
+        "me": "pravilom propuštanja vozila samo sa desne strane",
+        "en": "the rule of yielding only to vehicles from the right",
+        "ru": "правилом уступа только транспортным средствам справа"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q75",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you act in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/75-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo jer imam prvenstvo prolaza",
+        "en": "I will continue straight because I have the right of way",
+        "ru": "Я продолжу движение прямо, так как имею право приоритета"
+      },
+      {
+        "me": "nastaviću kretanje smanjenom brzinom",
+        "en": "I will continue driving at a reduced speed",
+        "ru": "Я продолжу движение с уменьшенной скоростью"
+      },
+      {
+        "me": "zaustaviću se ispred raskrsnice i propustiti vozila iz suprotnog smjera",
+        "en": "I will stop before the intersection and yield to vehicles coming from the opposite direction",
+        "ru": "Я остановлюсь перед перекрёстком и уступлю транспортным средствам, движущимся во встречном направлении"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q76",
+    "question": {
+      "me": "U situaciji prikazanoj na slici dužni ste da postupate po:",
+      "en": "In the situation shown in the picture, you are obliged to act according to:",
+      "ru": "В ситуации, показанной на картинке, вы обязаны действовать согласно:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "svjetlosnoj saobraćajnoj signalizaciji.",
+        "en": "light traffic signals",
+        "ru": "светофорной сигнализации"
+      },
+      {
+        "me": "vertikalnoj saobraćajnoj signalizaciji",
+        "en": "vertical traffic signs",
+        "ru": "вертикальной дорожной сигнализации"
+      },
+      {
+        "me": "pravilu propuštanja vozila sa desne strane",
+        "en": "the rule of yielding to vehicles from the right",
+        "ru": "правилу уступа транспортным средствам справа"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q77",
+    "question": {
+      "me": "U situaciji prikazanoj na slici redoslijed prolaska vozila kroz raskrsnicu je:",
+      "en": "In the situation shown in the picture, the order of vehicles passing through the intersection is:",
+      "ru": "В ситуации, показанной на картинке, порядок проезда транспортных средств через перекрёсток:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/77-pravila-saobracaja.jpg",
+    "options": [],
+    "correctIndex": null
+  },
+  {
+    "id": "t2q78",
+    "question": {
+      "me": "U raskrsnici sa kružnim tokom saobraćaja, kretanje vozila vrši se:",
+      "en": "At an intersection with a roundabout, the movement of vehicles is carried out:",
+      "ru": "На перекрёстке с круговым движением движение транспортных средств осуществляется:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "u bilo kojem smjeru",
+        "en": "in any direction",
+        "ru": "в любом направлении"
+      },
+      {
+        "me": "u smjeru ku suprotnom smjeru kazaljke na satu azaljke na satu",
+        "en": "in the direction opposite to the clockwise direction (text error in original)",
+        "ru": "в направлении, противоположном движению часовой стрелки (в оригинале опечатка)"
+      },
+      {
+        "me": "u suprotnom smjeru kazaljke na satu",
+        "en": "in the counterclockwise direction",
+        "ru": "против часовой стрелки"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q79",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you act in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/79-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "zaustaviću se i propustiti vozilo",
+        "en": "I will stop and yield to the vehicle",
+        "ru": "Я остановлюсь и уступлю транспортному средству"
+      },
+      {
+        "me": "nastaviću kretanje pravo iza vozila 2",
+        "en": "I will continue straight after vehicle 2",
+        "ru": "Я продолжу движение прямо за транспортным средством 2"
+      },
+      {
+        "me": "smanjiću brzinu kretanja i propustiti vozilo",
+        "en": "I will reduce my speed and yield to the vehicle",
+        "ru": "Я снижу скорость и уступлю транспортному средству"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q80",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vučno vozilo 3 je tegljač, a vučeno vozilo je:",
+      "en": "In the situation shown in the picture, towing vehicle 3 is a tractor unit, and the towed vehicle is:",
+      "ru": "В ситуации, показанной на картинке, буксирующее транспортное средство 3 — это тягач, а буксируемое транспортное средство — это:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "Prikolica",
+        "en": "Trailer",
+        "ru": "Прицеп"
+      },
+      {
+        "me": "laka prikolica",
+        "en": "Light trailer",
+        "ru": "Лёгкий прицеп"
+      },
+      {
+        "me": "poluprikolica",
+        "en": "Semi-trailer",
+        "ru": "Полуприцеп"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q81",
+    "question": {
+      "me": "U situaciji prikazanoj na slici, putničko vozilo 1 skreće ulijevo, a traktor 2 zadržava pravac kretanja. Prvenstvo prolaza ima:",
+      "en": "In the situation shown in the picture, passenger car 1 is turning left, and tractor 2 maintains its direction of travel. The right of way belongs to:",
+      "ru": "В ситуации, показанной на картинке, легковой автомобиль 1 поворачивает налево, а трактор 2 сохраняет направление движения. Преимущество проезда имеет:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/81-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "traktor 2 jer ima uključeno žuto rotaciono svijetlo",
+        "en": "tractor 2 because it has the yellow rotating light on",
+        "ru": "трактор 2, так как у него включён жёлтый проблесковый маячок"
+      },
+      {
+        "me": "traktor 2 jer zadržava pravac kretanja",
+        "en": "tractor 2 because it keeps its direction of travel",
+        "ru": "трактор 2, так как он сохраняет направление движения"
+      },
+      {
+        "me": "putničko vozilo 1",
+        "en": "passenger car 1",
+        "ru": "легковой автомобиль 1"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q82",
+    "question": {
+      "me": "Za vrijeme kretanja na traktoru se može nalaziti:",
+      "en": "While driving, the tractor may carry:",
+      "ru": "Во время движения на тракторе могут находиться:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "vozač i jedno lice",
+        "en": "the driver and one person",
+        "ru": "водитель и одно лицо"
+      },
+      {
+        "me": "samo vozač",
+        "en": "only the driver",
+        "ru": "только водитель"
+      },
+      {
+        "me": "vozač i dva lica",
+        "en": "the driver and two people",
+        "ru": "водитель и два лица"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q83",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you act in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/83-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo kroz raskrnicu jer, je na semaforu zeleno svijetlo",
+        "en": "I will continue straight through the intersection because the traffic light is green",
+        "ru": "Я продолжу движение прямо через перекрёсток, так как на светофоре горит зелёный"
+      },
+      {
+        "me": "neću ući u raskrsnicu zbog gustine saobraćaja",
+        "en": "I will not enter the intersection due to heavy traffic",
+        "ru": "Я не буду въезжать на перекрёсток из-за плотного движения"
+      },
+      {
+        "me": "nastaviću kretanje udesno kroz raskrnicu",
+        "en": "I will continue to the right through the intersection",
+        "ru": "Я продолжу движение направо через перекрёсток"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q84",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "smijem da vršim polukružno okretanje",
+        "en": "I am allowed to make a U-turn",
+        "ru": "Мне разрешено выполнить разворот"
+      },
+      {
+        "me": "smijem da se zaustavim u raskrsnici",
+        "en": "I am allowed to stop in the intersection",
+        "ru": "Мне разрешено остановиться на перекрёстке"
+      },
+      {
+        "me": "ne smijem da vršim polukružno okretanje vozila",
+        "en": "I am not allowed to make a U-turn with the vehicle",
+        "ru": "Мне запрещено выполнять разворот транспортного средства"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q85",
+    "question": {
+      "me": "Vozač putničkog vozila u situaciji kao na slici, treba da:",
+      "en": "The driver of the passenger car in the situation shown in the picture should:",
+      "ru": "Водитель легкового автомобиля в ситуации, показанной на картинке, должен:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/85-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastavi kretanje u lijevo bez propuštanja teretnog vozila",
+        "en": "continue turning left without yielding to the truck",
+        "ru": "продолжить движение налево, не уступая грузовику"
+      },
+      {
+        "me": "nastavi kretanje pravo bez propuštanja teretnog vozila",
+        "en": "continue straight without yielding to the truck",
+        "ru": "продолжить движение прямо, не уступая грузовику"
+      },
+      {
+        "me": "se zaustavi ispred raskrsnice i propusti teretno vozilo",
+        "en": "stop before the intersection and yield to the truck",
+        "ru": "остановиться перед перекрёстком и уступить грузовику"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q86",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozač putničkog vozila postupiće po:",
+      "en": "In the situation shown in the picture, the driver of the passenger car will act according to:",
+      "ru": "В ситуации, показанной на картинке, водитель легкового автомобиля будет действовать согласно:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "vertikalnoj saobraćajnoj signalizaciji",
+        "en": "vertical traffic signs",
+        "ru": "вертикальной дорожной сигнализации"
+      },
+      {
+        "me": "pravilu propuštanja vozila sa desne strane",
+        "en": "the rule of yielding to vehicles from the right",
+        "ru": "правилу уступа транспортным средствам справа"
+      },
+      {
+        "me": "pravilu propuštanja vozila veće kategorije",
+        "en": "the rule of yielding to larger category vehicles",
+        "ru": "правилу уступа транспортным средствам более высокой категории"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q87",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you act in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/87-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "zaustaviću vozilo i propustiti pješake",
+        "en": "I will stop the vehicle and yield to the pedestrians",
+        "ru": "Я остановлю транспортное средство и уступлю пешеходам"
+      },
+      {
+        "me": "nastaviću kretanje ne propuštajući pješake",
+        "en": "I will continue driving without yielding to the pedestrians",
+        "ru": "Я продолжу движение, не уступая пешеходам"
+      },
+      {
+        "me": "sirenom ću upozoriti pješake i nastaviti kretanje",
+        "en": "I will warn the pedestrians with the horn and continue driving",
+        "ru": "Я подам сигнал клаксоном пешеходам и продолжу движение"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q88",
+    "question": {
+      "me": "U situaciji prikazanoj na slici poprečne oznake na kolovozu označavaju:",
+      "en": "In the situation shown in the picture, the transverse markings on the road indicate:",
+      "ru": "В ситуации, показанной на картинке, поперечная разметка на дороге обозначает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pješački prelaz",
+        "en": "pedestrian crossing",
+        "ru": "пешеходный переход"
+      },
+      {
+        "me": "pješačko ostrvo",
+        "en": "pedestrian island",
+        "ru": "пешеходный островок"
+      },
+      {
+        "me": "stazu za pješake",
+        "en": "pedestrian path",
+        "ru": "пешеходная дорожка"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q89",
+    "question": {
+      "me": "U situaciji prikazanoj na slici treba da:",
+      "en": "In the situation shown in the picture, you should:",
+      "ru": "В ситуации, показанной на картинке, вы должны:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/89-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastavim kretanje desnom saobraćajnom trakom",
+        "en": "continue driving in the right traffic lane",
+        "ru": "продолжить движение по правой полосе"
+      },
+      {
+        "me": "izvršim preticanje policijskog vozila",
+        "en": "overtake the police vehicle",
+        "ru": "выполнить обгон полицейского автомобиля"
+      },
+      {
+        "me": "zaustavim vozilo",
+        "en": "stop the vehicle",
+        "ru": "остановить транспортное средство"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q90",
+    "question": {
+      "me": "Znak koji daje ovlašćeni policijski službenik:",
+      "en": "The signal given by an authorized police officer:",
+      "ru": "Сигнал, подаваемый уполномоченным сотрудником полиции:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "obavezujući je za sve učesnike u saobraćaju",
+        "en": "is mandatory for all traffic participants",
+        "ru": "обязателен для всех участников дорожного движения"
+      },
+      {
+        "me": "ne obavezuje kada se daje iz vozila",
+        "en": "is not mandatory when given from a vehicle",
+        "ru": "не обязателен, если подаётся из автомобиля"
+      },
+      {
+        "me": "obavezujući je samo za bicikliste",
+        "en": "is mandatory only for cyclists",
+        "ru": "обязателен только для велосипедистов"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q91",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozilo 1 pretiče biciklistu:",
+      "en": "In the situation shown in the picture, vehicle 1 is overtaking the cyclist:",
+      "ru": "В ситуации, показанной на картинке, транспортное средство 1 обгоняет велосипедиста:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/91-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nepropisno, jer prelazi u suprotnu saobraćajnu traku",
+        "en": "incorrectly, because it moves into the opposite traffic lane",
+        "ru": "неправильно, так как выезжает на встречную полосу"
+      },
+      {
+        "me": "nepropisno, jer ugrožava biciklistu",
+        "en": "incorrectly, because it endangers the cyclist",
+        "ru": "неправильно, так как создаёт опасность для велосипедиста"
+      },
+      {
+        "me": "propisno",
+        "en": "correctly",
+        "ru": "правильно"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q92",
+    "question": {
+      "me": "Vozač vozila 1 nakon preticanja dužan je:",
+      "en": "The driver of vehicle 1, after overtaking, is obliged to:",
+      "ru": "Водитель транспортного средства 1 после обгона обязан:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da nastavi kretanje saobraćajnom trakom kojom je vršio preticanje",
+        "en": "continue driving in the lane used for overtaking",
+        "ru": "продолжать движение по полосе, на которой выполнялся обгон"
+      },
+      {
+        "me": "da se vrati u svoju saobraćajnu traku i nastavi kretanje",
+        "en": "return to their own lane and continue driving",
+        "ru": "вернуться на свою полосу и продолжить движение"
+      },
+      {
+        "me": "da nastavi kretanje uz lijevu ivicu kolovoza",
+        "en": "continue driving along the left edge of the road",
+        "ru": "продолжать движение вдоль левого края проезжей части"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q93",
+    "question": {
+      "me": "U situaciji prikazanoj na slici brže kretanje vozila kojim upravljaš od vozila 1 i 2:",
+      "en": "In the situation shown in the picture, driving faster than vehicles 1 and 2:",
+      "ru": "В ситуации, показанной на картинке, движение быстрее, чем у транспортных средств 1 и 2:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/93-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "je radnja preticanja vozila",
+        "en": "is the act of overtaking a vehicle",
+        "ru": "является действием обгона транспортного средства"
+      },
+      {
+        "me": "je radnja obilaženja vozila",
+        "en": "is the act of passing a vehicle",
+        "ru": "является действием объезда транспортного средства"
+      },
+      {
+        "me": "ne smatra se radnjom preticanja vozila",
+        "en": "is not considered an overtaking maneuver",
+        "ru": "не считается действием обгона транспортного средства"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q94",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozila 1 i 2, koja se kreću jedno iza drugog:",
+      "en": "In the situation shown in the picture, vehicles 1 and 2, moving one behind the other:",
+      "ru": "В ситуации, показанной на картинке, транспортные средства 1 и 2, движущиеся одно за другим:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "čine kolonu vozila i ne smiju se preticati",
+        "en": "form a convoy of vehicles and may not be overtaken",
+        "ru": "образуют колонну транспортных средств и не подлежат обгону"
+      },
+      {
+        "me": "čine kolonu vozila i smiju se preticati",
+        "en": "form a convoy of vehicles and may be overtaken",
+        "ru": "образуют колонну транспортных средств и могут быть обогнаны"
+      },
+      {
+        "me": "ne čine kolonu vozila",
+        "en": "do not form a convoy of vehicles",
+        "ru": "не образуют колонну транспортных средств"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q95",
+    "question": {
+      "me": "Na poziciji prikazanoj na slici vozila 1, 2, 3 i 4:",
+      "en": "In the position shown in the picture, vehicles 1, 2, 3 and 4:",
+      "ru": "В позиции, показанной на картинке, транспортные средства 1, 2, 3 и 4:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/95-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "ne smiju da se zaustave ili parkiraju",
+        "en": "may not stop or park",
+        "ru": "не могут останавливаться или парковаться"
+      },
+      {
+        "me": "smiju da se zaustave, ali ne i da se parkiraju",
+        "en": "may stop, but not park",
+        "ru": "могут останавливаться, но не парковаться"
+      },
+      {
+        "me": "smiju da se zaustave i parkiraju",
+        "en": "may stop and park",
+        "ru": "могут останавливаться и парковаться"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q96",
+    "question": {
+      "me": "Vozač auto-taksi prevoza na ulazu, odnosno izlazu iz garaže:",
+      "en": "A taxi driver at the entrance or exit of a garage:",
+      "ru": "Водитель такси на въезде или выезде из гаража:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ne smije da se zaustavi",
+        "en": "is not allowed to stop",
+        "ru": "не имеет права останавливаться"
+      },
+      {
+        "me": "smije da se zaustavi samo za ulazak ili izlazak putnika",
+        "en": "may stop only to pick up or drop off passengers",
+        "ru": "может останавливаться только для посадки или высадки пассажиров"
+      },
+      {
+        "me": "smije da se parkira najviše 15 minuta",
+        "en": "may park for up to 15 minutes",
+        "ru": "может парковаться не более чем на 15 минут"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q97",
+    "question": {
+      "me": "Radnja u kojoj se vozila 1 i 2 kreću suprotnim smjerovima kao na slici je:",
+      "en": "The maneuver in which vehicles 1 and 2 move in opposite directions, as shown in the picture, is:",
+      "ru": "Манёвр, при котором транспортные средства 1 и 2 движутся в противоположных направлениях, как показано на картинке, это:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/97-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "Ukrštanje",
+        "en": "Crossing paths",
+        "ru": "Пересечение"
+      },
+      {
+        "me": "Obilaženje",
+        "en": "Passing by",
+        "ru": "Объезд"
+      },
+      {
+        "me": "Mimoilaženje",
+        "en": "Meeting",
+        "ru": "Разъезд"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q98",
+    "question": {
+      "me": "Teret na vozilu 2 prelazi 1,5 m najistureniju tačku na prednjoj strani vozila, a to je:",
+      "en": "The load on vehicle 2 extends more than 1.5 m beyond the foremost point on the front of the vehicle, and this is:",
+      "ru": "Груз на транспортном средстве 2 выступает более чем на 1,5 м за самую выступающую точку на передней части автомобиля, и это:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "dozvoljeno",
+        "en": "allowed",
+        "ru": "разрешено"
+      },
+      {
+        "me": "dozvoljeno, ali mora biti označeno crvenom tablom",
+        "en": "allowed, but must be marked with a red board",
+        "ru": "разрешено, но должно быть обозначено красным щитом"
+      },
+      {
+        "me": "nije dozvoljeno",
+        "en": "not allowed",
+        "ru": "не разрешено"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q99",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/99-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "ubrzaćeš kretanje kako ne bi ometao pješake",
+        "en": "you will speed up so as not to disturb the pedestrians",
+        "ru": "вы увеличите скорость, чтобы не мешать пешеходам"
+      },
+      {
+        "me": "nećeš propustiti pješake, jer nisu na tvojoj saobraćajnoj traci",
+        "en": "you will not yield to the pedestrians because they are not in your lane",
+        "ru": "вы не уступите пешеходам, так как они не на вашей полосе"
+      },
+      {
+        "me": "zaustavićeš vozilo i propustiti pješake",
+        "en": "you will stop the vehicle and yield to the pedestrians",
+        "ru": "вы остановите транспортное средство и уступите пешеходам"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q100",
+    "question": {
+      "me": "U situaciji prikazanoj na slici oznake na kolovozu znače da se u blizini pješačkog prelaza nalazi:",
+      "en": "In the situation shown in the picture, the markings on the road mean that near the pedestrian crossing there is:",
+      "ru": "В ситуации, показанной на картинке, разметка на проезжей части означает, что рядом с пешеходным переходом находится:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zona škole",
+        "en": "school zone",
+        "ru": "зона школы"
+      },
+      {
+        "me": "putokaz do škole",
+        "en": "signpost to the school",
+        "ru": "указатель к школе"
+      },
+      {
+        "me": "dio kolovoza namijenjen za parkiranje školskog autobusa",
+        "en": "part of the road intended for parking the school bus",
+        "ru": "участок проезжей части, предназначенный для парковки школьного автобуса"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q101",
+    "question": {
+      "me": "U situaciji prikazanoj na slici, na dijelu kolovoza za dvosmjerni saobraćaj vozilo 2:",
+      "en": "In the situation shown in the picture, on a section of road with two-way traffic, vehicle 2:",
+      "ru": "В ситуации, показанной на картинке, на участке дороги с двухсторонним движением, транспортное средство 2:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/101-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "smije da vrši preticanje",
+        "en": "may overtake",
+        "ru": "может выполнять обгон"
+      },
+      {
+        "me": "smije da vrši preticanje, ako ne ometa vozila iz suprotnog smjera",
+        "en": "may overtake if it does not impede vehicles coming from the opposite direction",
+        "ru": "может выполнять обгон, если не мешает транспортным средствам встречного направления"
+      },
+      {
+        "me": "ne smije da vrši preticanje",
+        "en": "may not overtake",
+        "ru": "не может выполнять обгон"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q102",
+    "question": {
+      "me": "U situaciji prikazanoj na slici razdjelna linija označava:",
+      "en": "In the situation shown in the picture, the dividing line indicates:",
+      "ru": "В ситуации, показанной на картинке, разделительная линия обозначает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zabranu prelaženja i gaženja preko ove linije",
+        "en": "a prohibition on crossing and driving over this line",
+        "ru": "запрет пересечения и наезда на эту линию"
+      },
+      {
+        "me": "dio kolovoza gdje je dozvoljeno gaženje ove linije",
+        "en": "a part of the road where driving over this line is allowed",
+        "ru": "участок дороги, где разрешён наезд на эту линию"
+      },
+      {
+        "me": "dio kolovoza gdje je dozvoljeno prelaženje preko ove linije",
+        "en": "a part of the road where crossing over this line is allowed",
+        "ru": "участок дороги, где разрешено пересечение этой линии"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q103",
+    "question": {
+      "me": "U situaciji kao na slici vozilo 1 je:",
+      "en": "In the situation shown in the picture, vehicle 1 is:",
+      "ru": "В ситуации, показанной на картинке, транспортное средство 1:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/103-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propisno parkirano",
+        "en": "properly parked",
+        "ru": "припарковано правильно"
+      },
+      {
+        "me": "propisno zaustavljeno",
+        "en": "properly stopped",
+        "ru": "остановлено правильно"
+      },
+      {
+        "me": "nepropisno zaustavljeno ili parkirano",
+        "en": "improperly stopped or parked",
+        "ru": "остановлено или припарковано неправильно"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q104",
+    "question": {
+      "me": "Na ulazu-izlazu iz dvorišta vozač:",
+      "en": "At the entrance or exit of a yard, the driver:",
+      "ru": "На въезде или выезде со двора водитель:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "smije da zaustavi vozilo",
+        "en": "may stop the vehicle",
+        "ru": "может остановить транспортное средство"
+      },
+      {
+        "me": "ne smije da se zaustavi ili parkira vozilo",
+        "en": "may not stop or park the vehicle",
+        "ru": "не может останавливаться или парковаться"
+      },
+      {
+        "me": "smije da parkira vozilo",
+        "en": "may park the vehicle",
+        "ru": "может парковать транспортное средство"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q105",
+    "question": {
+      "me": "U situaciji prikazanoj na slici, biciklista se kreće:",
+      "en": "In the situation shown in the picture, the cyclist is riding:",
+      "ru": "В ситуации, показанной на картинке, велосипедист движется:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/105-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propisno, jer nema biciklističku traku",
+        "en": "correctly, because there is no bicycle lane",
+        "ru": "правильно, так как отсутствует велосипедная полоса"
+      },
+      {
+        "me": "nepropisno",
+        "en": "incorrectly",
+        "ru": "неправильно"
+      },
+      {
+        "me": "propisno uz lijevu ivicu kolovoza.",
+        "en": "correctly along the left edge of the road",
+        "ru": "правильно вдоль левого края проезжей части"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q106",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozilo 1 je:",
+      "en": "In the situation shown in the picture, vehicle 1 is:",
+      "ru": "В ситуации, показанной на картинке, транспортное средство 1:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "propisno zaustavljeno",
+        "en": "properly stopped",
+        "ru": "остановлено правильно"
+      },
+      {
+        "me": "propisno zaustavljeno ili parkirano",
+        "en": "properly stopped or parked",
+        "ru": "остановлено или припарковано правильно"
+      },
+      {
+        "me": "nepropisno zaustavljeno ili parkirano",
+        "en": "improperly stopped or parked",
+        "ru": "остановлено или припарковано неправильно"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q107",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji kao na slici:",
+      "en": "How will you act in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/107-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje pravo bez propuštanja putničkog vozila 2",
+        "en": "I will continue straight without yielding to passenger vehicle 2",
+        "ru": "Продолжу движение прямо, не уступая легковому автомобилю 2"
+      },
+      {
+        "me": "propustiću putničko vozulo 2 jer mi dolazi sa desne strane.",
+        "en": "I will yield to passenger vehicle 2 because it is coming from my right side",
+        "ru": "Уступлю легковому автомобилю 2, так как он приближается справа"
+      },
+      {
+        "me": "pomjeriću vozilo ka lijevoj ivici kolovoza",
+        "en": "I will move the vehicle toward the left edge of the road",
+        "ru": "Перемещу транспортное средство к левому краю проезжей части"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q108",
+    "question": {
+      "me": "Vozač vozila 2 prilikom skretanja ulijevo u situaciji kao na slici će:",
+      "en": "The driver of vehicle 2, when turning left in the situation shown in the picture, will:",
+      "ru": "Водитель транспортного средства 2 при повороте налево в ситуации, показанной на картинке, будет:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nastaviti kretanje bez propuštanja vozila koja se kreću putem na koji on nailazi",
+        "en": "continue driving without yielding to vehicles moving on the road he is entering",
+        "ru": "продолжит движение, не уступая транспортным средствам, движущимся по дороге, на которую он выезжает"
+      },
+      {
+        "me": "nastaviti kretanje jer ima prednost u odnosu na vozilo 1",
+        "en": "continue driving because he has priority over vehicle 1",
+        "ru": "продолжит движение, так как имеет преимущество перед транспортным средством 1"
+      },
+      {
+        "me": "zaustaviti vozilo i propustiti sva vozila koja se kreću putem na koji on nailazi",
+        "en": "stop the vehicle and yield to all vehicles moving on the road he is entering",
+        "ru": "остановит транспортное средство и уступит всем транспортным средствам, движущимся по дороге, на которую он выезжает"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q109",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/109-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "ne smijem preticati zbog oznaka na kolovozu",
+        "en": "I must not overtake due to the road markings",
+        "ru": "Я не должен выполнять обгон из-за разметки на проезжей части"
+      },
+      {
+        "me": "smijem preticati",
+        "en": "I may overtake",
+        "ru": "Я могу выполнять обгон"
+      },
+      {
+        "me": "smijem preticati ako ne prelazim u traku za suprotan smjer",
+        "en": "I may overtake if I do not enter the lane for oncoming traffic",
+        "ru": "Я могу выполнять обгон, если не выезжаю на полосу встречного движения"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q110",
+    "question": {
+      "me": "U situaciji prikazanoj na slici, na putu van naselja, brzina kojom možete da pretičete:",
+      "en": "In the situation shown in the picture, on a road outside a settlement, the speed at which you may overtake:",
+      "ru": "В ситуации, показанной на картинке, на дороге вне населённого пункта, скорость, с которой можно выполнять обгон:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nije ograničena",
+        "en": "is not limited",
+        "ru": "не ограничена"
+      },
+      {
+        "me": "je do 80 km/h",
+        "en": "is up to 80 km/h",
+        "ru": "до 80 км/ч"
+      },
+      {
+        "me": "je do 20 km/h više od ograničenja",
+        "en": "is up to 20 km/h over the limit",
+        "ru": "до 20 км/ч выше ограничения"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q111",
+    "question": {
+      "me": "U situaciji prikazanoj na slici, putničko vozilo 3 uključiće se sa parkinga na kolovoz:",
+      "en": "In the situation shown in the picture, passenger vehicle 3 will enter the roadway from the parking lot:",
+      "ru": "В ситуации, показанной на картинке, легковой автомобиль 3 выедет с парковки на проезжую часть:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/111-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nakon propuštanja putničkog vozila 2",
+        "en": "after yielding to passenger vehicle 2",
+        "ru": "после того как уступит легковому автомобилю 2"
+      },
+      {
+        "me": "bez propuštanja putničkog vozila 2",
+        "en": "without yielding to passenger vehicle 2",
+        "ru": "не уступая легковому автомобилю 2"
+      },
+      {
+        "me": "bez obaveze prema drugim učesnicima u saobraćaju",
+        "en": "without any obligation towards other traffic participants",
+        "ru": "без каких-либо обязанностей перед другими участниками движения"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q112",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji prikazanoj na slici:",
+      "en": "How will you act in the situation shown in the picture:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zaustaviću se ispred rasksnice i propustiti pješake",
+        "en": "I will stop before the intersection and let the pedestrians pass",
+        "ru": "Я остановлюсь перед перекрёстком и пропущу пешеходов"
+      },
+      {
+        "me": "zvučnim signalom ću upozoriti pješake i nastaviti kretanje",
+        "en": "I will warn the pedestrians with a horn and continue driving",
+        "ru": "Я подам звуковой сигнал пешеходам и продолжу движение"
+      },
+      {
+        "me": "ubrzaću kretanje kako bih prošao prije pješaka",
+        "en": "I will speed up to pass before the pedestrians",
+        "ru": "Я ускорюсь, чтобы проехать перед пешеходами"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q113",
+    "question": {
+      "me": "Vozilo 1 u situaciji prikazanoj na slici kreće se:",
+      "en": "Vehicle 1 in the situation shown in the picture is moving:",
+      "ru": "Транспортное средство 1 в ситуации, показанной на картинке, движется:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/113-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nepropisno",
+        "en": "incorrectly",
+        "ru": "неправильно"
+      },
+      {
+        "me": "propisno sredinom kolovoza",
+        "en": "correctly in the middle of the road",
+        "ru": "правильно по середине проезжей части"
+      },
+      {
+        "me": "propisno, jer je lijeva saobraćajna traka zauzeta vozilom",
+        "en": "correctly, because the left lane is occupied by a vehicle",
+        "ru": "правильно, так как левая полоса занята транспортным средством"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q114",
+    "question": {
+      "me": "U situaciji kao na slici putničko vozilo 2:",
+      "en": "In the situation shown in the picture, passenger vehicle 2:",
+      "ru": "В ситуации, показанной на картинке, легковой автомобиль 2:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "smije da se zaustavi ili parkira",
+        "en": "may stop or park",
+        "ru": "может остановиться или припарковаться"
+      },
+      {
+        "me": "smije da se zaustavi",
+        "en": "may stop",
+        "ru": "может остановиться"
+      },
+      {
+        "me": "ne smije da se zaustavi ili parkira",
+        "en": "may not stop or park",
+        "ru": "не может останавливаться или парковаться"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q115",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/115-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "smijem izvršiti preticanje putničkog vozila",
+        "en": "I may overtake the passenger vehicle",
+        "ru": "Я могу выполнить обгон легкового автомобиля"
+      },
+      {
+        "me": "ne smijem, jer je kolovoz u lijevoj krivini",
+        "en": "I may not, because the road is in a left curve",
+        "ru": "Я не могу, так как дорога в левом повороте"
+      },
+      {
+        "me": "ne smijem, jer je oznakama na kolovozu zabranjeno",
+        "en": "I may not, because it is prohibited by road markings",
+        "ru": "Я не могу, так как это запрещено разметкой на дороге"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q116",
+    "question": {
+      "me": "U situaciji prikazanoj na slici razdjelna isprekidana linija:",
+      "en": "In the situation shown in the picture, the dashed dividing line:",
+      "ru": "В ситуации, показанной на картинке, прерывистая разделительная линия:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "razdvaja kolovoz i ne smije se prelaziti preko nje",
+        "en": "divides the roadway and must not be crossed",
+        "ru": "разделяет проезжую часть и не должна пересекаться"
+      },
+      {
+        "me": "razdvaja kolovoz i smije se gaziti i prelaziti preko nje",
+        "en": "divides the roadway and may be driven over and crossed",
+        "ru": "разделяет проезжую часть, и по ней можно наезжать и пересекать"
+      },
+      {
+        "me": "razdavaja kolovoznu traku i ne smije se prelaziti preko nje",
+        "en": "divides the traffic lane and must not be crossed",
+        "ru": "разделяет полосу движения и не должна пересекаться"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q117",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji kao na slici, kad vas pretiče putničko vozilo 2:",
+      "en": "How will you act in the situation shown in the picture, when passenger vehicle 2 is overtaking you:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке, когда вас обгоняет легковой автомобиль 2:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/117-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "povećaću brzinu kretanja",
+        "en": "I will increase my speed",
+        "ru": "Я увеличу скорость движения"
+      },
+      {
+        "me": "pomjeriću vozilo ka desnoj ivici kolovoza",
+        "en": "I will move the vehicle toward the right edge of the road",
+        "ru": "Я перемещу транспортное средство к правому краю проезжей части"
+      },
+      {
+        "me": "pomjeriću vozilo ka lijevoj ivici kolovoza",
+        "en": "I will move the vehicle toward the left edge of the road",
+        "ru": "Я перемещу транспортное средство к левому краю проезжей части"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q118",
+    "question": {
+      "me": "Znak izričite naredbe prikazan na slici važi:",
+      "en": "The mandatory sign shown in the picture is valid:",
+      "ru": "Знак предписания, показанный на картинке, действует:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "do prve raskrsnice",
+        "en": "until the first intersection",
+        "ru": "до первого перекрёстка"
+      },
+      {
+        "me": "do prvog znaka obavještenja",
+        "en": "until the first information sign",
+        "ru": "до первого знака информирования"
+      },
+      {
+        "me": "do prvog znaka opasnosti",
+        "en": "until the first warning sign",
+        "ru": "до первого знака опасности"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q119",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozač teretnog vozila 1 treba da:",
+      "en": "In the situation shown in the picture, the driver of truck 1 should:",
+      "ru": "В ситуации, показанной на картинке, водитель грузового автомобиля 1 должен:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/119-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "ubrza vozilo i nastavi kretanje ne propuštajuči pješake",
+        "en": "accelerate and continue driving without yielding to pedestrians",
+        "ru": "ускорить движение и продолжить, не уступая пешеходам"
+      },
+      {
+        "me": "propusti samo pješaka označenog sa a i nastavi kretanje",
+        "en": "yield only to the pedestrian marked as 'a' and continue driving",
+        "ru": "уступить только пешеходу, обозначенному буквой «a», и продолжить движение"
+      },
+      {
+        "me": "zaustavi se i propusti sve pješake",
+        "en": "stop and yield to all pedestrians",
+        "ru": "остановиться и пропустить всех пешеходов"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q120",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozač teretnog vozila 1 neposredno nakon prolaska pješačkog prelaza:",
+      "en": "In the situation shown in the picture, the driver of truck 1 immediately after passing the pedestrian crossing:",
+      "ru": "В ситуации, показанной на картинке, водитель грузового автомобиля 1 сразу после проезда пешеходного перехода:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "smije da se zaustavi ili parkira",
+        "en": "may stop or park",
+        "ru": "может остановиться или припарковаться"
+      },
+      {
+        "me": "smije da se zaustavi",
+        "en": "may stop",
+        "ru": "может остановиться"
+      },
+      {
+        "me": "ne smije da se zaustavi ili parkira",
+        "en": "may not stop or park",
+        "ru": "не может останавливаться или парковаться"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q121",
+    "question": {
+      "me": "U poziciji prikazanoj na slici putničko vozilo 1 je:",
+      "en": "In the position shown in the picture, passenger vehicle 1 is:",
+      "ru": "В положении, показанном на картинке, легковой автомобиль 1:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/121-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propisno zaustavljeno",
+        "en": "properly stopped",
+        "ru": "остановлен правильно"
+      },
+      {
+        "me": "propisno zaustavljeno ili parkirano",
+        "en": "properly stopped or parked",
+        "ru": "остановлен или припаркован правильно"
+      },
+      {
+        "me": "nepropisno zaustavljeno ili parkirano",
+        "en": "improperly stopped or parked",
+        "ru": "остановлен или припаркован неправильно"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q122",
+    "question": {
+      "me": "Na slici prikazani znak obavještenja je:",
+      "en": "The information sign shown in the picture is:",
+      "ru": "Знак информирования, показанный на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "udaljenost parking",
+        "en": "distance to parking",
+        "ru": "расстояние до парковки"
+      },
+      {
+        "me": "vremensko ograničenje parkiranja",
+        "en": "time limit for parking",
+        "ru": "временное ограничение парковки"
+      },
+      {
+        "me": "parking samo u određenom vremenu",
+        "en": "parking only at a specific time",
+        "ru": "парковка только в определённое время"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q123",
+    "question": {
+      "me": "U situaciji kao na slici putničko vozilo 1:",
+      "en": "In the situation shown in the picture, passenger vehicle 1:",
+      "ru": "В ситуации, показанной на картинке, легковой автомобиль 1:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/123-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "smije da se parkira",
+        "en": "may park",
+        "ru": "может припарковаться"
+      },
+      {
+        "me": "ne smije da se zaustavi ili parkira",
+        "en": "may not stop or park",
+        "ru": "не может останавливаться или парковаться"
+      },
+      {
+        "me": "smije da se zaustavi",
+        "en": "may stop",
+        "ru": "может остановиться"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q124",
+    "question": {
+      "me": "Na kom odstojanju od obilježenog pješačkog prelaza vozač smije da se zaustavi ili parkira:",
+      "en": "At what distance from a marked pedestrian crossing may a driver stop or park:",
+      "ru": "На каком расстоянии от обозначенного пешеходного перехода водитель может остановиться или припарковаться:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "najmanje 10 metara",
+        "en": "at least 10 meters",
+        "ru": "не менее 10 метров"
+      },
+      {
+        "me": "najmanje 5 metara",
+        "en": "at least 5 meters",
+        "ru": "не менее 5 метров"
+      },
+      {
+        "me": "najmanje 7 metara",
+        "en": "at least 7 meters",
+        "ru": "не менее 7 метров"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q125",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozilo 2 kreće se:",
+      "en": "In the situation shown in the picture, vehicle 2 is moving:",
+      "ru": "В ситуации, показанной на картинке, транспортное средство 2 движется:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/125-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propisno, ako ne ometa vozila iz suprotnog smjera",
+        "en": "properly, if it does not obstruct vehicles from the opposite direction",
+        "ru": "правильно, если не мешает транспортным средствам встречного направления"
+      },
+      {
+        "me": "propisno",
+        "en": "properly",
+        "ru": "правильно"
+      },
+      {
+        "me": "nepropisno",
+        "en": "improperly",
+        "ru": "неправильно"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q126",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozač vozila 2 treba da:",
+      "en": "In the situation shown in the picture, the driver of vehicle 2 should:",
+      "ru": "В ситуации, показанной на картинке, водитель транспортного средства 2 должен:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "se kreće što bliže razdjelnoj liniji",
+        "en": "drive as close as possible to the dividing line",
+        "ru": "двигаться как можно ближе к разделительной линии"
+      },
+      {
+        "me": "se kreće što bliže desnoj ivici kolovoza",
+        "en": "drive as close as possible to the right edge of the road",
+        "ru": "двигаться как можно ближе к правому краю проезжей части"
+      },
+      {
+        "me": "se kreće po sredini saobraćajne trake",
+        "en": "drive in the middle of the traffic lane",
+        "ru": "двигаться по середине полосы движения"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q127",
+    "question": {
+      "me": "U situaciji kao na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/127-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje lijevo kroz raskrsnicu",
+        "en": "I will continue driving left through the intersection",
+        "ru": "Я продолжу движение налево через перекрёсток"
+      },
+      {
+        "me": "nastaviću kretanje desno kroz raskrsnicu",
+        "en": "I will continue driving right through the intersection",
+        "ru": "Я продолжу движение направо через перекрёсток"
+      },
+      {
+        "me": "nastaviću kretanje pravo kroz raskrsnicu",
+        "en": "I will continue driving straight through the intersection",
+        "ru": "Я продолжу движение прямо через перекрёсток"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q128",
+    "question": {
+      "me": "Horizontalne oznake na kolovozu znače:",
+      "en": "The horizontal markings on the roadway mean:",
+      "ru": "Горизонтальная разметка на проезжей части означает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "namjenu saobraćajnih traka",
+        "en": "the purpose of traffic lanes",
+        "ru": "назначение полос движения"
+      },
+      {
+        "me": "obavezan smjer",
+        "en": "mandatory direction",
+        "ru": "обязательное направление"
+      },
+      {
+        "me": "linije usmjeravanja",
+        "en": "guidance lines",
+        "ru": "линии направления"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q129",
+    "question": {
+      "me": "U situaciji prikazanoj na slici kroz raskrnicu proći ćete:",
+      "en": "In the situation shown in the picture, you will pass through the intersection:",
+      "ru": "В ситуации, показанной на картинке, вы проедете перекрёсток:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/129-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "putanjom 1 bez propuštanja pješaka",
+        "en": "along route 1 without yielding to pedestrians",
+        "ru": "по траектории 1, не уступая пешеходам"
+      },
+      {
+        "me": "putanjom 2 nakon propuštanja pješaka.",
+        "en": "along route 2 after yielding to pedestrians",
+        "ru": "по траектории 2, уступив пешеходам"
+      },
+      {
+        "me": "putanjom 1 nakon propuštanja pješaka",
+        "en": "along route 1 after yielding to pedestrians",
+        "ru": "по траектории 1, уступив пешеходам"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q130",
+    "question": {
+      "me": "U situaciji kao na slici vozilo 3:",
+      "en": "In the situation shown in the picture, vehicle 3:",
+      "ru": "В ситуации, показанной на картинке, транспортное средство 3:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "smije da se zaustavi",
+        "en": "may stop",
+        "ru": "может остановиться"
+      },
+      {
+        "me": "ne smije da se zaustavli ili parkira",
+        "en": "may not stop or park",
+        "ru": "не может останавливаться или парковаться"
+      },
+      {
+        "me": "smije da se zaustavi ili parkira",
+        "en": "may stop or park",
+        "ru": "может остановиться или припарковаться"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q131",
+    "question": {
+      "me": "Putničko vozilo 2 kao na slici:",
+      "en": "Passenger vehicle 2 as in the picture:",
+      "ru": "Легковой автомобиль 2, как на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/131-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "ne smije da se zaustavi ili parkira",
+        "en": "may not stop or park",
+        "ru": "не может останавливаться или парковаться"
+      },
+      {
+        "me": "smije da se zaustavi i parkira",
+        "en": "may stop and park",
+        "ru": "может остановиться и припарковаться"
+      },
+      {
+        "me": "smije da se zaustavi",
+        "en": "may stop",
+        "ru": "может остановиться"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q132",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ne smijem da se zaustavim ili parkiram",
+        "en": "I must not stop or park",
+        "ru": "Я не должен останавливаться или парковаться"
+      },
+      {
+        "me": "smijem da se zaustavim ili parkiram",
+        "en": "I may stop or park",
+        "ru": "Я могу остановиться или припарковаться"
+      },
+      {
+        "me": "ne smijem da se parkiram",
+        "en": "I must not park",
+        "ru": "Я не должен парковаться"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q133",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozilo 1 pretiče biciklistu:",
+      "en": "In the situation shown in the picture, vehicle 1 is overtaking a cyclist:",
+      "ru": "В ситуации, показанной на картинке, транспортное средство 1 обгоняет велосипедиста:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/133-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propisno, jer je uključen lijevi pokazivač pravca",
+        "en": "properly, because the left turn signal is on",
+        "ru": "правильно, так как включён левый указатель поворота"
+      },
+      {
+        "me": "propisno, jer nema znaka za zabranu preticanja",
+        "en": "properly, because there is no no-overtaking sign",
+        "ru": "правильно, так как нет знака, запрещающего обгон"
+      },
+      {
+        "me": "nepropisno zbog prelaska preko neisprekidane linije",
+        "en": "improperly, due to crossing a solid line",
+        "ru": "неправильно, из-за пересечения сплошной линии"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q134",
+    "question": {
+      "me": "Biciklista u situaciji na slici u naselju kreće se:",
+      "en": "In the situation shown in the picture, the cyclist in a built-up area is riding:",
+      "ru": "В ситуации, показанной на картинке, велосипедист в населённом пункте движется:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nepropisno, jer treba da se kreće trotoarom",
+        "en": "improperly, because they should be riding on the sidewalk",
+        "ru": "неправильно, так как он должен двигаться по тротуару"
+      },
+      {
+        "me": "nepropisno, jer treba da nosi zaštitnu kacigu",
+        "en": "improperly, because they should wear a protective helmet",
+        "ru": "неправильно, так как он должен носить защитный шлем"
+      },
+      {
+        "me": "propisno uz desnu ivicu kolovoza",
+        "en": "properly along the right edge of the road",
+        "ru": "правильно, вдоль правого края проезжей части"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q135",
+    "question": {
+      "me": "U situaciji na slici, vozim teretno vozilo sa prikolicom i mimoilazim se sa teretnim vozilom 2, zbog nedovoljne širine kolovoza za bezbjedno mimoilažnje:",
+      "en": "In the situation shown in the picture, I am driving a truck with a trailer and meeting truck 2; due to insufficient road width for safe passing:",
+      "ru": "В ситуации, показанной на картинке, я управляю грузовиком с прицепом и встречаюсь с грузовиком 2; из-за недостаточной ширины дороги для безопасного разъезда:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/135-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "treba da se zaustavi teretno vozilo 2 i omogući meni prolaz",
+        "en": "truck 2 should stop and allow me to pass",
+        "ru": "грузовик 2 должен остановиться и дать мне проехать"
+      },
+      {
+        "me": "treba da se zaustavim i omogućim prolazak teretn. vozilu 2",
+        "en": "I should stop and allow truck 2 to pass",
+        "ru": "я должен остановиться и дать проехать грузовику 2"
+      },
+      {
+        "me": "treba da se zaustavimo i dogovorimo o redoslijedu prolaska",
+        "en": "we should stop and agree on the order of passing",
+        "ru": "мы должны остановиться и договориться о порядке проезда"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q136",
+    "question": {
+      "me": "Saobraćajni znak na slici znači:",
+      "en": "The traffic sign in the picture means:",
+      "ru": "Дорожный знак на картинке означает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da je kolovoz u nizbrdici do 6%",
+        "en": "that the road has a downhill slope of up to 6%",
+        "ru": "что проезжая часть имеет уклон вниз до 6%"
+      },
+      {
+        "me": "da je poprečni nagib kolovoza do 6%",
+        "en": "that the road has a cross slope of up to 6%",
+        "ru": "что поперечный уклон проезжей части до 6%"
+      },
+      {
+        "me": "da je kolovoz u usponu do 6%",
+        "en": "that the road has an uphill slope of up to 6%",
+        "ru": "что проезжая часть имеет уклон вверх до 6%"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q137",
+    "question": {
+      "me": "Kako ćete postupiti u situaciji kao na slici, kada se vozilo 2 uključuje sa zemljanog puta na kolovoz:",
+      "en": "How will you act in the situation shown in the picture, when vehicle 2 is entering the road from a dirt road:",
+      "ru": "Как вы поступите в ситуации, показанной на картинке, когда транспортное средство 2 выезжает с грунтовой дороги на проезжую часть:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/137-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "prestrojiću se u lijevu kolovoznu traku, kako ne bih ometao vozača vozila 2 da se uključi na kolovoz",
+        "en": "I will change to the left lane so as not to hinder the driver of vehicle 2 from entering the road",
+        "ru": "Я перестроюсь в левую полосу, чтобы не мешать водителю транспортного средства 2 выехать на проезжую часть"
+      },
+      {
+        "me": "nastaviću kretanje pravo bez propuštanja vozila 2",
+        "en": "I will continue straight without yielding to vehicle 2",
+        "ru": "Я продолжу движение прямо, не уступая транспортному средству 2"
+      },
+      {
+        "me": "zaustaviću se i omogućiti uključenje vozila 2 jer mi dolazi sa desne strane",
+        "en": "I will stop and allow vehicle 2 to enter because it is coming from my right",
+        "ru": "Я остановлюсь и позволю транспортному средству 2 выехать, так как оно движется справа от меня"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q138",
+    "question": {
+      "me": "U situaciji kao na slici saobraćajni znak važi do:",
+      "en": "In the situation shown in the picture, the traffic sign applies until:",
+      "ru": "В ситуации, показанной на картинке, дорожный знак действует до:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prevoja kolovoza",
+        "en": "the crest of the road",
+        "ru": "вершины подъёма дороги"
+      },
+      {
+        "me": "narednog znaka ograničenja brzine",
+        "en": "the next speed limit sign",
+        "ru": "следующего знака ограничения скорости"
+      },
+      {
+        "me": "prve raskrsnice",
+        "en": "the first intersection",
+        "ru": "первого перекрёстка"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q139",
+    "question": {
+      "me": "U situaciji prikazanoj na slici teretno vozilo 2 je:",
+      "en": "In the situation shown in the picture, truck 2 is:",
+      "ru": "В ситуации, показанной на картинке, грузовик 2:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/139-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "zaustavljeno propisno",
+        "en": "properly stopped",
+        "ru": "остановлен правильно"
+      },
+      {
+        "me": "parkirano ili zaustavljeno nepropisno",
+        "en": "improperly parked or stopped",
+        "ru": "припаркован или остановлен неправильно"
+      },
+      {
+        "me": "parkirano ili zaustavljeno propisno",
+        "en": "properly parked or stopped",
+        "ru": "припаркован или остановлен правильно"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q140",
+    "question": {
+      "me": "U situaciji prikazanoj na slici prolazeći pored vozila 2 vršiš radnju:",
+      "en": "In the situation shown in the picture, passing by vehicle 2 you are performing the action of:",
+      "ru": "В ситуации, показанной на картинке, проезжая мимо транспортного средства 2, вы выполняете действие:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "Mimoilaženja",
+        "en": "Passing",
+        "ru": "Разъезд"
+      },
+      {
+        "me": "Prestrojavanja",
+        "en": "Changing lanes",
+        "ru": "Перестроение"
+      },
+      {
+        "me": "Obilaženja",
+        "en": "Overtaking",
+        "ru": "Объезд"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q141",
+    "question": {
+      "me": "U situaciji prikazanoj na slici na putu za saobraćaj u oba smjera vozač vozila 1 smije da koristi:",
+      "en": "In the situation shown in the picture, on a two-way road, the driver of vehicle 1 may use:",
+      "ru": "В ситуации, показанной на картинке, на дороге с двусторонним движением водитель автомобиля 1 может использовать:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/141-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "obje kolovozne trake",
+        "en": "both traffic lanes",
+        "ru": "обе полосы движения"
+      },
+      {
+        "me": "desnu kolovoznu traku",
+        "en": "the right traffic lane",
+        "ru": "правую полосу движения"
+      },
+      {
+        "me": "lijevu kolovoznu traku",
+        "en": "the left traffic lane",
+        "ru": "левую полосу движения"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q142",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozač vozila 1 u podvožnjaku:",
+      "en": "In the situation shown in the picture, the driver of vehicle 1 in the underpass:",
+      "ru": "В ситуации, показанной на картинке, водитель автомобиля 1 в тоннеле (под мостом):"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "smije da se parkira",
+        "en": "may park",
+        "ru": "может припарковаться"
+      },
+      {
+        "me": "ne smije da se zaustavi ili parkira",
+        "en": "must not stop or park",
+        "ru": "не должен останавливаться или парковаться"
+      },
+      {
+        "me": "smije da se zaustavi uz desnu ivicu kolovoza",
+        "en": "may stop along the right edge of the roadway",
+        "ru": "может остановиться у правого края проезжей части"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q143",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozilo 1:",
+      "en": "In the situation shown in the picture, vehicle 1:",
+      "ru": "В ситуации, показанной на картинке, транспортное средство 1:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/143-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "smije da se pretiče",
+        "en": "may be overtaken",
+        "ru": "может быть обогнано"
+      },
+      {
+        "me": "ne smije da se pretiče zbog oznaka na kolovozu",
+        "en": "must not be overtaken due to road markings",
+        "ru": "не должно обгоняться из-за разметки на дороге"
+      },
+      {
+        "me": "ne smije da se pretiče sa lijeve strane",
+        "en": "must not be overtaken on the left side",
+        "ru": "не должно обгоняться слева"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q144",
+    "question": {
+      "me": "U situaciji prikazanoj na slici oznake na kolovozu znače:",
+      "en": "In the situation shown in the picture, the road markings mean:",
+      "ru": "В ситуации, показанной на картинке, разметка на проезжей части означает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "dozvoljeno preticanje iz suprotnog smjera",
+        "en": "overtaking from the opposite direction is allowed",
+        "ru": "разрешён обгон со встречного направления"
+      },
+      {
+        "me": "dozvoljeno preticanje u smjeru kretanja",
+        "en": "overtaking in the direction of travel is allowed",
+        "ru": "разрешён обгон в направлении движения"
+      },
+      {
+        "me": "dozvoljeno preticanje samo teretnih vozila",
+        "en": "only overtaking of trucks is allowed",
+        "ru": "разрешён только обгон грузовых автомобилей"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q145",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/145-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nijesam dužan da propustim pješaka",
+        "en": "I am not obliged to yield to the pedestrian",
+        "ru": "Я не обязан пропускать пешехода"
+      },
+      {
+        "me": "dužan sam da uključim sirenu i nastavim kretanje",
+        "en": "I am obliged to turn on the siren and continue driving",
+        "ru": "Я обязан включить сирену и продолжить движение"
+      },
+      {
+        "me": "dužan sam da propustim pješaka",
+        "en": "I am obliged to yield to the pedestrian",
+        "ru": "Я обязан пропустить пешехода"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q146",
+    "question": {
+      "me": "Da bi pješak prešao kolovoz na pješačkom prelazu na bezbjedan način, kao na slici:",
+      "en": "For a pedestrian to cross the roadway at a pedestrian crossing safely, as shown in the picture:",
+      "ru": "Чтобы пешеход мог безопасно перейти проезжую часть на пешеходном переходе, как на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "dužan je da podigne ruku, pa stupi na pješački prelaz",
+        "en": "they must raise their hand before stepping onto the pedestrian crossing",
+        "ru": "он должен поднять руку, прежде чем ступить на пешеходный переход"
+      },
+      {
+        "me": "nije dužan da se uvjeri da ometa ostale učesnike",
+        "en": "they are not obliged to make sure they are not obstructing other participants",
+        "ru": "он не обязан удостовериться, что не мешает другим участникам"
+      },
+      {
+        "me": "dužan je da se uvjeri da time ne ometa ostale učesnike",
+        "en": "they must make sure they are not obstructing other participants",
+        "ru": "он обязан убедиться, что этим не мешает другим участникам"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q147",
+    "question": {
+      "me": "Vozilo 1 u poziciji prikazanoj na slici je:",
+      "en": "Vehicle 1 in the position shown in the picture is:",
+      "ru": "Транспортное средство 1 в положении, показанном на картинке, находится:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/147-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "parkirano propisno",
+        "en": "properly parked",
+        "ru": "припарковано правильно"
+      },
+      {
+        "me": "nepropisno zaustavljeno ili parkirano",
+        "en": "improperly stopped or parked",
+        "ru": "остановлено или припарковано неправильно"
+      },
+      {
+        "me": "propisno zaustavljeno ili parkirano",
+        "en": "properly stopped or parked",
+        "ru": "остановлено или припарковано правильно"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q148",
+    "question": {
+      "me": "Vozilo 1 u situaciji prikazanoj na slici je:",
+      "en": "Vehicle 1 in the situation shown in the picture is:",
+      "ru": "Транспортное средство 1 в ситуации, показанной на картинке, находится:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na saobraćajnoj traci u smjeru kretanja",
+        "en": "in the traffic lane in the direction of travel",
+        "ru": "на полосе движения в направлении движения"
+      },
+      {
+        "me": "na saobraćajnoj traci za suprotan smjer kretanja",
+        "en": "in the traffic lane for the opposite direction",
+        "ru": "на полосе встречного движения"
+      },
+      {
+        "me": "na obilježenom parking mjestu",
+        "en": "in a marked parking space",
+        "ru": "на обозначенном парковочном месте"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q149",
+    "question": {
+      "me": "U situaciji prikazanoj na slici vozila uz desnu ivicu kolovoza su:",
+      "en": "In the situation shown in the picture, the vehicles along the right edge of the roadway are:",
+      "ru": "В ситуации, показанной на картинке, транспортные средства у правого края проезжей части:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/149-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nepropisno zaustavljena ili parkirana",
+        "en": "improperly stopped or parked",
+        "ru": "остановлены или припаркованы неправильно"
+      },
+      {
+        "me": "propisno zaustavljena ili parkirana",
+        "en": "properly stopped or parked",
+        "ru": "остановлены или припаркованы правильно"
+      },
+      {
+        "me": "zaustavljena propisno",
+        "en": "properly stopped",
+        "ru": "остановлены правильно"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q150",
+    "question": {
+      "me": "Uzdužna neisprekidana bijela linija, u situaciji kao na slici, označava:",
+      "en": "A continuous longitudinal white line, in the situation shown in the picture, indicates:",
+      "ru": "Продольная сплошная белая линия, в ситуации, показанной на картинке, обозначает:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ivicu kolovoza",
+        "en": "the edge of the roadway",
+        "ru": "край проезжей части"
+      },
+      {
+        "me": "razdjelnu liniju",
+        "en": "a dividing line",
+        "ru": "разделительную линию"
+      },
+      {
+        "me": "ivičnu liniju",
+        "en": "an edge line",
+        "ru": "краевая линия"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q151",
+    "question": {
+      "me": "U situaciji prikazanoj na slici putničko vozilo 2:",
+      "en": "In the situation shown in the picture, passenger vehicle 2:",
+      "ru": "В ситуации, показанной на картинке, легковой автомобиль 2:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/151-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "polukružno se okreće u skladu sa propisima",
+        "en": "is making a U-turn in accordance with the regulations",
+        "ru": "разворачивается в соответствии с правилами"
+      },
+      {
+        "me": "propisno skreće ulijevo",
+        "en": "is properly turning left",
+        "ru": "правильно поворачивает налево"
+      },
+      {
+        "me": "nepropisno se polukružno okreće",
+        "en": "is making an improper U-turn",
+        "ru": "разворачивается с нарушением правил"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t2q152",
+    "question": {
+      "me": "Uzdužna neisprekidana linija dijeli kolovoz:",
+      "en": "A continuous longitudinal line divides the carriageway:",
+      "ru": "Продольная сплошная линия делит проезжую часть:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na kolovozne trake",
+        "en": "into carriageway lanes",
+        "ru": "на полосы проезжей части"
+      },
+      {
+        "me": "na saobraćajne trake",
+        "en": "into traffic lanes",
+        "ru": "на полосы движения"
+      },
+      {
+        "me": "na dva kolovoza",
+        "en": "into two carriageways",
+        "ru": "на две проезжие части"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q153",
+    "question": {
+      "me": "U situaciji prikazanoj na slici biciklista se:",
+      "en": "In the situation shown in the picture, the cyclist is:",
+      "ru": "В ситуации, показанной на картинке, велосипедист:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/153-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nepropisno kreće jer treba da gura biciklo pored sebe",
+        "en": "riding improperly because they should be pushing the bicycle alongside",
+        "ru": "движется с нарушением, так как должен вести велосипед рядом с собой"
+      },
+      {
+        "me": "propisno kreće",
+        "en": "riding properly",
+        "ru": "движется правильно"
+      },
+      {
+        "me": "nepropisno kreće pješačkim prelazom",
+        "en": "riding improperly on the pedestrian crossing",
+        "ru": "движется с нарушением по пешеходному переходу"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q154",
+    "question": {
+      "me": "U situaciji prikazanoj na slici, crvene široke uzdužne linije preko pješačkog prelaza označavaju:",
+      "en": "In the situation shown in the picture, the wide red longitudinal lines across the pedestrian crossing indicate:",
+      "ru": "В ситуации, показанной на картинке, широкие красные продольные линии через пешеходный переход обозначают:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "biciklističke staze",
+        "en": "bicycle paths",
+        "ru": "велосипедные дорожки"
+      },
+      {
+        "me": "biciklističke trake",
+        "en": "bicycle lanes",
+        "ru": "велосипедные полосы"
+      },
+      {
+        "me": "staze za trčanje pješaka",
+        "en": "pedestrian running tracks",
+        "ru": "дорожки для бега пешеходов"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q155",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/155-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "nastaviću kretanje ne propuštatjući pješake",
+        "en": "I will continue driving without yielding to pedestrians",
+        "ru": "Я продолжу движение, не пропуская пешеходов"
+      },
+      {
+        "me": "usporiću kretanje vozila i propustiti pješake",
+        "en": "I will slow down the vehicle and yield to pedestrians",
+        "ru": "Я замедлю движение и пропущу пешеходов"
+      },
+      {
+        "me": "ubrzaću kretanje vozila da bih prošao ispred pješaka",
+        "en": "I will speed up to pass in front of the pedestrians",
+        "ru": "Я ускорюсь, чтобы проехать перед пешеходами"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q156",
+    "question": {
+      "me": "U situaciji prikazanoj na slici, kada pješaci prelaze kolovoz dužni su da:",
+      "en": "In the situation shown in the picture, when pedestrians cross the roadway, they must:",
+      "ru": "В ситуации, показанной на картинке, пешеходы при переходе проезжей части должны:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "kolovoz prelaze najkraćim putem",
+        "en": "cross the roadway by the shortest route",
+        "ru": "переходить проезжую часть кратчайшим путём"
+      },
+      {
+        "me": "kolovoz prelaze gdje je najmanje učesnika u saobraćaju",
+        "en": "cross where there are the fewest traffic participants",
+        "ru": "переходить там, где меньше всего участников движения"
+      },
+      {
+        "me": "kolovoz prelaze što sporije",
+        "en": "cross the roadway as slowly as possible",
+        "ru": "переходить проезжую часть как можно медленнее"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q157",
+    "question": {
+      "me": "U situaciji prikazanoj na slici policijsko vozilo 2 je:",
+      "en": "In the situation shown in the picture, police vehicle 2 is:",
+      "ru": "В ситуации, показанной на картинке, полицейский автомобиль 2:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/157-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "propisno zaustavljeno ili parkirano",
+        "en": "properly stopped or parked",
+        "ru": "остановлен или припаркован правильно"
+      },
+      {
+        "me": "nepropisno parkirano",
+        "en": "improperly parked",
+        "ru": "припаркован с нарушением"
+      },
+      {
+        "me": "nepropisno zaustavljeno ili parkirano",
+        "en": "improperly stopped or parked",
+        "ru": "остановлен или припаркован с нарушением"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q158",
+    "question": {
+      "me": "U situaciji prikazanoj na slici:",
+      "en": "In the situation shown in the picture:",
+      "ru": "В ситуации, показанной на картинке:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ne smijem da se zaustavim ili parkiram iza vozila 2",
+        "en": "I must not stop or park behind vehicle 2",
+        "ru": "Я не должен останавливаться или парковаться за автомобилем 2"
+      },
+      {
+        "me": "smijem da se zaustavim ili parkiram iza vozila 2",
+        "en": "I may stop or park behind vehicle 2",
+        "ru": "Я могу остановиться или припарковаться за автомобилем 2"
+      },
+      {
+        "me": "smijem da se parkiram pored vozila 2",
+        "en": "I may park next to vehicle 2",
+        "ru": "Я могу припарковаться рядом с автомобилем 2"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t2q159",
+    "question": {
+      "me": "U situaciji kao na slici vozač vozila 1:",
+      "en": "In the situation shown in the picture, the driver of vehicle 1:",
+      "ru": "В ситуации, показанной на картинке, водитель автомобиля 1:"
+    },
+    "image": "https://autoskolaviktorija.me/wp-content/uploads/2024/08/159-pravila-saobracaja.jpg",
+    "options": [
+      {
+        "me": "smije da se zaustavi ili parkira",
+        "en": "may stop or park",
+        "ru": "может остановиться или припарковаться"
+      },
+      {
+        "me": "ne smije da se zaustavi ili parkira",
+        "en": "must not stop or park",
+        "ru": "не должен останавливаться или парковаться"
+      },
+      {
+        "me": "ne smije da se parkira, a smije da se zaustavi",
+        "en": "must not park, but may stop",
+        "ru": "не должен парковаться, но может остановиться"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t2q160",
+    "question": {
+      "me": "Na odstojanju manjem od pet metara ispred ili iza obilježenog pješačkog prelaza vozač sa vozilom:",
+      "en": "At a distance of less than five meters before or after a marked pedestrian crossing, the driver with a vehicle:",
+      "ru": "На расстоянии менее пяти метров перед или за обозначенным пешеходным переходом водитель транспортного средства:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "smije da se zaustavi",
+        "en": "may stop",
+        "ru": "может остановиться"
+      },
+      {
+        "me": "smije da se zaustavi ili parkira",
+        "en": "may stop or park",
+        "ru": "может остановиться или припарковаться"
+      },
+      {
+        "me": "ne smije da se zaustavi ili parkira",
+        "en": "must not stop or park",
+        "ru": "не должен останавливаться или парковаться"
+      }
+    ],
+    "correctIndex": 2
+  }
+]

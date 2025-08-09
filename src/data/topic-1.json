@@ -1,0 +1,3620 @@
+[
+  {
+    "id": "t1q1",
+    "question": {
+      "me": "Kretanje vozilom unazad dozvoljeno",
+      "en": "Reversing the vehicle is allowed",
+      "ru": "Движение задним ходом разрешено"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na kratkom dijelu puta u nepreglednoj krivini",
+        "en": "on a short section of road in a blind curve",
+        "ru": "на коротком участке дороги в слепом повороте"
+      },
+      {
+        "me": "na kratkom dijelu puta u tunelu",
+        "en": "on a short section of road in a tunnel",
+        "ru": "на коротком участке дороги в туннеле"
+      },
+      {
+        "me": "na kratkom dijelu puta u tunelu",
+        "en": "on a short section of road in a tunnel",
+        "ru": "на коротком участке дороги в туннеле"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t1q2",
+    "question": {
+      "me": "Na magistralnom putu van naselja, gdje nema znaka ograničenja brzine, vozač ne smije vozilom da se kreće brzinom većom od:",
+      "en": "On a main road outside the town, where there is no speed limit sign, the driver must not drive faster than:",
+      "ru": "На главной дороге вне населённого пункта, где нет знака ограничения скорости, водитель не должен двигаться со скоростью выше:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "60 km/h",
+        "en": "60 km/h",
+        "ru": "60 км/ч"
+      },
+      {
+        "me": "70 km/h",
+        "en": "70 km/h",
+        "ru": "70 км/ч"
+      },
+      {
+        "me": "80 km/h",
+        "en": "80 km/h",
+        "ru": "80 км/ч"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t1q3",
+    "question": {
+      "me": "Pješačko ostrvo koje se nalazi na sredini kolovoza, gdje se saobraćaj odvija u oba smjera, obilazi se vozilom:",
+      "en": "A pedestrian island located in the middle of the road, where traffic flows in both directions, is passed by vehicle:",
+      "ru": "Пешеходный островок, расположенный посередине дороги с движением в обоих направлениях, объезжается:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "uvijek sa desne strane",
+        "en": "always on the right side",
+        "ru": "всегда с правой стороны"
+      },
+      {
+        "me": "nuvijek sa lijeve strane",
+        "en": "never on the left side",
+        "ru": "никогда с левой стороны"
+      },
+      {
+        "me": "sa bilo koje strane",
+        "en": "on either side",
+        "ru": "с любой стороны"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q4",
+    "question": {
+      "me": "Na putu sa prvenstvom prolaza neposredno ispred raskrnice koja nije semaforom ili saobraćajnim znacima vozač:",
+      "en": "On a priority road just before an intersection without traffic lights or signs, the driver:",
+      "ru": "На главной дороге непосредственно перед перекрёстком без светофора или знаков водитель:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "može da pretiče bicikl, moped ili motocikl",
+        "en": "may overtake a bicycle, moped or motorcycle",
+        "ru": "может обгонять велосипед, мопед или мотоцикл"
+      },
+      {
+        "me": "može da pretiče sva vozila koja zadržavaju pravac kretanja",
+        "en": "may overtake all vehicles maintaining their direction",
+        "ru": "может обгонять все транспортные средства, сохраняющие направление движения"
+      },
+      {
+        "me": "može da pretiče putnička vozila koja zadržavaju pravac kretanja",
+        "en": "may overtake passenger vehicles maintaining their direction",
+        "ru": "может обгонять легковые автомобили, сохраняющие направление движения"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q5",
+    "question": {
+      "me": "Prolaženje vozilom pored drugog vozila koje dolazi iz suprotnog smjera je radnja:",
+      "en": "Passing a vehicle coming from the opposite direction is an action called:",
+      "ru": "Проезд мимо транспортного средства, движущегося навстречу, называется:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "Preticanja",
+        "en": "Overtaking",
+        "ru": "Обгон"
+      },
+      {
+        "me": "Obilaženja",
+        "en": "Bypassing",
+        "ru": "Объезд"
+      },
+      {
+        "me": "Mimoilaženja",
+        "en": "Passing",
+        "ru": "Разъезд"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t1q6",
+    "question": {
+      "me": "Vozač je dužan da bez odlaganja ukloni sa kolovoza:",
+      "en": "The driver is obliged to immediately remove from the road:",
+      "ru": "Водитель обязан немедленно убрать с проезжей части:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "sve predmete koji su na kolovozu",
+        "en": "all objects on the roadway",
+        "ru": "все предметы, находящиеся на проезжей части"
+      },
+      {
+        "me": "predmete i materije koji potiču sa vozila kojim upravlja",
+        "en": "objects and substances originating from the vehicle he drives",
+        "ru": "предметы и вещества, происходящие от управляемого транспортного средства"
+      },
+      {
+        "me": "sve predmete koji se nalaze na saobraćajnoj traci kojom se kreće",
+        "en": "all objects located on the traffic lane he is driving on",
+        "ru": "все предметы, находящиеся на полосе движения, по которой он едет"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t1q7",
+    "question": {
+      "me": "Dva prsluka sa svjetlosno reflektujućim osobinama mora imati:",
+      "en": "Two vests with reflective properties must be carried by:",
+      "ru": "Два жилета со светоотражающими свойствами должны быть у:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "putničko motorno vozilo",
+        "en": "passenger motor vehicle",
+        "ru": "легковой автомобиль"
+      },
+      {
+        "me": "četvorocikl",
+        "en": "quadricycle",
+        "ru": "квадроцикл"
+      },
+      {
+        "me": "teretno motorno vozilo",
+        "en": "freight motor vehicle",
+        "ru": "грузовой автомобиль"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t1q8",
+    "question": {
+      "me": "Vozač na putu za saobraćaj vozila u oba smjera na kojem postoje najmanje četiri saobraćajne trake:",
+      "en": "A driver on a two-way road with at least four traffic lanes:",
+      "ru": "Водитель на дороге с двусторонним движением и как минимум четырьмя полосами:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "mora da koristi desnu kolovoznu traku",
+        "en": "must use the right carriageway lane",
+        "ru": "должен использовать правую полосу проезжей части"
+      },
+      {
+        "me": "mora da koristi samo desnu saobraćajnu traku",
+        "en": "must use only the right traffic lane",
+        "ru": "должен использовать только правую полосу движения"
+      },
+      {
+        "me": "mora da koristi samo lijevu saobraćajnu traku",
+        "en": "must use only the left traffic lane",
+        "ru": "должен использовать только левую полосу движения"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q9",
+    "question": {
+      "me": "Brzina kretanja motornih vozila na putu, pod normalnim uslovima saobraćaja, ne smije da se ograniči saobraćajnim znakom ispod:",
+      "en": "The speed of motor vehicles on the road under normal traffic conditions must not be limited by a traffic sign below:",
+      "ru": "Скорость движения транспортных средств при нормальных условиях не должна ограничиваться знаком менее чем:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "40 km/h",
+        "en": "40 km/h",
+        "ru": "40 км/ч"
+      },
+      {
+        "me": "50 km/h",
+        "en": "50 km/h",
+        "ru": "50 км/ч"
+      },
+      {
+        "me": "60 km/h",
+        "en": "60 km/h",
+        "ru": "60 км/ч"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q10",
+    "question": {
+      "me": "Na putu na kojem postoje dvije saobraćajne trake namijenjene za saobraćaj vozila u istom smjeru, brže kretanje vozila u jednoj traci od kretanja vozila u drugoj traci:",
+      "en": "On a road with two lanes for traffic in the same direction, faster movement of vehicles in one lane than in the other is:",
+      "ru": "На дороге с двумя полосами в одном направлении более быстрое движение в одной полосе по сравнению с другой:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "smatra se preticanjem",
+        "en": "considered overtaking",
+        "ru": "считается обгоном"
+      },
+      {
+        "me": "ne smatra se preticanjem",
+        "en": "not considered overtaking",
+        "ru": "не считается обгоном"
+      },
+      {
+        "me": "smatra se obilaženjem",
+        "en": "considered bypassing",
+        "ru": "считается объездом"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t1q11",
+    "question": {
+      "me": "Vozač mora zaustaviti vozilo ispred pješačkog prelaza kada:",
+      "en": "The driver must stop the vehicle before the pedestrian crossing when:",
+      "ru": "Водитель должен остановить транспортное средство перед пешеходным переходом, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pješak prelazi preko kolovoza",
+        "en": "a pedestrian is crossing the roadway",
+        "ru": "пешеход переходит проезжую часть"
+      },
+      {
+        "me": "pješak namjerava stupiti na kolovoz",
+        "en": "a pedestrian intends to step onto the roadway",
+        "ru": "пешеход намерен выйти на проезжую часть"
+      },
+      {
+        "me": "pješak stoji na trotoaru",
+        "en": "a pedestrian is standing on the sidewalk",
+        "ru": "пешеход стоит на тротуаре"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q12",
+    "question": {
+      "me": "Vozač je dužan da prilagodi brzinu kretanja:",
+      "en": "The driver must adjust the driving speed:",
+      "ru": "Водитель обязан регулировать скорость движения:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "stanju i uslovima puta",
+        "en": "to the state and conditions of the road",
+        "ru": "состоянию и условиям дороги"
+      },
+      {
+        "me": "samo ograničenju brzine",
+        "en": "only to the speed limit",
+        "ru": "только ограничению скорости"
+      },
+      {
+        "me": "samo vremenskim uslovima",
+        "en": "only to the weather conditions",
+        "ru": "только погодным условиям"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q13",
+    "question": {
+      "me": "Prije preticanja vozač je dužan da:",
+      "en": "Before overtaking, the driver must:",
+      "ru": "Перед обгоном водитель обязан:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "daje znak namjere",
+        "en": "give a signal of intent",
+        "ru": "подать сигнал намерения"
+      },
+      {
+        "me": "poveća brzinu",
+        "en": "increase speed",
+        "ru": "увеличить скорость"
+      },
+      {
+        "me": "smanji brzinu",
+        "en": "reduce speed",
+        "ru": "снизить скорость"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q14",
+    "question": {
+      "me": "Vozilo se ne smije zaustavljati:",
+      "en": "The vehicle must not be stopped:",
+      "ru": "Транспортное средство нельзя останавливать:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na mostu",
+        "en": "on a bridge",
+        "ru": "на мосту"
+      },
+      {
+        "me": "na uzbrdici",
+        "en": "on an uphill slope",
+        "ru": "на подъёме"
+      },
+      {
+        "me": "u tunelu",
+        "en": "in a tunnel",
+        "ru": "в туннеле"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t1q15",
+    "question": {
+      "me": "Vozač je dužan da koristi kratka svjetla:",
+      "en": "The driver must use low beam lights:",
+      "ru": "Водитель обязан использовать ближний свет фар:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "danju u naselju",
+        "en": "during the day in a settlement",
+        "ru": "днём в населённом пункте"
+      },
+      {
+        "me": "noću",
+        "en": "at night",
+        "ru": "ночью"
+      },
+      {
+        "me": "samo kad pada kiša",
+        "en": "only when it is raining",
+        "ru": "только во время дождя"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t1q16",
+    "question": {
+      "me": "Zaustavni put se sastoji od:",
+      "en": "The stopping distance consists of:",
+      "ru": "Тормозной путь состоит из:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "puta reagovanja i kočenja",
+        "en": "reaction distance and braking distance",
+        "ru": "пути реакции и тормозного пути"
+      },
+      {
+        "me": "puta kočenja i puta kretanja",
+        "en": "braking distance and travel distance",
+        "ru": "тормозного пути и пути движения"
+      },
+      {
+        "me": "samo puta kočenja",
+        "en": "only braking distance",
+        "ru": "только тормозного пути"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q17",
+    "question": {
+      "me": "Vozač ne smije preticati:",
+      "en": "The driver must not overtake:",
+      "ru": "Водителю запрещено обгонять:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na pješačkom prelazu",
+        "en": "at a pedestrian crossing",
+        "ru": "на пешеходном переходе"
+      },
+      {
+        "me": "na raskrsnici",
+        "en": "at an intersection",
+        "ru": "на перекрёстке"
+      },
+      {
+        "me": "na uzbrdici",
+        "en": "on an uphill slope",
+        "ru": "на подъёме"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q18",
+    "question": {
+      "me": "Kada se približava vozilu sa pravom prvenstva prolaza, vozač mora:",
+      "en": "When approaching a vehicle with the right of way, the driver must:",
+      "ru": "При приближении к транспортному средству с правом преимущественного проезда, водитель должен:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zaustaviti se",
+        "en": "stop",
+        "ru": "остановиться"
+      },
+      {
+        "me": "smanjiti brzinu",
+        "en": "reduce speed",
+        "ru": "снизить скорость"
+      },
+      {
+        "me": "povećati brzinu",
+        "en": "increase speed",
+        "ru": "увеличить скорость"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t1q19",
+    "question": {
+      "me": "Vozač je dužan da zaustavi vozilo ispred željezničkog prelaza kada:",
+      "en": "The driver must stop the vehicle before the railway crossing when:",
+      "ru": "Водитель обязан остановить транспортное средство перед железнодорожным переездом, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "se spušta rampa",
+        "en": "the barrier is lowering",
+        "ru": "опускается шлагбаум"
+      },
+      {
+        "me": "trepće crveno svjetlo",
+        "en": "red light is flashing",
+        "ru": "мигает красный свет"
+      },
+      {
+        "me": "čuje se zvučni signal",
+        "en": "a sound signal is heard",
+        "ru": "слышен звуковой сигнал"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q20",
+    "question": {
+      "me": "Vozač mora prilagoditi brzinu kretanja pri ulasku u tunel:",
+      "en": "The driver must adjust the speed when entering a tunnel:",
+      "ru": "Водитель должен регулировать скорость при въезде в туннель:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da može pravovremeno reagovati",
+        "en": "to be able to react in time",
+        "ru": "чтобы иметь возможность вовремя среагировать"
+      },
+      {
+        "me": "da ne zaslijepi druge vozače",
+        "en": "so as not to dazzle other drivers",
+        "ru": "чтобы не ослепить других водителей"
+      },
+      {
+        "me": "da ne izazove nesreću",
+        "en": "so as not to cause an accident",
+        "ru": "чтобы не вызвать аварию"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q21",
+    "question": {
+      "me": "Vozač ne smije započeti preticanje ako:",
+      "en": "The driver must not start overtaking if:",
+      "ru": "Водителю запрещено начинать обгон, если:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nema dovoljno prostora",
+        "en": "there is not enough space",
+        "ru": "нет достаточного места"
+      },
+      {
+        "me": "vozilo iza njega daje signal preticanja",
+        "en": "the vehicle behind is signaling to overtake",
+        "ru": "транспортное средство сзади подаёт сигнал об обгоне"
+      },
+      {
+        "me": "ne vidi ispred sebe",
+        "en": "cannot see ahead",
+        "ru": "не видно впереди"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q22",
+    "question": {
+      "me": "Vozač mora zaustaviti vozilo ispred raskrsnice kada:",
+      "en": "The driver must stop the vehicle before the intersection when:",
+      "ru": "Водитель обязан остановить транспортное средство перед перекрёстком, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "se uključuje crveno svjetlo",
+        "en": "the red light turns on",
+        "ru": "включается красный свет"
+      },
+      {
+        "me": "se uključuje žuto svjetlo",
+        "en": "the yellow light turns on",
+        "ru": "включается жёлтый свет"
+      },
+      {
+        "me": "nailazi vozilo sa pravom prvenstva",
+        "en": "a vehicle with the right of way is approaching",
+        "ru": "приближается транспорт с правом преимущественного проезда"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q23",
+    "question": {
+      "me": "Vozač mora dati znak pokazivačem pravca:",
+      "en": "The driver must give a signal with the direction indicator:",
+      "ru": "Водитель обязан подать сигнал указателем поворота:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pri skretanju",
+        "en": "when turning",
+        "ru": "при повороте"
+      },
+      {
+        "me": "pri preticanju",
+        "en": "when overtaking",
+        "ru": "при обгоне"
+      },
+      {
+        "me": "pri zaustavljanju",
+        "en": "when stopping",
+        "ru": "при остановке"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q24",
+    "question": {
+      "me": "Vozač ne smije voziti unazad na:",
+      "en": "The driver must not drive in reverse on:",
+      "ru": "Водителю запрещено двигаться задним ходом на:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "autoputu",
+        "en": "a highway",
+        "ru": "автомагистрали"
+      },
+      {
+        "me": "mostu",
+        "en": "a bridge",
+        "ru": "мосту"
+      },
+      {
+        "me": "uzbrdici",
+        "en": "an uphill slope",
+        "ru": "подъёме"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q25",
+    "question": {
+      "me": "Kada se uključuje na put sa prvenstvom prolaza, vozač mora:",
+      "en": "When entering a road with the right of way, the driver must:",
+      "ru": "При выезде на дорогу с правом преимущественного проезда водитель должен:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "propustiti sva vozila",
+        "en": "give way to all vehicles",
+        "ru": "уступить всем транспортным средствам"
+      },
+      {
+        "me": "ubrzati kako bi se uključio",
+        "en": "accelerate to merge",
+        "ru": "ускориться, чтобы влиться в поток"
+      },
+      {
+        "me": "zaustaviti vozilo",
+        "en": "stop the vehicle",
+        "ru": "остановить транспортное средство"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q26",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu kretanja:",
+      "en": "The driver must reduce the driving speed:",
+      "ru": "Водитель обязан снизить скорость движения:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pri ulasku u naselje",
+        "en": "when entering a settlement",
+        "ru": "при въезде в населённый пункт"
+      },
+      {
+        "me": "pri izlasku iz naselja",
+        "en": "when leaving a settlement",
+        "ru": "при выезде из населённого пункта"
+      },
+      {
+        "me": "pri vožnji nizbrdo",
+        "en": "when driving downhill",
+        "ru": "при движении с горы"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q27",
+    "question": {
+      "me": "Vozač je dužan da upotrijebi zvučni znak upozorenja:",
+      "en": "The driver is obliged to use the warning horn:",
+      "ru": "Водитель обязан подать звуковой предупредительный сигнал:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prije ulaska u tunel koji nema osvjetljenje",
+        "en": "before entering an unlit tunnel",
+        "ru": "перед въездом в тоннель без освещения"
+      },
+      {
+        "me": "na putu u naselju prije ulaska u raskrsnicu",
+        "en": "on a road in a settlement before entering an intersection",
+        "ru": "на дороге в населённом пункте перед въездом на перекрёсток"
+      },
+      {
+        "me": "na putu van naselja prije nailaska u nepreglednu i uzanu krivinu",
+        "en": "on a road outside a settlement before entering a blind and narrow curve",
+        "ru": "на дороге вне населённого пункта перед въездом в слепой и узкий поворот"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t1q28",
+    "question": {
+      "me": "Vozač ne smije koristiti duga svjetla kada:",
+      "en": "The driver must not use high beams when:",
+      "ru": "Водителю запрещено использовать дальний свет фар, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "se približava drugom vozilu",
+        "en": "approaching another vehicle",
+        "ru": "приближается к другому транспортному средству"
+      },
+      {
+        "me": "vozi u tunelu",
+        "en": "driving in a tunnel",
+        "ru": "едет в тоннеле"
+      },
+      {
+        "me": "vozi nizbrdo",
+        "en": "driving downhill",
+        "ru": "едет с горы"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q29",
+    "question": {
+      "me": "Vozač ne smije započeti skretanje ulijevo ako:",
+      "en": "The driver must not start turning left if:",
+      "ru": "Водителю запрещено начинать поворот налево, если:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ne može bezbjedno da ga završi",
+        "en": "cannot complete it safely",
+        "ru": "не может безопасно его завершить"
+      },
+      {
+        "me": "nema uključen lijevi pokazivač pravca",
+        "en": "the left turn signal is not on",
+        "ru": "не включён левый указатель поворота"
+      },
+      {
+        "me": "se približava raskrsnici",
+        "en": "approaching an intersection",
+        "ru": "приближается к перекрёстку"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q30",
+    "question": {
+      "me": "Vozač ne smije voziti vozilo pod dejstvom:",
+      "en": "The driver must not drive the vehicle under the influence of:",
+      "ru": "Водителю запрещено управлять транспортным средством под воздействием:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "alkohola",
+        "en": "alcohol",
+        "ru": "алкоголя"
+      },
+      {
+        "me": "droga",
+        "en": "drugs",
+        "ru": "наркотиков"
+      },
+      {
+        "me": "lijekova",
+        "en": "medications",
+        "ru": "лекарств"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q31",
+    "question": {
+      "me": "Vozač mora dati znak prije promjene saobraćajne trake:",
+      "en": "The driver must signal before changing lanes:",
+      "ru": "Водитель обязан подать сигнал перед сменой полосы движения:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "uvijek",
+        "en": "always",
+        "ru": "всегда"
+      },
+      {
+        "me": "samo kad ima drugih vozila",
+        "en": "only when there are other vehicles",
+        "ru": "только при наличии других транспортных средств"
+      },
+      {
+        "me": "samo noću",
+        "en": "only at night",
+        "ru": "только ночью"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q32",
+    "question": {
+      "me": "Vozač ne smije koristiti mobilni telefon:",
+      "en": "The driver must not use a mobile phone:",
+      "ru": "Водителю запрещено использовать мобильный телефон:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "tokom vožnje bez handsfree uređaja",
+        "en": "while driving without a hands-free device",
+        "ru": "во время движения без гарнитуры"
+      },
+      {
+        "me": "tokom stajanja na semaforu",
+        "en": "while stopped at a traffic light",
+        "ru": "во время остановки на светофоре"
+      },
+      {
+        "me": "tokom čekanja u koloni",
+        "en": "while waiting in a queue",
+        "ru": "во время ожидания в пробке"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q33",
+    "question": {
+      "me": "Vozač ne smije preticati drugo vozilo kada:",
+      "en": "The driver must not overtake another vehicle when:",
+      "ru": "Водителю запрещено обгонять другое транспортное средство, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nema dovoljno vidljivosti",
+        "en": "there is not enough visibility",
+        "ru": "нет достаточной видимости"
+      },
+      {
+        "me": "je ispred njega krivina",
+        "en": "there is a curve ahead",
+        "ru": "впереди поворот"
+      },
+      {
+        "me": "je ispred njega raskrsnica",
+        "en": "there is an intersection ahead",
+        "ru": "впереди перекрёсток"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q34",
+    "question": {
+      "me": "Vozač mora propustiti pješaka koji:",
+      "en": "The driver must yield to a pedestrian who:",
+      "ru": "Водитель обязан уступить дорогу пешеходу, который:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "je već na pješačkom prelazu",
+        "en": "is already on the pedestrian crossing",
+        "ru": "уже находится на пешеходном переходе"
+      },
+      {
+        "me": "stoji pored pješačkog prelaza",
+        "en": "is standing next to the pedestrian crossing",
+        "ru": "стоит рядом с пешеходным переходом"
+      },
+      {
+        "me": "se približava pješačkom prelazu",
+        "en": "is approaching the pedestrian crossing",
+        "ru": "приближается к пешеходному переходу"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q35",
+    "question": {
+      "me": "Vozač mora koristiti pokazivač pravca pri:",
+      "en": "The driver must use the turn signal when:",
+      "ru": "Водитель обязан использовать указатель поворота при:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "promjeni trake",
+        "en": "changing lanes",
+        "ru": "смене полосы"
+      },
+      {
+        "me": "skretanju",
+        "en": "turning",
+        "ru": "повороте"
+      },
+      {
+        "me": "preticanju",
+        "en": "overtaking",
+        "ru": "обгоне"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q36",
+    "question": {
+      "me": "Vozač ne smije zaustaviti vozilo:",
+      "en": "The driver must not stop the vehicle:",
+      "ru": "Водителю запрещено останавливать транспортное средство:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na pješačkom prelazu",
+        "en": "on the pedestrian crossing",
+        "ru": "на пешеходном переходе"
+      },
+      {
+        "me": "na biciklističkoj stazi",
+        "en": "on the bicycle lane",
+        "ru": "на велосипедной дорожке"
+      },
+      {
+        "me": "na mostu",
+        "en": "on the bridge",
+        "ru": "на мосту"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q37",
+    "question": {
+      "me": "Prilikom preticanja vozač je dužan da:",
+      "en": "When overtaking, the driver is obliged to:",
+      "ru": "При обгоне водитель обязан:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "zadrži bezbjedno rastojanje",
+        "en": "keep a safe distance",
+        "ru": "сохранять безопасную дистанцию"
+      },
+      {
+        "me": "poveća brzinu",
+        "en": "increase speed",
+        "ru": "увеличить скорость"
+      },
+      {
+        "me": "koristi duga svjetla",
+        "en": "use high beam lights",
+        "ru": "использовать дальний свет фар"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q38",
+    "question": {
+      "me": "Vozač mora zaustaviti vozilo ispred znaka 'STOP' i:",
+      "en": "The driver must stop the vehicle in front of the 'STOP' sign and:",
+      "ru": "Водитель обязан остановить транспортное средство перед знаком «STOP» и:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "propustiti sva vozila",
+        "en": "give way to all vehicles",
+        "ru": "уступить всем транспортным средствам"
+      },
+      {
+        "me": "pogledati lijevo i desno",
+        "en": "look left and right",
+        "ru": "посмотреть налево и направо"
+      },
+      {
+        "me": "uključiti pokazivač pravca",
+        "en": "turn on the turn signal",
+        "ru": "включить указатель поворота"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q39",
+    "question": {
+      "me": "Vozač ne smije voziti vozilo kada:",
+      "en": "The driver must not drive the vehicle when:",
+      "ru": "Водителю запрещено управлять транспортным средством, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nije tehnički ispravno",
+        "en": "it is not technically sound",
+        "ru": "оно технически неисправно"
+      },
+      {
+        "me": "nema goriva",
+        "en": "it has no fuel",
+        "ru": "нет топлива"
+      },
+      {
+        "me": "nema registarske tablice",
+        "en": "it has no license plate",
+        "ru": "нет номерного знака"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q40",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu kretanja kada:",
+      "en": "The driver must reduce driving speed when:",
+      "ru": "Водитель обязан снизить скорость движения, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prilazi pješačkom prelazu",
+        "en": "approaching a pedestrian crossing",
+        "ru": "приближается к пешеходному переходу"
+      },
+      {
+        "me": "prilazi raskrsnici",
+        "en": "approaching an intersection",
+        "ru": "приближается к перекрёстку"
+      },
+      {
+        "me": "prilazi semaforu",
+        "en": "approaching a traffic light",
+        "ru": "приближается к светофору"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q41",
+    "question": {
+      "me": "Vozač ne smije preticati vozilo koje se zaustavilo da bi propustilo pješaka:",
+      "en": "The driver must not overtake a vehicle that has stopped to let a pedestrian pass:",
+      "ru": "Водителю запрещено обгонять транспортное средство, которое остановилось, чтобы пропустить пешехода:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na pješačkom prelazu",
+        "en": "at the pedestrian crossing",
+        "ru": "на пешеходном переходе"
+      },
+      {
+        "me": "na raskrsnici",
+        "en": "at the intersection",
+        "ru": "на перекрёстке"
+      },
+      {
+        "me": "na biciklističkoj stazi",
+        "en": "on the bicycle lane",
+        "ru": "на велосипедной дорожке"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q42",
+    "question": {
+      "me": "Vozač mora upaliti sva četiri pokazivača pravca kada:",
+      "en": "The driver must turn on all four direction indicators when:",
+      "ru": "Водитель обязан включить все четыре указателя поворота, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "vozilo se pokvarilo",
+        "en": "the vehicle has broken down",
+        "ru": "транспортное средство сломалось"
+      },
+      {
+        "me": "zaustavlja vozilo u tunelu",
+        "en": "stopping the vehicle in a tunnel",
+        "ru": "останавливает транспортное средство в тоннеле"
+      },
+      {
+        "me": "vozi unazad",
+        "en": "driving in reverse",
+        "ru": "движется задним ходом"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q43",
+    "question": {
+      "me": "Vozač mora prilagoditi brzinu kretanja uslovima puta:",
+      "en": "The driver must adjust the driving speed to road conditions:",
+      "ru": "Водитель обязан регулировать скорость движения в соответствии с условиями дороги:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "uvijek",
+        "en": "always",
+        "ru": "всегда"
+      },
+      {
+        "me": "samo po kiši",
+        "en": "only in the rain",
+        "ru": "только во время дождя"
+      },
+      {
+        "me": "samo po snijegu",
+        "en": "only in the snow",
+        "ru": "только во время снега"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q44",
+    "question": {
+      "me": "Vozač ne smije zaustaviti niti parkirati vozilo:",
+      "en": "The driver must not stop or park the vehicle:",
+      "ru": "Водителю запрещено останавливать или парковать транспортное средство:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na mostu",
+        "en": "on a bridge",
+        "ru": "на мосту"
+      },
+      {
+        "me": "u tunelu",
+        "en": "in a tunnel",
+        "ru": "в тоннеле"
+      },
+      {
+        "me": "na pješačkom prelazu",
+        "en": "on a pedestrian crossing",
+        "ru": "на пешеходном переходе"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t1q45",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu pri nailasku na:",
+      "en": "The driver must reduce speed when approaching:",
+      "ru": "Водитель обязан снизить скорость при приближении к:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "opasnoj krivini",
+        "en": "a dangerous curve",
+        "ru": "опасному повороту"
+      },
+      {
+        "me": "pješačkom prelazu",
+        "en": "a pedestrian crossing",
+        "ru": "пешеходному переходу"
+      },
+      {
+        "me": "željezničkom prelazu",
+        "en": "a railway crossing",
+        "ru": "железнодорожному переезду"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q46",
+    "question": {
+      "me": "Vozač ne smije započeti preticanje kada:",
+      "en": "The driver must not start overtaking when:",
+      "ru": "Водителю запрещено начинать обгон, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "mu se približava vozilo iz suprotnog smjera",
+        "en": "a vehicle is approaching from the opposite direction",
+        "ru": "к нему приближается транспортное средство с противоположного направления"
+      },
+      {
+        "me": "nema dovoljno prostora za povratak u svoju traku",
+        "en": "there is not enough space to return to their lane",
+        "ru": "нет достаточного места, чтобы вернуться в свою полосу"
+      },
+      {
+        "me": "je kolovoz mokar",
+        "en": "the road is wet",
+        "ru": "проезжая часть мокрая"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q47",
+    "question": {
+      "me": "Vozač mora propustiti vozilo koje izlazi iz kružnog toka:",
+      "en": "The driver must yield to a vehicle leaving the roundabout:",
+      "ru": "Водитель обязан уступить дорогу транспортному средству, выезжающему из кругового движения:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "uvijek",
+        "en": "always",
+        "ru": "всегда"
+      },
+      {
+        "me": "samo kad je znak obavezan",
+        "en": "only when the sign is mandatory",
+        "ru": "только при наличии обязательного знака"
+      },
+      {
+        "me": "nikad",
+        "en": "never",
+        "ru": "никогда"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q48",
+    "question": {
+      "me": "Vozač ne smije koristiti sirenu u naseljenom mjestu osim:",
+      "en": "The driver must not use the horn in a built-up area except:",
+      "ru": "Водителю запрещено использовать сигнал в населённом пункте, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "u slučaju opasnosti",
+        "en": "in case of danger",
+        "ru": "в случае опасности"
+      },
+      {
+        "me": "kad želi pozdraviti poznanika",
+        "en": "when greeting an acquaintance",
+        "ru": "когда хочет поприветствовать знакомого"
+      },
+      {
+        "me": "kad se raduje",
+        "en": "when feeling happy",
+        "ru": "когда радуется"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q49",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu kretanja i po potrebi zaustaviti vozilo kada:",
+      "en": "The driver must reduce speed and stop the vehicle if necessary when:",
+      "ru": "Водитель обязан снизить скорость и при необходимости остановить транспортное средство, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prilazi nepreglednoj krivini",
+        "en": "approaching a blind curve",
+        "ru": "приближается к слепому повороту"
+      },
+      {
+        "me": "vozi noću",
+        "en": "driving at night",
+        "ru": "едет ночью"
+      },
+      {
+        "me": "vozi po kiši",
+        "en": "driving in the rain",
+        "ru": "едет во время дождя"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q50",
+    "question": {
+      "me": "Vozač ne smije zaustaviti vozilo na:",
+      "en": "The driver must not stop the vehicle on:",
+      "ru": "Водителю запрещено останавливать транспортное средство на:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "autoputu",
+        "en": "a highway",
+        "ru": "автомагистрали"
+      },
+      {
+        "me": "mostu",
+        "en": "a bridge",
+        "ru": "мосту"
+      },
+      {
+        "me": "u tunelu",
+        "en": "in a tunnel",
+        "ru": "в тоннеле"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q51",
+    "question": {
+      "me": "Vozač mora uključiti duga svjetla kada:",
+      "en": "The driver must turn on the high beams when:",
+      "ru": "Водитель обязан включить дальний свет фар, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nema drugih vozila ispred",
+        "en": "there are no other vehicles ahead",
+        "ru": "нет других транспортных средств впереди"
+      },
+      {
+        "me": "vozi noću van naselja",
+        "en": "driving at night outside a settlement",
+        "ru": "едет ночью вне населённого пункта"
+      },
+      {
+        "me": "je gusta magla",
+        "en": "there is thick fog",
+        "ru": "густой туман"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t1q52",
+    "question": {
+      "me": "Vozač mora propustiti vozilo hitne pomoći koje:",
+      "en": "The driver must yield to an emergency vehicle that:",
+      "ru": "Водитель обязан уступить дорогу автомобилю экстренной помощи, который:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ima uključene rotacione svjetlosne znakove i sirenu",
+        "en": "has flashing blue lights and siren on",
+        "ru": "включил проблесковые маячки и сирену"
+      },
+      {
+        "me": "ima uključene samo svjetlosne znakove",
+        "en": "has only the flashing lights on",
+        "ru": "включил только световые сигналы"
+      },
+      {
+        "me": "ima uključenu samo sirenu",
+        "en": "has only the siren on",
+        "ru": "включил только сирену"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q53",
+    "question": {
+      "me": "Vozač mora držati bezbjedno rastojanje od vozila ispred sebe kako bi:",
+      "en": "The driver must keep a safe distance from the vehicle in front in order to:",
+      "ru": "Водитель обязан держать безопасную дистанцию от впереди идущего транспортного средства, чтобы:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "mogao pravovremeno reagovati",
+        "en": "be able to react in time",
+        "ru": "мог своевременно среагировать"
+      },
+      {
+        "me": "mogao brže voziti",
+        "en": "be able to drive faster",
+        "ru": "мог ехать быстрее"
+      },
+      {
+        "me": "mogao koristiti duga svjetla",
+        "en": "be able to use high beams",
+        "ru": "мог использовать дальний свет фар"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q54",
+    "question": {
+      "me": "Vozač ne smije zaustaviti vozilo na pješačkom prelazu niti:",
+      "en": "The driver must not stop the vehicle on a pedestrian crossing or:",
+      "ru": "Водителю запрещено останавливать транспортное средство на пешеходном переходе или:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na biciklističkoj stazi",
+        "en": "on a bicycle lane",
+        "ru": "на велосипедной дорожке"
+      },
+      {
+        "me": "na mostu",
+        "en": "on a bridge",
+        "ru": "на мосту"
+      },
+      {
+        "me": "u tunelu",
+        "en": "in a tunnel",
+        "ru": "в тоннеле"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q55",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu i po potrebi zaustaviti vozilo kada prilazi:",
+      "en": "The driver must reduce speed and, if necessary, stop the vehicle when approaching:",
+      "ru": "Водитель обязан снизить скорость и при необходимости остановить транспортное средство при приближении к:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "mjesta na kojem se izvode radovi na putu",
+        "en": "a place where roadworks are being carried out",
+        "ru": "месту, где ведутся дорожные работы"
+      },
+      {
+        "me": "mjesta s lošom vidljivošću",
+        "en": "a place with poor visibility",
+        "ru": "месту с плохой видимостью"
+      },
+      {
+        "me": "mjesta s policijskom kontrolom",
+        "en": "a place with a police checkpoint",
+        "ru": "месту с полицейским контролем"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q56",
+    "question": {
+      "me": "Vozač ne smije preticati kada se približava:",
+      "en": "The driver must not overtake when approaching:",
+      "ru": "Водителю запрещено обгонять при приближении к:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pješačkom prelazu",
+        "en": "a pedestrian crossing",
+        "ru": "пешеходному переходу"
+      },
+      {
+        "me": "raskrsnici",
+        "en": "an intersection",
+        "ru": "перекрёстку"
+      },
+      {
+        "me": "željezničkom prelazu",
+        "en": "a railway crossing",
+        "ru": "железнодорожному переезду"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q57",
+    "question": {
+      "me": "Vozač mora zaustaviti vozilo ispred rampe željezničkog prelaza kada:",
+      "en": "The driver must stop the vehicle in front of the railway crossing barrier when:",
+      "ru": "Водитель обязан остановить транспортное средство перед шлагбаумом железнодорожного переезда, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "se rampa spušta",
+        "en": "the barrier is lowering",
+        "ru": "шлагбаум опускается"
+      },
+      {
+        "me": "se čuje zvučni signal",
+        "en": "a sound signal is heard",
+        "ru": "слышен звуковой сигнал"
+      },
+      {
+        "me": "trepće crveno svjetlo",
+        "en": "the red light is flashing",
+        "ru": "мигает красный свет"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q58",
+    "question": {
+      "me": "Vozač ne smije voziti vozilo u naselju brzinom većom od:",
+      "en": "The driver must not drive the vehicle in a built-up area at a speed greater than:",
+      "ru": "Водителю запрещено управлять транспортным средством в населённом пункте на скорости более:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "50 km/h",
+        "en": "50 km/h",
+        "ru": "50 км/ч"
+      },
+      {
+        "me": "60 km/h",
+        "en": "60 km/h",
+        "ru": "60 км/ч"
+      },
+      {
+        "me": "40 km/h",
+        "en": "40 km/h",
+        "ru": "40 км/ч"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q59",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu i povećati oprez pri vožnji:",
+      "en": "The driver must reduce speed and increase caution when driving:",
+      "ru": "Водитель обязан снизить скорость и повысить осторожность при движении:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "po kiši",
+        "en": "in the rain",
+        "ru": "во время дождя"
+      },
+      {
+        "me": "po snijegu",
+        "en": "in the snow",
+        "ru": "во время снега"
+      },
+      {
+        "me": "po magli",
+        "en": "in fog",
+        "ru": "в тумане"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q60",
+    "question": {
+      "me": "Vozač ne smije koristiti duga svjetla u naselju osim:",
+      "en": "The driver must not use high beams in a built-up area except:",
+      "ru": "Водителю запрещено использовать дальний свет фар в населённом пункте, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "kad nema javne rasvjete",
+        "en": "when there is no public lighting",
+        "ru": "когда нет уличного освещения"
+      },
+      {
+        "me": "kad želi vidjeti dalje",
+        "en": "when they want to see further",
+        "ru": "когда хочет видеть дальше"
+      },
+      {
+        "me": "kad vozi brzo",
+        "en": "when driving fast",
+        "ru": "когда едет быстро"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q61",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu kretanja i po potrebi zaustaviti vozilo pri prilasku:",
+      "en": "The driver must reduce speed and, if necessary, stop the vehicle when approaching:",
+      "ru": "Водитель обязан снизить скорость и при необходимости остановить транспортное средство при приближении к:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "mjesta gdje se djeca igraju",
+        "en": "a place where children are playing",
+        "ru": "месту, где играют дети"
+      },
+      {
+        "me": "mjesta gdje se prelazi stoka",
+        "en": "a place where livestock cross",
+        "ru": "месту, где переходит скот"
+      },
+      {
+        "me": "mjesta gdje je sužen kolovoz",
+        "en": "a place where the carriageway is narrowed",
+        "ru": "месту, где проезжая часть сужена"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q62",
+    "question": {
+      "me": "Vozač ne smije preticati na mjestu gdje:",
+      "en": "The driver must not overtake in a place where:",
+      "ru": "Водителю запрещено обгонять в месте, где:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nema dovoljno prostora",
+        "en": "there is not enough space",
+        "ru": "нет достаточного места"
+      },
+      {
+        "me": "je nepregledna krivina",
+        "en": "there is a blind curve",
+        "ru": "есть слепой поворот"
+      },
+      {
+        "me": "je uzbrdica",
+        "en": "there is an uphill slope",
+        "ru": "есть подъём"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t1q63",
+    "question": {
+      "me": "Vozač mora koristiti pokazivače pravca pri:",
+      "en": "The driver must use turn indicators when:",
+      "ru": "Водитель обязан использовать указатели поворота при:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "skretanju",
+        "en": "turning",
+        "ru": "повороте"
+      },
+      {
+        "me": "promjeni trake",
+        "en": "changing lanes",
+        "ru": "смене полосы"
+      },
+      {
+        "me": "preticanju",
+        "en": "overtaking",
+        "ru": "обгоне"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q64",
+    "question": {
+      "me": "Vozač mora zaustaviti vozilo ispred znaka 'STOP' i propustiti:",
+      "en": "The driver must stop the vehicle in front of the 'STOP' sign and yield to:",
+      "ru": "Водитель обязан остановить транспортное средство перед знаком «STOP» и уступить:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "vozila na putu sa prvenstvom prolaza",
+        "en": "vehicles on the priority road",
+        "ru": "транспортным средствам на дороге с приоритетом"
+      },
+      {
+        "me": "vozila iz suprotnog smjera",
+        "en": "vehicles coming from the opposite direction",
+        "ru": "транспортным средствам с противоположного направления"
+      },
+      {
+        "me": "vozila iz bočnog puta",
+        "en": "vehicles from a side road",
+        "ru": "транспортным средствам с боковой дороги"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q65",
+    "question": {
+      "me": "Vozač ne smije zaustaviti niti parkirati vozilo na:",
+      "en": "The driver must not stop or park the vehicle on:",
+      "ru": "Водителю запрещено останавливать или парковать транспортное средство на:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pješačkom prelazu",
+        "en": "a pedestrian crossing",
+        "ru": "пешеходном переходе"
+      },
+      {
+        "me": "biciklističkoj stazi",
+        "en": "a bicycle lane",
+        "ru": "велосипедной дорожке"
+      },
+      {
+        "me": "mostu",
+        "en": "a bridge",
+        "ru": "мосту"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q66",
+    "question": {
+      "me": "Vozač mora uključiti kratka svjetla u uslovima smanjene vidljivosti:",
+      "en": "The driver must turn on low beam lights in conditions of reduced visibility:",
+      "ru": "Водитель обязан включить ближний свет фар в условиях ограниченной видимости:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "po magli",
+        "en": "in fog",
+        "ru": "в тумане"
+      },
+      {
+        "me": "po kiši",
+        "en": "in the rain",
+        "ru": "во время дождя"
+      },
+      {
+        "me": "po snijegu",
+        "en": "in the snow",
+        "ru": "во время снега"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q67",
+    "question": {
+      "me": "Vozač ne smije voziti vozilo bez:",
+      "en": "The driver must not drive the vehicle without:",
+      "ru": "Водителю запрещено управлять транспортным средством без:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "važeće vozačke dozvole",
+        "en": "a valid driving license",
+        "ru": "действительного водительского удостоверения"
+      },
+      {
+        "me": "saobraćajne dozvole",
+        "en": "a vehicle registration certificate",
+        "ru": "свидетельства о регистрации транспортного средства"
+      },
+      {
+        "me": "polise osiguranja",
+        "en": "an insurance policy",
+        "ru": "полиса страхования"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q68",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu i po potrebi zaustaviti vozilo kada:",
+      "en": "The driver must reduce speed and, if necessary, stop the vehicle when:",
+      "ru": "Водитель обязан снизить скорость и при необходимости остановить транспортное средство, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "prilazi raskrsnici",
+        "en": "approaching an intersection",
+        "ru": "приближается к перекрёстку"
+      },
+      {
+        "me": "prilazi pješačkom prelazu",
+        "en": "approaching a pedestrian crossing",
+        "ru": "приближается к пешеходному переходу"
+      },
+      {
+        "me": "prilazi željezničkom prelazu",
+        "en": "approaching a railway crossing",
+        "ru": "приближается к железнодорожному переезду"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q69",
+    "question": {
+      "me": "Vozač ne smije koristiti mobilni telefon tokom vožnje osim:",
+      "en": "The driver must not use a mobile phone while driving except:",
+      "ru": "Водителю запрещено пользоваться мобильным телефоном во время движения, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "uz upotrebu handsfree uređaja",
+        "en": "using a hands-free device",
+        "ru": "с использованием гарнитуры"
+      },
+      {
+        "me": "kad stoji na semaforu",
+        "en": "when stopped at a traffic light",
+        "ru": "при остановке на светофоре"
+      },
+      {
+        "me": "kad stoji u koloni",
+        "en": "when standing in a queue",
+        "ru": "при ожидании в очереди"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q70",
+    "question": {
+      "me": "Vozač mora propustiti pješaka koji se nalazi:",
+      "en": "The driver must yield to a pedestrian who is located:",
+      "ru": "Водитель обязан уступить дорогу пешеходу, который находится:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na pješačkom prelazu",
+        "en": "on the pedestrian crossing",
+        "ru": "на пешеходном переходе"
+      },
+      {
+        "me": "pored pješačkog prelaza",
+        "en": "next to the pedestrian crossing",
+        "ru": "рядом с пешеходным переходом"
+      },
+      {
+        "me": "u blizini raskrsnice",
+        "en": "near an intersection",
+        "ru": "вблизи перекрёстка"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q71",
+    "question": {
+      "me": "Vozač mora koristiti duga svjetla na putu van naselja kada:",
+      "en": "The driver must use high beams on a road outside a settlement when:",
+      "ru": "Водитель обязан использовать дальний свет фар на дороге вне населённого пункта, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nema vozila iz suprotnog smjera",
+        "en": "there are no oncoming vehicles",
+        "ru": "нет встречных транспортных средств"
+      },
+      {
+        "me": "nema vozila ispred njega",
+        "en": "there are no vehicles in front",
+        "ru": "нет транспортных средств впереди"
+      },
+      {
+        "me": "je put osvijetljen",
+        "en": "the road is lit",
+        "ru": "дорога освещена"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q72",
+    "question": {
+      "me": "Vozač ne smije zaustaviti niti parkirati vozilo na mostu osim:",
+      "en": "The driver must not stop or park the vehicle on a bridge except:",
+      "ru": "Водителю запрещено останавливать или парковать транспортное средство на мосту, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "u slučaju kvara",
+        "en": "in case of breakdown",
+        "ru": "в случае поломки"
+      },
+      {
+        "me": "kad želi pogledati pogled",
+        "en": "when wanting to enjoy the view",
+        "ru": "когда хочет полюбоваться видом"
+      },
+      {
+        "me": "kad razgovara telefonom",
+        "en": "when talking on the phone",
+        "ru": "когда разговаривает по телефону"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q73",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu kretanja i povećati oprez pri nailasku na:",
+      "en": "The driver must reduce speed and increase caution when approaching:",
+      "ru": "Водитель обязан снизить скорость движения и повысить осторожность при приближении к:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "mjesto gdje se djeca igraju",
+        "en": "a place where children are playing",
+        "ru": "месту, где играют дети"
+      },
+      {
+        "me": "mjesto gdje prelazi stoka",
+        "en": "a place where livestock cross",
+        "ru": "месту, где переходит скот"
+      },
+      {
+        "me": "mjesto sa radovima na putu",
+        "en": "a place with roadworks",
+        "ru": "месту с дорожными работами"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q74",
+    "question": {
+      "me": "Vozač ne smije koristiti duga svjetla kada se približava:",
+      "en": "The driver must not use high beams when approaching:",
+      "ru": "Водителю запрещено использовать дальний свет фар при приближении к:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "drugom vozilu",
+        "en": "another vehicle",
+        "ru": "другому транспортному средству"
+      },
+      {
+        "me": "pješačkom prelazu",
+        "en": "a pedestrian crossing",
+        "ru": "пешеходному переходу"
+      },
+      {
+        "me": "raskrsnici",
+        "en": "an intersection",
+        "ru": "перекрёстку"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q75",
+    "question": {
+      "me": "Vozač mora zaustaviti vozilo ispred željezničkog prelaza kada:",
+      "en": "The driver must stop the vehicle before the railway crossing when:",
+      "ru": "Водитель обязан остановить транспортное средство перед железнодорожным переездом, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "se spušta rampa",
+        "en": "the barrier is lowering",
+        "ru": "шлагбаум опускается"
+      },
+      {
+        "me": "trepće crveno svjetlo",
+        "en": "red light is flashing",
+        "ru": "мигает красный свет"
+      },
+      {
+        "me": "čuje se zvučni signal",
+        "en": "a sound signal is heard",
+        "ru": "слышен звуковой сигнал"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q76",
+    "question": {
+      "me": "Vozač mora uključiti pokazivače pravca pri:",
+      "en": "The driver must turn on the turn indicators when:",
+      "ru": "Водитель обязан включить указатели поворота при:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "promjeni trake",
+        "en": "changing lanes",
+        "ru": "смене полосы"
+      },
+      {
+        "me": "skretanju",
+        "en": "turning",
+        "ru": "повороте"
+      },
+      {
+        "me": "preticanju",
+        "en": "overtaking",
+        "ru": "обгоне"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q77",
+    "question": {
+      "me": "Vozač ne smije zaustaviti niti parkirati vozilo na:",
+      "en": "The driver must not stop or park the vehicle on:",
+      "ru": "Водителю запрещено останавливать или парковать транспортное средство на:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pješačkom prelazu",
+        "en": "a pedestrian crossing",
+        "ru": "пешеходном переходе"
+      },
+      {
+        "me": "biciklističkoj stazi",
+        "en": "a bicycle lane",
+        "ru": "велосипедной дорожке"
+      },
+      {
+        "me": "mostu",
+        "en": "a bridge",
+        "ru": "мосту"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q78",
+    "question": {
+      "me": "Vozač mora uključiti kratka svjetla kada vozi:",
+      "en": "The driver must turn on low beam headlights when driving:",
+      "ru": "Водитель обязан включить ближний свет фар при движении:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "po magli",
+        "en": "in fog",
+        "ru": "в тумане"
+      },
+      {
+        "me": "po kiši",
+        "en": "in the rain",
+        "ru": "во время дождя"
+      },
+      {
+        "me": "po snijegu",
+        "en": "in the snow",
+        "ru": "во время снега"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q79",
+    "question": {
+      "me": "Vozač ne smije upravljati vozilom ako je pod dejstvom:",
+      "en": "The driver must not operate the vehicle if under the influence of:",
+      "ru": "Водителю запрещено управлять транспортным средством, если он находится под воздействием:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "alkohola",
+        "en": "alcohol",
+        "ru": "алкоголя"
+      },
+      {
+        "me": "droga",
+        "en": "drugs",
+        "ru": "наркотиков"
+      },
+      {
+        "me": "lijekova koji utiču na sposobnost vožnje",
+        "en": "medications that affect driving ability",
+        "ru": "лекарств, влияющих на способность водить"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q80",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu i povećati oprez kada vozi:",
+      "en": "The driver must reduce speed and increase caution when driving:",
+      "ru": "Водитель обязан снизить скорость и повысить осторожность при движении:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "po magli",
+        "en": "in fog",
+        "ru": "в тумане"
+      },
+      {
+        "me": "po kiši",
+        "en": "in the rain",
+        "ru": "во время дождя"
+      },
+      {
+        "me": "po snijegu",
+        "en": "in the snow",
+        "ru": "во время снега"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q81",
+    "question": {
+      "me": "Vozač ne smije preticati kada se približava:",
+      "en": "The driver must not overtake when approaching:",
+      "ru": "Водителю запрещено обгонять при приближении к:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pješačkom prelazu",
+        "en": "a pedestrian crossing",
+        "ru": "пешеходному переходу"
+      },
+      {
+        "me": "raskrsnici",
+        "en": "an intersection",
+        "ru": "перекрёстку"
+      },
+      {
+        "me": "željezničkom prelazu",
+        "en": "a railway crossing",
+        "ru": "железнодорожному переезду"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q82",
+    "question": {
+      "me": "Vozač mora zaustaviti vozilo ispred rampe željezničkog prelaza kada:",
+      "en": "The driver must stop the vehicle in front of the railway crossing barrier when:",
+      "ru": "Водитель обязан остановить транспортное средство перед шлагбаумом железнодорожного переезда, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "se rampa spušta",
+        "en": "the barrier is lowering",
+        "ru": "шлагбаум опускается"
+      },
+      {
+        "me": "se čuje zvučni signal",
+        "en": "a sound signal is heard",
+        "ru": "слышен звуковой сигнал"
+      },
+      {
+        "me": "trepće crveno svjetlo",
+        "en": "the red light is flashing",
+        "ru": "мигает красный свет"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q83",
+    "question": {
+      "me": "Vozač ne smije voziti vozilo u naselju brzinom većom od:",
+      "en": "The driver must not drive the vehicle in a built-up area at a speed greater than:",
+      "ru": "Водителю запрещено управлять транспортным средством в населённом пункте на скорости более:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "50 km/h",
+        "en": "50 km/h",
+        "ru": "50 км/ч"
+      },
+      {
+        "me": "60 km/h",
+        "en": "60 km/h",
+        "ru": "60 км/ч"
+      },
+      {
+        "me": "40 km/h",
+        "en": "40 km/h",
+        "ru": "40 км/ч"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q84",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu i povećati oprez pri vožnji:",
+      "en": "The driver must reduce speed and increase caution when driving:",
+      "ru": "Водитель обязан снизить скорость и повысить осторожность при движении:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "po kiši",
+        "en": "in the rain",
+        "ru": "во время дождя"
+      },
+      {
+        "me": "po snijegu",
+        "en": "in the snow",
+        "ru": "во время снега"
+      },
+      {
+        "me": "po magli",
+        "en": "in fog",
+        "ru": "в тумане"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q85",
+    "question": {
+      "me": "Vozač ne smije koristiti duga svjetla u naselju osim:",
+      "en": "The driver must not use high beams in a built-up area except:",
+      "ru": "Водителю запрещено использовать дальний свет фар в населённом пункте, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "kad nema javne rasvjete",
+        "en": "when there is no public lighting",
+        "ru": "когда нет уличного освещения"
+      },
+      {
+        "me": "kad želi vidjeti dalje",
+        "en": "when they want to see further",
+        "ru": "когда хочет видеть дальше"
+      },
+      {
+        "me": "kad vozi brzo",
+        "en": "when driving fast",
+        "ru": "когда едет быстро"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q86",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu kretanja i po potrebi zaustaviti vozilo pri prilasku:",
+      "en": "The driver must reduce speed and, if necessary, stop the vehicle when approaching:",
+      "ru": "Водитель обязан снизить скорость и при необходимости остановить транспортное средство при приближении к:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "mjesta gdje se djeca igraju",
+        "en": "a place where children are playing",
+        "ru": "месту, где играют дети"
+      },
+      {
+        "me": "mjesta gdje se prelazi stoka",
+        "en": "a place where livestock cross",
+        "ru": "месту, где переходит скот"
+      },
+      {
+        "me": "mjesta gdje je sužen kolovoz",
+        "en": "a place where the carriageway is narrowed",
+        "ru": "месту, где проезжая часть сужена"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q87",
+    "question": {
+      "me": "Vozač ne smije preticati na mjestu gdje:",
+      "en": "The driver must not overtake in a place where:",
+      "ru": "Водителю запрещено обгонять в месте, где:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "nema dovoljno prostora",
+        "en": "there is not enough space",
+        "ru": "нет достаточного места"
+      },
+      {
+        "me": "je nepregledna krivina",
+        "en": "there is a blind curve",
+        "ru": "есть слепой поворот"
+      },
+      {
+        "me": "je uzbrdica",
+        "en": "there is an uphill slope",
+        "ru": "есть подъём"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t1q88",
+    "question": {
+      "me": "Vozač mora propustiti vozilo koje nailazi iz suprotnog smjera kada:",
+      "en": "The driver must yield to a vehicle approaching from the opposite direction when:",
+      "ru": "Водитель обязан уступить дорогу транспортному средству, приближающемуся с противоположного направления, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "se mimoilazi na uskom putu",
+        "en": "passing on a narrow road",
+        "ru": "разъезд на узкой дороге"
+      },
+      {
+        "me": "skreće lijevo",
+        "en": "turning left",
+        "ru": "поворачивает налево"
+      },
+      {
+        "me": "pretječe drugo vozilo",
+        "en": "overtaking another vehicle",
+        "ru": "обгоняет другое транспортное средство"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q89",
+    "question": {
+      "me": "Vozač ne smije zaustaviti vozilo na mjestu gdje bi to:",
+      "en": "The driver must not stop the vehicle in a place where it would:",
+      "ru": "Водителю запрещено останавливать транспортное средство в месте, где это:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "smetalo normalnom toku saobraćaja",
+        "en": "obstruct the normal flow of traffic",
+        "ru": "мешало нормальному движению транспорта"
+      },
+      {
+        "me": "smetalo pješacima",
+        "en": "obstruct pedestrians",
+        "ru": "мешало пешеходам"
+      },
+      {
+        "me": "smetalo drugim vozilima",
+        "en": "obstruct other vehicles",
+        "ru": "мешало другим транспортным средствам"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q90",
+    "question": {
+      "me": "Vozač mora uključiti pokazivače pravca prije:",
+      "en": "The driver must turn on the turn indicators before:",
+      "ru": "Водитель обязан включить указатели поворота перед:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "skretanja",
+        "en": "turning",
+        "ru": "поворотом"
+      },
+      {
+        "me": "promjene trake",
+        "en": "changing lanes",
+        "ru": "сменой полосы"
+      },
+      {
+        "me": "preticanja",
+        "en": "overtaking",
+        "ru": "обгоном"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q91",
+    "question": {
+      "me": "Vozač ne smije koristiti duga svjetla kada:",
+      "en": "The driver must not use high beams when:",
+      "ru": "Водителю запрещено использовать дальний свет фар, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "se približava drugom vozilu",
+        "en": "approaching another vehicle",
+        "ru": "приближается к другому транспортному средству"
+      },
+      {
+        "me": "vozi iza drugog vozila",
+        "en": "driving behind another vehicle",
+        "ru": "едет за другим транспортным средством"
+      },
+      {
+        "me": "se približava pješačkom prelazu",
+        "en": "approaching a pedestrian crossing",
+        "ru": "приближается к пешеходному переходу"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q92",
+    "question": {
+      "me": "Vozač mora zaustaviti vozilo ispred pješačkog prelaza kada:",
+      "en": "The driver must stop the vehicle in front of the pedestrian crossing when:",
+      "ru": "Водитель обязан остановить транспортное средство перед пешеходным переходом, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pješak prelazi ulicu",
+        "en": "a pedestrian is crossing the street",
+        "ru": "пешеход переходит улицу"
+      },
+      {
+        "me": "pješak stoji na trotoaru",
+        "en": "a pedestrian is standing on the sidewalk",
+        "ru": "пешеход стоит на тротуаре"
+      },
+      {
+        "me": "pješak se približava prelazu",
+        "en": "a pedestrian is approaching the crossing",
+        "ru": "пешеход приближается к переходу"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q93",
+    "question": {
+      "me": "Vozač ne smije preticati vozilo na raskrsnici osim:",
+      "en": "The driver must not overtake a vehicle at an intersection except:",
+      "ru": "Водителю запрещено обгонять транспортное средство на перекрёстке, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ako je saobraćaj regulisan semaforom",
+        "en": "if the traffic is regulated by traffic lights",
+        "ru": "если движение регулируется светофором"
+      },
+      {
+        "me": "ako je put prazan",
+        "en": "if the road is empty",
+        "ru": "если дорога пустая"
+      },
+      {
+        "me": "ako ima dovoljno prostora",
+        "en": "if there is enough space",
+        "ru": "если достаточно места"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q94",
+    "question": {
+      "me": "Vozač mora uključiti kratka svjetla noću:",
+      "en": "The driver must turn on low beam headlights at night:",
+      "ru": "Водитель обязан включить ближний свет фар ночью:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "u naselju",
+        "en": "in a built-up area",
+        "ru": "в населённом пункте"
+      },
+      {
+        "me": "van naselja",
+        "en": "outside a built-up area",
+        "ru": "вне населённого пункта"
+      },
+      {
+        "me": "svuda",
+        "en": "everywhere",
+        "ru": "везде"
+      }
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "t1q95",
+    "question": {
+      "me": "Vozač ne smije zaustaviti niti parkirati vozilo na mjestu gdje:",
+      "en": "The driver must not stop or park the vehicle in a place where:",
+      "ru": "Водителю запрещено останавливать или парковать транспортное средство в месте, где:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "bi ugrozio bezbjednost saobraćaja",
+        "en": "it would endanger traffic safety",
+        "ru": "это угрожало бы безопасности дорожного движения"
+      },
+      {
+        "me": "bi smetalo saobraćaju",
+        "en": "it would obstruct traffic",
+        "ru": "это мешало бы движению транспорта"
+      },
+      {
+        "me": "bi ugrozio pješake",
+        "en": "it would endanger pedestrians",
+        "ru": "это угрожало бы пешеходам"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q96",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu kretanja vozila pri nailasku na:",
+      "en": "The driver must reduce the vehicle's speed when approaching:",
+      "ru": "Водитель обязан снизить скорость движения транспортного средства при приближении к:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "mjesto gdje se djeca igraju",
+        "en": "a place where children are playing",
+        "ru": "месту, где играют дети"
+      },
+      {
+        "me": "mjesto gdje prelazi stoka",
+        "en": "a place where livestock cross",
+        "ru": "месту, где переходит скот"
+      },
+      {
+        "me": "mjesto gdje je sužen kolovoz",
+        "en": "a place where the carriageway is narrowed",
+        "ru": "месту, где проезжая часть сужена"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q97",
+    "question": {
+      "me": "Vozač ne smije koristiti mobilni telefon tokom vožnje osim:",
+      "en": "The driver must not use a mobile phone while driving except:",
+      "ru": "Водителю запрещено пользоваться мобильным телефоном во время движения, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "uz upotrebu handsfree uređaja",
+        "en": "using a hands-free device",
+        "ru": "с использованием гарнитуры"
+      },
+      {
+        "me": "kad stoji na semaforu",
+        "en": "when stopped at a traffic light",
+        "ru": "при остановке на светофоре"
+      },
+      {
+        "me": "kad stoji u koloni",
+        "en": "when standing in a queue",
+        "ru": "при ожидании в очереди"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q98",
+    "question": {
+      "me": "Vozač mora propustiti pješaka koji se nalazi:",
+      "en": "The driver must yield to a pedestrian who is located:",
+      "ru": "Водитель обязан уступить дорогу пешеходу, который находится:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "na pješačkom prelazu",
+        "en": "on the pedestrian crossing",
+        "ru": "на пешеходном переходе"
+      },
+      {
+        "me": "pored pješačkog prelaza",
+        "en": "next to the pedestrian crossing",
+        "ru": "рядом с пешеходным переходом"
+      },
+      {
+        "me": "u blizini raskrsnice",
+        "en": "near an intersection",
+        "ru": "вблизи перекрёстка"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q99",
+    "question": {
+      "me": "Vozač ne smije preticati vozilo koje se zaustavilo ispred pješačkog prelaza da bi propustilo pješake:",
+      "en": "The driver must not overtake a vehicle that has stopped in front of a pedestrian crossing to let pedestrians pass:",
+      "ru": "Водителю запрещено обгонять транспортное средство, остановившееся перед пешеходным переходом, чтобы пропустить пешеходов:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "me": "ne",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "me": "ponekad",
+        "en": "sometimes",
+        "ru": "иногда"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q100",
+    "question": {
+      "me": "Vozač mora uključiti pokazivače pravca pri prestrojavanju:",
+      "en": "The driver must turn on the turn indicators when changing lanes:",
+      "ru": "Водитель обязан включить указатели поворота при перестроении:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "uvijek",
+        "en": "always",
+        "ru": "всегда"
+      },
+      {
+        "me": "samo kad ima drugih vozila",
+        "en": "only when there are other vehicles",
+        "ru": "только если есть другие транспортные средства"
+      },
+      {
+        "me": "nikad",
+        "en": "never",
+        "ru": "никогда"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q101",
+    "question": {
+      "me": "Vozač ne smije zaustaviti niti parkirati vozilo na mostu osim:",
+      "en": "The driver must not stop or park the vehicle on a bridge except:",
+      "ru": "Водителю запрещено останавливать или парковать транспортное средство на мосту, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "u slučaju nužde",
+        "en": "in case of emergency",
+        "ru": "в случае чрезвычайной ситуации"
+      },
+      {
+        "me": "kad nema saobraćaja",
+        "en": "when there is no traffic",
+        "ru": "когда нет движения"
+      },
+      {
+        "me": "kad je most širok",
+        "en": "when the bridge is wide",
+        "ru": "когда мост широкий"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q102",
+    "question": {
+      "me": "Vozač mora zaustaviti vozilo ispred željezničkog prelaza kada:",
+      "en": "The driver must stop the vehicle in front of a railway crossing when:",
+      "ru": "Водитель обязан остановить транспортное средство перед железнодорожным переездом, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "rampe se spuštaju",
+        "en": "the barriers are lowering",
+        "ru": "шлагбаумы опускаются"
+      },
+      {
+        "me": "svijetli crveno svjetlo",
+        "en": "the red light is on",
+        "ru": "горит красный свет"
+      },
+      {
+        "me": "čuje se zvučni signal",
+        "en": "a sound signal is heard",
+        "ru": "слышен звуковой сигнал"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q103",
+    "question": {
+      "me": "Vozač ne smije koristiti sirenu osim:",
+      "en": "The driver must not use the horn except:",
+      "ru": "Водителю запрещено использовать звуковой сигнал, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "u slučaju opasnosti",
+        "en": "in case of danger",
+        "ru": "в случае опасности"
+      },
+      {
+        "me": "kada pozdravlja nekoga",
+        "en": "when greeting someone",
+        "ru": "когда приветствует кого-то"
+      },
+      {
+        "me": "kada je nervozan",
+        "en": "when feeling nervous",
+        "ru": "когда нервничает"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q104",
+    "question": {
+      "me": "Vozač mora propustiti vozilo hitne pomoći koje daje znakove:",
+      "en": "The driver must yield to an emergency vehicle giving signals:",
+      "ru": "Водитель обязан уступить дорогу автомобилю экстренной помощи, подающему сигналы:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "svjetlosne i zvučne",
+        "en": "light and sound",
+        "ru": "световые и звуковые"
+      },
+      {
+        "me": "samo svjetlosne",
+        "en": "only light",
+        "ru": "только световые"
+      },
+      {
+        "me": "samo zvučne",
+        "en": "only sound",
+        "ru": "только звуковые"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q105",
+    "question": {
+      "me": "Vozač ne smije preticati u tunelu osim:",
+      "en": "The driver must not overtake in a tunnel except:",
+      "ru": "Водителю запрещено обгонять в туннеле, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ako su trake odvojene",
+        "en": "if the lanes are separated",
+        "ru": "если полосы разделены"
+      },
+      {
+        "me": "ako je tunel osvijetljen",
+        "en": "if the tunnel is lit",
+        "ru": "если туннель освещён"
+      },
+      {
+        "me": "ako je tunel prazan",
+        "en": "if the tunnel is empty",
+        "ru": "если туннель пуст"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q106",
+    "question": {
+      "me": "Vozač mora uključiti kratka svjetla kada vozi kroz:",
+      "en": "The driver must turn on low beam headlights when driving through:",
+      "ru": "Водитель обязан включить ближний свет фар при движении через:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "tunel",
+        "en": "a tunnel",
+        "ru": "туннель"
+      },
+      {
+        "me": "most",
+        "en": "a bridge",
+        "ru": "мост"
+      },
+      {
+        "me": "podvožnjak",
+        "en": "an underpass",
+        "ru": "подземный проезд"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q107",
+    "question": {
+      "me": "Vozač ne smije voziti unazad na autoputu osim:",
+      "en": "The driver must not reverse on a highway except:",
+      "ru": "Водителю запрещено двигаться задним ходом на автомагистрали, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "u slučaju nužde",
+        "en": "in case of emergency",
+        "ru": "в случае чрезвычайной ситуации"
+      },
+      {
+        "me": "kad nema saobraćaja",
+        "en": "when there is no traffic",
+        "ru": "когда нет движения"
+      },
+      {
+        "me": "kad vozi polako",
+        "en": "when driving slowly",
+        "ru": "когда едет медленно"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q108",
+    "question": {
+      "me": "Vozač mora uključiti pokazivače pravca pri:",
+      "en": "The driver must turn on the turn indicators when:",
+      "ru": "Водитель обязан включить указатели поворота при:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "skretanju",
+        "en": "turning",
+        "ru": "повороте"
+      },
+      {
+        "me": "promjeni trake",
+        "en": "changing lanes",
+        "ru": "смене полосы"
+      },
+      {
+        "me": "preticanju",
+        "en": "overtaking",
+        "ru": "обгоне"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q109",
+    "question": {
+      "me": "Vozač ne smije koristiti duga svjetla kad:",
+      "en": "The driver must not use high beams when:",
+      "ru": "Водителю запрещено использовать дальний свет фар, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "se mimoilazi sa drugim vozilom",
+        "en": "passing another vehicle",
+        "ru": "разъезжается с другим транспортным средством"
+      },
+      {
+        "me": "vozi iza drugog vozila",
+        "en": "driving behind another vehicle",
+        "ru": "едет за другим транспортным средством"
+      },
+      {
+        "me": "se približava raskrsnici",
+        "en": "approaching an intersection",
+        "ru": "приближается к перекрёстку"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q110",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu i po potrebi zaustaviti vozilo kada prilazi:",
+      "en": "The driver must reduce speed and, if necessary, stop the vehicle when approaching:",
+      "ru": "Водитель обязан снизить скорость и при необходимости остановить транспортное средство при приближении к:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "mjesto gdje se igraju djeca",
+        "en": "a place where children are playing",
+        "ru": "месту, где играют дети"
+      },
+      {
+        "me": "mjesto gdje prelazi stoka",
+        "en": "a place where livestock cross",
+        "ru": "месту, где переходит скот"
+      },
+      {
+        "me": "mjesto gdje se izvode radovi na putu",
+        "en": "a place where road works are being carried out",
+        "ru": "месту, где ведутся дорожные работы"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q111",
+    "question": {
+      "me": "Vozač ne smije preticati vozilo ispred tunela osim:",
+      "en": "The driver must not overtake a vehicle in front of a tunnel except:",
+      "ru": "Водителю запрещено обгонять транспортное средство перед туннелем, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ako je put slobodan i pregledan",
+        "en": "if the road is clear and visible",
+        "ru": "если дорога свободна и просматривается"
+      },
+      {
+        "me": "ako nema saobraćaja",
+        "en": "if there is no traffic",
+        "ru": "если нет движения"
+      },
+      {
+        "me": "ako je tunel osvijetljen",
+        "en": "if the tunnel is lit",
+        "ru": "если туннель освещён"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q112",
+    "question": {
+      "me": "Vozač mora propustiti vozilo koje nailazi iz suprotnog smjera kada skreće:",
+      "en": "The driver must yield to a vehicle approaching from the opposite direction when turning:",
+      "ru": "Водитель обязан уступить дорогу транспортному средству, приближающемуся с противоположного направления, при повороте:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "lijevo",
+        "en": "left",
+        "ru": "налево"
+      },
+      {
+        "me": "desno",
+        "en": "right",
+        "ru": "направо"
+      },
+      {
+        "me": "u rikverc",
+        "en": "in reverse",
+        "ru": "задним ходом"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q113",
+    "question": {
+      "me": "Vozač ne smije koristiti zvučni signal u naselju osim:",
+      "en": "The driver must not use the horn in a built-up area except:",
+      "ru": "Водителю запрещено использовать звуковой сигнал в населённом пункте, кроме случаев:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "u slučaju opasnosti",
+        "en": "in case of danger",
+        "ru": "в случае опасности"
+      },
+      {
+        "me": "kada pozdravlja nekoga",
+        "en": "when greeting someone",
+        "ru": "когда приветствует кого-то"
+      },
+      {
+        "me": "kada je nervozan",
+        "en": "when feeling nervous",
+        "ru": "когда нервничает"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q114",
+    "question": {
+      "me": "Vozač mora uključiti svjetla za maglu kada:",
+      "en": "The driver must turn on fog lights when:",
+      "ru": "Водитель обязан включить противотуманные фары, когда:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "je smanjena vidljivost zbog magle",
+        "en": "visibility is reduced due to fog",
+        "ru": "видимость снижена из-за тумана"
+      },
+      {
+        "me": "je noć",
+        "en": "it is night",
+        "ru": "ночь"
+      },
+      {
+        "me": "pada kiša",
+        "en": "it is raining",
+        "ru": "идёт дождь"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q115",
+    "question": {
+      "me": "Vozač ne smije zaustaviti vozilo na mjestu gdje bi zaklonio:",
+      "en": "The driver must not stop the vehicle in a place where it would block:",
+      "ru": "Водителю запрещено останавливать транспортное средство в месте, где оно закроет:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "saobraćajni znak",
+        "en": "a traffic sign",
+        "ru": "дорожный знак"
+      },
+      {
+        "me": "semafor",
+        "en": "a traffic light",
+        "ru": "светофор"
+      },
+      {
+        "me": "pješački prelaz",
+        "en": "a pedestrian crossing",
+        "ru": "пешеходный переход"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q116",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu kada prolazi pored:",
+      "en": "The driver must reduce speed when passing by:",
+      "ru": "Водитель обязан снизить скорость при проезде мимо:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "škole",
+        "en": "a school",
+        "ru": "школы"
+      },
+      {
+        "me": "bolnice",
+        "en": "a hospital",
+        "ru": "больницы"
+      },
+      {
+        "me": "dječijeg igrališta",
+        "en": "a children's playground",
+        "ru": "детской площадки"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q117",
+    "question": {
+      "me": "Vozač ne smije koristiti mobilni telefon bez handsfree uređaja:",
+      "en": "The driver must not use a mobile phone without a hands-free device:",
+      "ru": "Водителю запрещено пользоваться мобильным телефоном без гарнитуры:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "tokom vožnje",
+        "en": "while driving",
+        "ru": "во время движения"
+      },
+      {
+        "me": "dok stoji na semaforu",
+        "en": "while stopped at a traffic light",
+        "ru": "во время остановки на светофоре"
+      },
+      {
+        "me": "dok stoji u koloni",
+        "en": "while standing in a queue",
+        "ru": "во время ожидания в очереди"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q118",
+    "question": {
+      "me": "Vozač mora uključiti pokazivače pravca prije skretanja:",
+      "en": "The driver must turn on the turn indicators before turning:",
+      "ru": "Водитель обязан включить указатели поворота перед поворотом:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "lijevo",
+        "en": "left",
+        "ru": "налево"
+      },
+      {
+        "me": "desno",
+        "en": "right",
+        "ru": "направо"
+      },
+      {
+        "me": "u rikverc",
+        "en": "in reverse",
+        "ru": "задним ходом"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q119",
+    "question": {
+      "me": "Vozač ne smije koristiti duga svjetla kad vozi iza:",
+      "en": "The driver must not use high beams when driving behind:",
+      "ru": "Водителю запрещено использовать дальний свет фар, когда он едет за:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "drugog vozila",
+        "en": "another vehicle",
+        "ru": "другим транспортным средством"
+      },
+      {
+        "me": "bicikliste",
+        "en": "a cyclist",
+        "ru": "велосипедистом"
+      },
+      {
+        "me": "motocikliste",
+        "en": "a motorcyclist",
+        "ru": "мотоциклистом"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q120",
+    "question": {
+      "me": "Vozač mora propustiti pješaka koji prelazi ulicu na:",
+      "en": "The driver must yield to a pedestrian crossing the street at:",
+      "ru": "Водитель обязан уступить дорогу пешеходу, переходящему улицу на:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "pješačkom prelazu",
+        "en": "a pedestrian crossing",
+        "ru": "пешеходном переходе"
+      },
+      {
+        "me": "uglu ulice",
+        "en": "street corner",
+        "ru": "углу улицы"
+      },
+      {
+        "me": "raskrsnici",
+        "en": "intersection",
+        "ru": "перекрёстке"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q121",
+    "question": {
+      "me": "Vozač ne smije preticati drugo vozilo na pješačkom prelazu ili neposredno ispred njega:",
+      "en": "The driver must not overtake another vehicle at a pedestrian crossing or immediately before it:",
+      "ru": "Водителю запрещено обгонять другое транспортное средство на пешеходном переходе или непосредственно перед ним:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "me": "ne",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "me": "ponekad",
+        "en": "sometimes",
+        "ru": "иногда"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t1q122",
+    "question": {
+      "me": "Vozač mora propustiti vozilo koje nailazi iz suprotnog smjera na uskom putu:",
+      "en": "The driver must yield to a vehicle approaching from the opposite direction on a narrow road:",
+      "ru": "Водитель обязан уступить дорогу транспортному средству, приближающемуся с противоположного направления на узкой дороге:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "kad nema mjesta za mimoilaženje",
+        "en": "when there is no room to pass",
+        "ru": "когда нет места для разъезда"
+      },
+      {
+        "me": "kad žuri",
+        "en": "when in a hurry",
+        "ru": "когда спешит"
+      },
+      {
+        "me": "kad vozi brzo",
+        "en": "when driving fast",
+        "ru": "когда едет быстро"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q123",
+    "question": {
+      "me": "Vozač ne smije koristiti duga svjetla kad se mimoilazi sa drugim vozilom:",
+      "en": "The driver must not use high beams when passing another vehicle:",
+      "ru": "Водителю запрещено использовать дальний свет фар при разъезде с другим транспортным средством:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "me": "ne",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "me": "ponekad",
+        "en": "sometimes",
+        "ru": "иногда"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t1q124",
+    "question": {
+      "me": "Vozač mora uključiti pokazivače pravca prije prestrojavanja:",
+      "en": "The driver must turn on the turn indicators before changing lanes:",
+      "ru": "Водитель обязан включить указатели поворота перед перестроением:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "uvijek",
+        "en": "always",
+        "ru": "всегда"
+      },
+      {
+        "me": "samo kad ima drugih vozila",
+        "en": "only when there are other vehicles",
+        "ru": "только если есть другие транспортные средства"
+      },
+      {
+        "me": "nikad",
+        "en": "never",
+        "ru": "никогда"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q125",
+    "question": {
+      "me": "Vozač ne smije koristiti zvučni signal osim u slučaju:",
+      "en": "The driver must not use the horn except in case of:",
+      "ru": "Водителю запрещено использовать звуковой сигнал, кроме случая:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "opasnosti",
+        "en": "danger",
+        "ru": "опасности"
+      },
+      {
+        "me": "pozdrava",
+        "en": "greeting",
+        "ru": "приветствия"
+      },
+      {
+        "me": "nervoza",
+        "en": "nervousness",
+        "ru": "нервозности"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q126",
+    "question": {
+      "me": "Vozač mora propustiti pješaka koji prelazi ulicu na obilježenom pješačkom prelazu:",
+      "en": "The driver must yield to a pedestrian crossing the street at a marked pedestrian crossing:",
+      "ru": "Водитель обязан уступить дорогу пешеходу, переходящему улицу по обозначенному пешеходному переходу:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "me": "ne",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "me": "ponekad",
+        "en": "sometimes",
+        "ru": "иногда"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q127",
+    "question": {
+      "me": "Vozač ne smije preticati drugo vozilo u nepreglednoj krivini:",
+      "en": "The driver must not overtake another vehicle on a blind curve:",
+      "ru": "Водителю запрещено обгонять другое транспортное средство в слепом повороте:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "me": "ne",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "me": "ponekad",
+        "en": "sometimes",
+        "ru": "иногда"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t1q128",
+    "question": {
+      "me": "Vozač mora uključiti kratka svjetla kad vozi kroz tunel:",
+      "en": "The driver must turn on low beam headlights when driving through a tunnel:",
+      "ru": "Водитель обязан включить ближний свет фар при движении через туннель:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "me": "ne",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "me": "ponekad",
+        "en": "sometimes",
+        "ru": "иногда"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q129",
+    "question": {
+      "me": "Vozač ne smije zaustaviti vozilo na željezničkom prelazu:",
+      "en": "The driver must not stop the vehicle on a railway crossing:",
+      "ru": "Водителю запрещено останавливать транспортное средство на железнодорожном переезде:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "me": "ne",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "me": "ponekad",
+        "en": "sometimes",
+        "ru": "иногда"
+      }
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "t1q130",
+    "question": {
+      "me": "Vozač mora smanjiti brzinu kada prilazi raskrsnici:",
+      "en": "The driver must reduce speed when approaching an intersection:",
+      "ru": "Водитель обязан снизить скорость при приближении к перекрёстку:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "me": "ne",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "me": "ponekad",
+        "en": "sometimes",
+        "ru": "иногда"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q131",
+    "question": {
+      "me": "Vozač ne smije koristiti mobilni telefon bez handsfree uređaja tokom vožnje:",
+      "en": "The driver must not use a mobile phone without a hands-free device while driving:",
+      "ru": "Водителю запрещено пользоваться мобильным телефоном без гарнитуры во время движения:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "me": "ne",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "me": "ponekad",
+        "en": "sometimes",
+        "ru": "иногда"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q132",
+    "question": {
+      "me": "Vozač mora propustiti vozilo hitne pomoći koje daje zvučne i svjetlosne signale:",
+      "en": "The driver must yield to an emergency vehicle giving sound and light signals:",
+      "ru": "Водитель обязан уступить дорогу автомобилю экстренной помощи, подающему звуковые и световые сигналы:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "da",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "me": "ne",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "me": "ponekad",
+        "en": "sometimes",
+        "ru": "иногда"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q133",
+    "question": {
+      "me": "Vozač ne smije preticati drugo vozilo na mostu osim ako:",
+      "en": "The driver must not overtake another vehicle on a bridge unless:",
+      "ru": "Водителю запрещено обгонять другое транспортное средство на мосту, кроме случаев, если:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "ima dovoljno širine i preglednosti",
+        "en": "there is enough width and visibility",
+        "ru": "есть достаточная ширина и обзор"
+      },
+      {
+        "me": "nema saobraćaja",
+        "en": "there is no traffic",
+        "ru": "нет движения"
+      },
+      {
+        "me": "most je osvijetljen",
+        "en": "the bridge is lit",
+        "ru": "мост освещён"
+      }
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "t1q134",
+    "question": {
+      "me": "Vozač mora uključiti pokazivače pravca pri svakom:",
+      "en": "The driver must turn on the turn indicators at every:",
+      "ru": "Водитель обязан включить указатели поворота при каждом:"
+    },
+    "image": "",
+    "options": [
+      {
+        "me": "skretanju",
+        "en": "turn",
+        "ru": "повороте"
+      },
+      {
+        "me": "zaustavljanju",
+        "en": "stop",
+        "ru": "остановке"
+      },
+      {
+        "me": "polasku",
+        "en": "start",
+        "ru": "начале движения"
+      }
+    ],
+    "correctIndex": 0
+  }
+]
